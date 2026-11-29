@@ -1,0 +1,25 @@
+name: NPK-D 26-site official Figshare inventory
+on:
+  push:
+    branches: [analysis/npkd-resource-context-allocation-20261129]
+    paths:
+      - scripts/source/npkd_27249012_inventory.py
+      - .github/workflows/npkd-source-inventory.yml
+  workflow_dispatch:
+jobs:
+  original-source:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python scripts/source/npkd_27249012_inventory.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: npkd-original-source-inventory
+          path: results/npkd_27249012_source_inventory_v0_1.json
+          if-no-files-found: error

@@ -25,7 +25,7 @@ def get(key):
     require(len(b)<=1_000_000 and hashlib.md5(b).hexdigest()==md5,"official original file checksum/size mismatch")
     return b
 
-def number(v):
+def number(v, field="unspecified"):
     if v is None or str(v).strip() in ("","NA","NaN","nan","None"):return None
     try:
         token=str(v).strip()
@@ -33,7 +33,10 @@ def number(v):
         # one decimal separator, never thousands separators or mixed forms.
         if "," in token and "." not in token and token.count(",")==1:token=token.replace(",",".")
         z=float(token)
-    except (TypeError,ValueError):raise ValueError("unexpected source numeric token")
+    except (TypeError,ValueError):
+        # Diagnose source literal tokens, not individual numeric observations.
+        shape="".join("d" if c.isdigit() else c for c in str(v).strip())[:60]
+        raise ValueError(f"unexpected source numeric token in {field}: {shape!r}")
     require(math.isfinite(z),"nonfinite original numeric field")
     return z
 
@@ -59,7 +62,7 @@ def read_total(raw):
         record_key=key+c
         require(record_key not in candidate,"duplicate site-year-plot-treatment record; arm marginal grain unresolved")
         candidate.add(record_key);key_contexts[key].add(c)
-        v=number(r["mass"]);ar=number(r["AI"])
+        v=number(r["mass"],"total.mass");ar=number(r["AI"],"total.AI")
         if ar is not None:ai[site].add(ar)
         if v is None:missing+=1;continue
         require(v>=0,"negative original physical biomass")
@@ -170,7 +173,7 @@ def group_support(raw,by):
         ct=collections.Counter();invalid=collections.Counter();unknown_sites=set()
         for r in rows[1:]:
             for i,k,ctx in keys:
-                rawsite=r[i];z=number(r[k])
+                rawsite=r[i];z=number(r[k],sheet+"."+head[k])
                 if rawsite is None or str(rawsite).strip()=="":
                     require(z is None,"reported group mass has missing site key")
                     continue
@@ -207,9 +210,13 @@ def run():
     rows,by,support=read_total(get("total"))
     result={"status":"NPKD_SITE_MARGINAL_INTERACTION_COMPLETE","source_version":"10.6084/m9.figshare.27249012.v1",
         "source_original_pins":PINS,"source_support":support,"site_interactions":interaction(rows),
-        "prediction":predict(rows),"group_data_support":group_support(get("group"),by),
+        "prediction":predict(rows),
         "bootstrap_draws":NBOOT,"site_resampling_descriptive_not_randomized_block_inference":True,
         "group_plot_block_matched_estimand_HOLD":True,"no_FD_NDE_CE_SE_effect_fit":True,"raw_source_rows_exported":False}
+    try:
+        result["group_data_support"]=group_support(get("group"),by)
+    except Exception as e:
+        result["group_data_support"]={"status":"GROUP_SOURCE_HOLD","failure_class":type(e).__name__,"reason":str(e)[:160] if isinstance(e,ValueError) else "source/parser gate"}
     return result
 
 if __name__=="__main__":

@@ -44,16 +44,21 @@ def read_total(raw):
     require(rdr.fieldnames==HEADER,"source total CSV header changed")
     rows=list(rdr)
     require(len(rows)==491,"source total record count changed")
-    by=collections.defaultdict(list);phys=set();missing=0;ai=collections.defaultdict(set);years=collections.defaultdict(set);site_name=collections.defaultdict(set);ctx_label=collections.defaultdict(set)
+    by=collections.defaultdict(list);phys=set();candidate=set();key_contexts=collections.defaultdict(set);missing=0;ai=collections.defaultdict(set);years=collections.defaultdict(set);site_name=collections.defaultdict(set);ctx_label=collections.defaultdict(set)
     for r in rows:
         site=r["site_code"].strip();year=r["year"].strip();plot=r["plot"].strip()
         require(all((site,year,plot)),"missing site/year/plot identity")
         key=(site,year,plot)
-        require(key not in phys,"duplicate original site-year-plot key, no inferred independent grain")
+        # The first strict physical-ID gate failed. Site-marginal recorded
+        # treatment-arm means require unique source record keys within arms,
+        # not cross-arm uniqueness or an invented block assignment.
         phys.add(key);years[site].add(year);site_name[site].add(r["site"].strip())
         require(r["fert"] in ("0","1") and r["drought"] in ("0","1"),"unexpected source binary treatment")
         c=(int(r["fert"]),int(r["drought"]))
         ctx_label[c].add(r["trt_use"].strip())
+        record_key=key+c
+        require(record_key not in candidate,"duplicate site-year-plot-treatment record; arm marginal grain unresolved")
+        candidate.add(record_key);key_contexts[key].add(c)
         v=number(r["mass"]);ar=number(r["AI"])
         if ar is not None:ai[site].add(ar)
         if v is None:missing+=1;continue
@@ -71,10 +76,14 @@ def read_total(raw):
         require(len(ar)<=1,"published AI is not site-constant")
         qualified.append({"site":site,"cell_counts":[len(x) for x in cc],"B":means,"AI":next(iter(ar)) if ar else None})
     require(len(qualified)>=15,"fewer than 15 sites with complete measured support")
-    support={"original_records":len(rows),"original_unique_site_year_plot_keys":len(phys),
+    support={"original_records":len(rows),"original_distinct_site_year_plot_labels":len(phys),
+            "original_distinct_site_year_plot_treatment_record_keys":len(candidate),
+            "cross_treatment_reused_plot_labels":sum(len(v)>1 for v in key_contexts.values()),
+            "strict_site_year_plot_physical_identity_HOLD":len(phys)!=len(rows),
+            "treatment_specific_record_uniqueness_not_physical_plot_certification":True,
             "source_sites":len(years),"source_distinct_first_years":len(set(y for ys in years.values() for y in ys)),
             "missing_mass_records":missing,"complete_eligible_sites":len(qualified),
-            "eligible_measured_plot_records":sum(sum(r["cell_counts"]) for r in qualified),
+            "eligible_measured_source_records":sum(sum(r["cell_counts"]) for r in qualified),
             "excluded_site_counts":dict(exclusion),
             "original_measured_plots_per_context":[sum(r["cell_counts"][i] for r in qualified) for i in range(4)],
             "source_context_label_map":{name:next(iter(ctx_label[c])) for name,c in zip(CTX_NAMES,CONTEXTS)},

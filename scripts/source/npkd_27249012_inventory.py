@@ -52,7 +52,7 @@ def main():
         for f in j["files"]:
             record={k:f.get(k) for k in ("name","id","size","computed_md5","supplied_md5","downloadUrl")}
             try:
-                raw=get(f["downloadUrl"])
+                raw=get(f"https://ndownloader.figshare.com/files/{int(f['id'])}")
                 md=hashlib.md5(raw).hexdigest()
                 if md!=f["computed_md5"] or len(raw)!=f["size"]:raise ValueError("original MD5/size mismatch")
                 record["md5_verified"]=True;record["schema"]=inspect(f["name"],raw)

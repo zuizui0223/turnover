@@ -27,13 +27,20 @@ def get(key):
 
 def number(v):
     if v is None or str(v).strip() in ("","NA","NaN","nan","None"):return None
-    try:z=float(str(v).strip())
+    try:
+        token=str(v).strip()
+        # Author CSV may use European decimal-comma syntax; accept only
+        # one decimal separator, never thousands separators or mixed forms.
+        if "," in token and "." not in token and token.count(",")==1:token=token.replace(",",".")
+        z=float(token)
     except (TypeError,ValueError):raise ValueError("unexpected source numeric token")
     require(math.isfinite(z),"nonfinite original numeric field")
     return z
 
 def read_total(raw):
-    rdr=csv.DictReader(io.StringIO(raw.decode("utf-8-sig"),newline=""))
+    src=raw.decode("utf-8-sig")
+    dialect=csv.Sniffer().sniff(src[:8192],delimiters=",;\t")
+    rdr=csv.DictReader(io.StringIO(src,newline=""),dialect=dialect)
     require(rdr.fieldnames==HEADER,"source total CSV header changed")
     rows=list(rdr)
     require(len(rows)==491,"source total record count changed")

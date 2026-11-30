@@ -1,0 +1,254 @@
+{
+  "status": "NPKD_SITE_MARGINAL_INTERACTION_COMPLETE",
+  "source_version": "10.6084/m9.figshare.27249012.v1",
+  "source_original_pins": {
+    "total": [
+      49849152,
+      "f1a6d849505abaee45d7cbba567655c4"
+    ],
+    "group": [
+      51469223,
+      "c5507bb26e05d1c244525ca9ad746cf8"
+    ]
+  },
+  "source_support": {
+    "original_records": 491,
+    "original_distinct_site_year_plot_labels": 467,
+    "original_distinct_site_year_plot_treatment_record_keys": 491,
+    "cross_treatment_reused_plot_labels": 24,
+    "strict_site_year_plot_physical_identity_HOLD": true,
+    "treatment_specific_record_uniqueness_not_physical_plot_certification": true,
+    "source_sites": 26,
+    "source_distinct_first_years": 7,
+    "missing_mass_records": 0,
+    "complete_eligible_sites": 26,
+    "eligible_measured_source_records": 491,
+    "excluded_site_counts": {},
+    "original_measured_plots_per_context": [
+      123,
+      125,
+      123,
+      120
+    ],
+    "source_context_label_map": {
+      "control": "Control",
+      "nutrient": "Fertilization",
+      "drought": "Drought",
+      "joint": "Fertilization+Drought"
+    },
+    "source_block_key_available": false,
+    "min_measured_per_site_context": 3,
+    "max_measured_per_site_context": 10
+  },
+  "site_interactions": {
+    "log_interaction": {
+      "n_sites": 26,
+      "site_equal_mean": -0.011916449762755419,
+      "site_median": -0.055693813625476984,
+      "site_min_max": [
+        -0.31319349974684485,
+        0.5473083154555889
+      ],
+      "positive_sites": 10,
+      "negative_sites": 15,
+      "zero_sites": 1,
+      "site_resample_mean_95_range": [
+        -0.08350073937140805,
+        0.06717690294700575
+      ],
+      "geometric_relative_change_percent": -1.1845730063261617,
+      "site_resample_relative_change_percent_95_range": [
+        -8.010959346968011,
+        6.948465642851116
+      ]
+    },
+    "additive_interaction_original_mass_units": {
+      "n_sites": 26,
+      "site_equal_mean": -6.769693202564093,
+      "site_median": -10.729999999999979,
+      "site_min_max": [
+        -116.53499999999985,
+        149.33749999999998
+      ],
+      "positive_sites": 12,
+      "negative_sites": 14,
+      "zero_sites": 0,
+      "site_resample_mean_95_range": [
+        -28.698297778717937,
+        16.251920408717957
+      ]
+    },
+    "log_nutrient_effect_without_drought": {
+      "n_sites": 26,
+      "site_equal_mean": 0.23467833369409447,
+      "site_median": 0.18323108021279433,
+      "site_min_max": [
+        -0.6085500962492487,
+        1.1359669581348317
+      ],
+      "positive_sites": 22,
+      "negative_sites": 4,
+      "zero_sites": 0,
+      "site_resample_mean_95_range": [
+        0.10459818816424593,
+        0.3720763735629696
+      ],
+      "geometric_relative_change_percent": 26.45019556344869,
+      "site_resample_relative_change_percent_95_range": [
+        11.026440333800059,
+        45.07437755333229
+      ]
+    },
+    "log_nutrient_effect_with_drought": {
+      "n_sites": 26,
+      "site_equal_mean": 0.22276188393133906,
+      "site_median": 0.24493946639248199,
+      "site_min_max": [
+        -0.7904873390885276,
+        0.9647966309392331
+      ],
+      "positive_sites": 23,
+      "negative_sites": 3,
+      "zero_sites": 0,
+      "site_resample_mean_95_range": [
+        0.09541797216834857,
+        0.34917188781437714
+      ],
+      "geometric_relative_change_percent": 24.95230068035744,
+      "site_resample_relative_change_percent_95_range": [
+        10.011857799121227,
+        41.789288790658844
+      ]
+    },
+    "log_drought_effect_without_nutrient": {
+      "n_sites": 26,
+      "site_equal_mean": -0.13633613769435557,
+      "site_median": -0.11568570427889213,
+      "site_min_max": [
+        -1.3372308758237672,
+        0.1946924591664887
+      ],
+      "positive_sites": 11,
+      "negative_sites": 15,
+      "zero_sites": 0,
+      "site_resample_mean_95_range": [
+        -0.27452433338834825,
+        -0.027346587213323822
+      ],
+      "geometric_relative_change_percent": -12.745071351621373,
+      "site_resample_relative_change_percent_95_range": [
+        -24.006648773333545,
+        -2.6976054581285482
+      ]
+    },
+    "log_drought_effect_with_nutrient": {
+      "n_sites": 26,
+      "site_equal_mean": -0.14825258745711095,
+      "site_median": -0.10786726825791826,
+      "site_min_max": [
+        -0.9787370978276713,
+        0.3727587317212002
+      ],
+      "positive_sites": 8,
+      "negative_sites": 18,
+      "zero_sites": 0,
+      "site_resample_mean_95_range": [
+        -0.267369064340804,
+        -0.0395642051174818
+      ],
+      "geometric_relative_change_percent": -13.778669683079217,
+      "site_resample_relative_change_percent_95_range": [
+        -23.46094590228467,
+        -3.8791762478451703
+      ]
+    },
+    "log_joint_vs_control": {
+      "n_sites": 26,
+      "site_equal_mean": 0.08642574623698349,
+      "site_median": 0.1097728748021467,
+      "site_min_max": [
+        -0.9385548963374388,
+        1.028386681962945
+      ],
+      "positive_sites": 17,
+      "negative_sites": 9,
+      "zero_sites": 0,
+      "site_resample_mean_95_range": [
+        -0.08578098420013529,
+        0.25729438661967025
+      ],
+      "geometric_relative_change_percent": 9.027040803153403,
+      "site_resample_relative_change_percent_95_range": [
+        -8.220477913619673,
+        29.342583797869636
+      ]
+    },
+    "additive_and_multiplicative_interaction_sign_agree_sites": 23
+  },
+  "prediction": {
+    "status": "HELDOUT_SITE_TRANSFER_COMPLETE",
+    "n_sites": 26,
+    "SSE_log_joint": {
+      "multiplicative_null": 0.9909157251917251,
+      "other_sites_intercept": 1.067781131252985,
+      "other_sites_AI": 1.046521590804378
+    },
+    "RMSE_log_joint": {
+      "multiplicative_null": 0.1952233164266113,
+      "other_sites_intercept": 0.2026536578702485,
+      "other_sites_AI": 0.20062609604822848
+    },
+    "intercept_vs_null": {
+      "gain": -0.0775700739297358,
+      "fixed_OOF_site_resample_95_range": [
+        -0.11996551767485746,
+        -0.004036958862406785
+      ],
+      "sites_lower_error": 13,
+      "sites_higher_error": 13
+    },
+    "AI_vs_null": {
+      "gain": -0.0561156354662693,
+      "fixed_OOF_site_resample_95_range": [
+        -0.14470716504618272,
+        0.07551565237597281
+      ],
+      "sites_lower_error": 7,
+      "sites_higher_error": 19
+    },
+    "AI_vs_intercept": {
+      "gain": 0.01991001697478978,
+      "fixed_OOF_site_resample_95_range": [
+        -0.0869460833901589,
+        0.1261800651024486
+      ],
+      "sites_lower_error": 12,
+      "sites_higher_error": 14
+    },
+    "descriptive_full_sample_AI_slope_log_interaction_per_AI": -0.06066740452606641,
+    "AI_min_max": [
+      0.1638,
+      3.764
+    ],
+    "conditional_on_single_arm_means_at_test_site": true
+  },
+  "bootstrap_draws": 10000,
+  "site_resampling_descriptive_not_randomized_block_inference": true,
+  "group_plot_block_matched_estimand_HOLD": true,
+  "no_FD_NDE_CE_SE_effect_fit": true,
+  "raw_source_rows_exported": false,
+  "group_data_support": {
+    "status": "GROUP_SOURCE_HOLD",
+    "failure_class": "ValueError",
+    "reason": "unexpected source numeric token in graminoids.biom_n: 'nd'"
+  },
+  "provenance": {
+    "run_id": 46273360653,
+    "job_id": 141379008597,
+    "artifact_id": 15314947885,
+    "artifact_digest": "sha256:699a4dfcff6270ee0ff05d27deb4aad5028d9d855b185fccf512e6c5a04a7acd",
+    "code_commit": "55abc5cb6a48db2a68ecff0d897968830c37508f",
+    "recovered_from_original_CI_stdout": true,
+    "source_inventory_run": 46272777973
+  }
+}

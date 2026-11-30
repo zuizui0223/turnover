@@ -1,0 +1,20 @@
+name: NPK-D original site identifier diagnosis
+on:
+  push:
+    branches: [analysis/npkd-resource-context-allocation-20261129]
+    paths:
+      - scripts/source/npkd_site_identifier_dictionary.py
+      - .github/workflows/npkd-site-identifier-diagnosis.yml
+  workflow_dispatch:
+jobs:
+  identifiers:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl==3.1.5
+      - run: python scripts/source/npkd_site_identifier_dictionary.py

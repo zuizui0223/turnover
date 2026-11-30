@@ -1,0 +1,26 @@
+name: NPK-D site-marginal factorial interaction and heldout transfer
+on:
+  push:
+    branches: [analysis/npkd-resource-context-allocation-20261129]
+    paths:
+      - scripts/analysis/npkd_site_marginal_interaction_transfer.py
+      - .github/workflows/npkd-site-marginal-interaction.yml
+  workflow_dispatch:
+jobs:
+  fixed-analysis:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.1.3 openpyxl==3.1.5
+      - run: python scripts/analysis/npkd_site_marginal_interaction_transfer.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: npkd-site-marginal-interaction-transfer-aggregate
+          path: results/npkd_site_marginal_interaction_transfer_20261129_v0_1.json
+          if-no-files-found: warn

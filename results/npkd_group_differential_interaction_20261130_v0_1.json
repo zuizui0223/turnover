@@ -1,0 +1,1012 @@
+{
+  "status": "GROUP_REPORTED_RECORDS_AND_ACCOUNTING_COMPLETE",
+  "source_version": "10.6084/m9.figshare.27249012.v1",
+  "source_total_replayed": true,
+  "source_support": {
+    "original_records": 491,
+    "original_distinct_site_year_plot_labels": 467,
+    "original_distinct_site_year_plot_treatment_record_keys": 491,
+    "cross_treatment_reused_plot_labels": 24,
+    "strict_site_year_plot_physical_identity_HOLD": true,
+    "treatment_specific_record_uniqueness_not_physical_plot_certification": true,
+    "source_sites": 26,
+    "source_distinct_first_years": 7,
+    "missing_mass_records": 0,
+    "complete_eligible_sites": 26,
+    "eligible_measured_source_records": 491,
+    "excluded_site_counts": {},
+    "original_measured_plots_per_context": [
+      123,
+      125,
+      123,
+      120
+    ],
+    "source_context_label_map": {
+      "control": "Control",
+      "nutrient": "Fertilization",
+      "drought": "Drought",
+      "joint": "Fertilization+Drought"
+    },
+    "source_block_key_available": false,
+    "min_measured_per_site_context": 3,
+    "max_measured_per_site_context": 10,
+    "country_suffix_unique_stem_matched_sites": 25,
+    "literal_and_format_only_crosswalk_initial_HOLD_preserved": true
+  },
+  "group_source_metadata": {
+    "graminoids": {
+      "source_sheet_body_rows": 115,
+      "record_status": {
+        "country_suffix_site_stem_matches": 432,
+        "valid_numeric_matched_records": 429,
+        "unresolved_keyed_mass": 3,
+        "records_with_unmatched_site_code": 28
+      },
+      "unresolved_nonnumeric_token_shapes": {
+        "nd": 4
+      },
+      "unmatched_site_code_count": 4,
+      "numeric_records_by_arm": [
+        108,
+        107,
+        106,
+        108
+      ],
+      "all_keyed_matched_records_by_arm": [
+        108,
+        108,
+        108,
+        108
+      ]
+    },
+    "forbs": {
+      "source_sheet_body_rows": 100,
+      "record_status": {
+        "country_suffix_site_stem_matches": 388,
+        "valid_numeric_matched_records": 370,
+        "unresolved_keyed_mass": 18,
+        "records_with_unmatched_site_code": 12
+      },
+      "unresolved_nonnumeric_token_shapes": {
+        "nd": 20
+      },
+      "unmatched_site_code_count": 1,
+      "numeric_records_by_arm": [
+        95,
+        92,
+        91,
+        92
+      ],
+      "all_keyed_matched_records_by_arm": [
+        97,
+        97,
+        97,
+        97
+      ]
+    },
+    "legumes": {
+      "source_sheet_body_rows": 29,
+      "record_status": {
+        "country_suffix_site_stem_matches": 116,
+        "valid_numeric_matched_records": 95,
+        "unresolved_keyed_mass": 21
+      },
+      "unresolved_nonnumeric_token_shapes": {
+        "nd": 21
+      },
+      "unmatched_site_code_count": 0,
+      "numeric_records_by_arm": [
+        29,
+        26,
+        22,
+        18
+      ],
+      "all_keyed_matched_records_by_arm": [
+        29,
+        29,
+        29,
+        29
+      ]
+    },
+    "woody": {
+      "source_sheet_body_rows": 11,
+      "record_status": {
+        "country_suffix_site_stem_matches": 24,
+        "valid_numeric_matched_records": 18,
+        "unresolved_keyed_mass": 6,
+        "records_with_unmatched_site_code": 20
+      },
+      "unresolved_nonnumeric_token_shapes": {
+        "nd": 9
+      },
+      "unmatched_site_code_count": 1,
+      "numeric_records_by_arm": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "all_keyed_matched_records_by_arm": [
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  },
+  "primary_reported_numeric_records": {
+    "n_sites": 15,
+    "excluded_site_counts": {
+      "fewer_than_3_numeric_in_any_group_arm": 11
+    },
+    "exact_count_sensitivity": false,
+    "minimum_numeric_records_per_group_arm": 3,
+    "unconditional_share_inferred": false,
+    "group_record_counts_equal_total_all_arms_required": false,
+    "status": "PAIRED_SITE_REPORTED_NUMERIC_CONTRAST_COMPLETE",
+    "bootstrap_draws": 10000,
+    "log_contrasts": {
+      "log_interaction": {
+        "graminoids": {
+          "mean": 0.04008563382959902,
+          "median": 0.008139409728965319,
+          "min_max": [
+            -0.5543376285104937,
+            0.4916016718038394
+          ],
+          "positive_sites": 8,
+          "negative_sites": 7,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.12885665334317872,
+            0.2016795434987034
+          ],
+          "geometric_relative_change_percent": 4.089990662119138,
+          "geometric_relative_change_95_interval_percent": [
+            -12.090002744389684,
+            22.345588089377376
+          ]
+        },
+        "forbs": {
+          "mean": -0.04455056787052263,
+          "median": -0.27149839897322003,
+          "min_max": [
+            -4.432649343409549,
+            4.459921844624262
+          ],
+          "positive_sites": 5,
+          "negative_sites": 10,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.9132783678595862,
+            0.8442134492345031
+          ],
+          "geometric_relative_change_percent": -4.357276561779698,
+          "geometric_relative_change_95_interval_percent": [
+            -59.879323770306094,
+            132.6147461765189
+          ]
+        },
+        "graminoids_minus_forbs": {
+          "mean": 0.08463620170012168,
+          "median": 0.4295384265609914,
+          "min_max": [
+            -4.930583512681252,
+            4.854397725847972
+          ],
+          "positive_sites": 10,
+          "negative_sites": 5,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.912260827710796,
+            1.0474796655828202
+          ],
+          "geometric_relative_change_percent": 8.832106531716747,
+          "geometric_relative_change_95_interval_percent": [
+            -59.83847859416668,
+            185.04579500001702
+          ]
+        },
+        "same_site_total": {
+          "mean": -0.04248728561185627,
+          "median": -0.07518561817038183,
+          "min_max": [
+            -0.31319349974684485,
+            0.5473083154555889
+          ],
+          "positive_sites": 4,
+          "negative_sites": 11,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.13368543408976835,
+            0.07031268410970629
+          ],
+          "geometric_relative_change_percent": -4.159734905321623,
+          "geometric_relative_change_95_interval_percent": [
+            -12.513477590128485,
+            7.28435899557775
+          ]
+        }
+      },
+      "log_nutrient_without_drought": {
+        "graminoids": {
+          "mean": 0.29414634521291816,
+          "median": 0.32505821969476933,
+          "min_max": [
+            -0.15419774861830504,
+            0.6417626763028359
+          ],
+          "positive_sites": 13,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            0.16981101486657116,
+            0.4120808969055257
+          ],
+          "geometric_relative_change_percent": 34.19802816871847,
+          "geometric_relative_change_95_interval_percent": [
+            18.50808674903585,
+            50.9956582203045
+          ]
+        },
+        "forbs": {
+          "mean": 0.11776700168457506,
+          "median": 0.10843224751761404,
+          "min_max": [
+            -2.5317286275415123,
+            2.106728420057302
+          ],
+          "positive_sites": 11,
+          "negative_sites": 4,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.39209530789682884,
+            0.5875877222393093
+          ],
+          "geometric_relative_change_percent": 12.498196192632692,
+          "geometric_relative_change_95_interval_percent": [
+            -32.43602829085403,
+            79.96419388249454
+          ]
+        },
+        "graminoids_minus_forbs": {
+          "mean": 0.1763793435283431,
+          "median": 0.2893449023634509,
+          "min_max": [
+            -1.5126883596335183,
+            3.0040821547287084
+          ],
+          "positive_sites": 10,
+          "negative_sites": 5,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.26401517417142106,
+            0.6945759188631402
+          ],
+          "geometric_relative_change_percent": 19.28904881188386,
+          "geometric_relative_change_95_interval_percent": [
+            -23.203811361701682,
+            100.2859518872034
+          ]
+        },
+        "same_site_total": {
+          "mean": 0.29895070631990706,
+          "median": 0.1982242290893268,
+          "min_max": [
+            -0.27282742227063483,
+            1.1359669581348317
+          ],
+          "positive_sites": 14,
+          "negative_sites": 1,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            0.14562586721820453,
+            0.4703306099194489
+          ],
+          "geometric_relative_change_percent": 34.844315210925146,
+          "geometric_relative_change_95_interval_percent": [
+            15.676332400124235,
+            60.05232546203535
+          ]
+        }
+      },
+      "log_nutrient_with_drought": {
+        "graminoids": {
+          "mean": 0.3342319790425173,
+          "median": 0.22268397739678836,
+          "min_max": [
+            -0.22604927448798584,
+            1.1333643481066753
+          ],
+          "positive_sites": 13,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            0.16048738142380164,
+            0.5287417263030921
+          ],
+          "geometric_relative_change_percent": 39.68671498956709,
+          "geometric_relative_change_95_interval_percent": [
+            17.4082957791876,
+            69.67959311374533
+          ]
+        },
+        "forbs": {
+          "mean": 0.0732164338140525,
+          "median": 0.26752493074590245,
+          "min_max": [
+            -3.6959969218828004,
+            1.9281932170827498
+          ],
+          "positive_sites": 8,
+          "negative_sites": 7,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.6261271212493715,
+            0.6431526728632243
+          ],
+          "geometric_relative_change_percent": 7.596338657506176,
+          "geometric_relative_change_95_interval_percent": [
+            -46.53415361400886,
+            90.2469297911097
+          ]
+        },
+        "graminoids_minus_forbs": {
+          "mean": 0.2610155452284647,
+          "median": 0.27734144360081725,
+          "min_max": [
+            -1.9265013579525436,
+            4.2411694068761925
+          ],
+          "positive_sites": 9,
+          "negative_sites": 6,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.38358654869887376,
+            1.007845203769636
+          ],
+          "geometric_relative_change_percent": 29.82478468362102,
+          "geometric_relative_change_95_interval_percent": [
+            -31.858689992064654,
+            173.96911738381095
+          ]
+        },
+        "same_site_total": {
+          "mean": 0.2564634207080508,
+          "median": 0.2574465431682009,
+          "min_max": [
+            -0.21216609522720287,
+            0.9647966309392331
+          ],
+          "positive_sites": 14,
+          "negative_sites": 1,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            0.13301366265020906,
+            0.3969687838072514
+          ],
+          "geometric_relative_change_percent": 29.235149163254377,
+          "geometric_relative_change_95_interval_percent": [
+            14.226560459968399,
+            48.73095011865784
+          ]
+        }
+      },
+      "log_drought_without_nutrient": {
+        "graminoids": {
+          "mean": -0.11468022414503105,
+          "median": -0.05556031944758644,
+          "min_max": [
+            -0.5838105165224796,
+            0.21185040655297094
+          ],
+          "positive_sites": 7,
+          "negative_sites": 8,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.24299184767182852,
+            -0.0021932292815318145
+          ],
+          "geometric_relative_change_percent": -10.834877314351777,
+          "geometric_relative_change_95_interval_percent": [
+            -21.572209256362616,
+            -0.21908259115593498
+          ]
+        },
+        "forbs": {
+          "mean": -0.27508721891770865,
+          "median": 0.10546368821401808,
+          "min_max": [
+            -3.729274417487623,
+            0.7581586267477118
+          ],
+          "positive_sites": 8,
+          "negative_sites": 7,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.8583939631722983,
+            0.11428158870906524
+          ],
+          "geometric_relative_change_percent": -24.049412294453926,
+          "geometric_relative_change_95_interval_percent": [
+            -57.61577577592172,
+            12.106776046580366
+          ]
+        },
+        "graminoids_minus_forbs": {
+          "mean": 0.16040699477267753,
+          "median": -0.1264863323991987,
+          "min_max": [
+            -1.1746027440744675,
+            3.811737491320241
+          ],
+          "positive_sites": 5,
+          "negative_sites": 10,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.2673847821867523,
+            0.7841421315463131
+          ],
+          "geometric_relative_change_percent": 17.398858098812568,
+          "geometric_relative_change_95_interval_percent": [
+            -23.462148921891544,
+            119.05269504885749
+          ]
+        },
+        "same_site_total": {
+          "mean": -0.11143599332698644,
+          "median": -0.09376688057731819,
+          "min_max": [
+            -0.5497739791650824,
+            0.18392474761888744
+          ],
+          "positive_sites": 6,
+          "negative_sites": 9,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.2355685740779721,
+            0.000019903138930544416
+          ],
+          "geometric_relative_change_percent": -10.545135334638964,
+          "geometric_relative_change_95_interval_percent": [
+            -20.98785207008974,
+            0.001990333699932812
+          ]
+        }
+      },
+      "log_drought_with_nutrient": {
+        "graminoids": {
+          "mean": -0.07459459031543204,
+          "median": -0.0346630754419035,
+          "min_max": [
+            -0.687484257473538,
+            0.38387190676103167
+          ],
+          "positive_sites": 5,
+          "negative_sites": 10,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.22069890196347863,
+            0.06742952156001367
+          ],
+          "geometric_relative_change_percent": -7.188032122641692,
+          "geometric_relative_change_95_interval_percent": [
+            -19.804188804604696,
+            6.975486228712905
+          ]
+        },
+        "forbs": {
+          "mean": -0.3196377867882311,
+          "median": -0.2443725517361246,
+          "min_max": [
+            -3.674490716661837,
+            0.8151566511754069
+          ],
+          "positive_sites": 4,
+          "negative_sites": 11,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.9151928466153318,
+            0.13572232157181402
+          ],
+          "geometric_relative_change_percent": -27.358789451081606,
+          "geometric_relative_change_95_interval_percent": [
+            -59.95606047378157,
+            14.536380661243776
+          ]
+        },
+        "graminoids_minus_forbs": {
+          "mean": 0.24504319647279912,
+          "median": 0.3563744871438739,
+          "min_max": [
+            -1.2659792648391406,
+            3.6797949817735036
+          ],
+          "positive_sites": 9,
+          "negative_sites": 6,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.2563375670926671,
+            0.8675471500078492
+          ],
+          "geometric_relative_change_percent": 27.76765031311865,
+          "geometric_relative_change_95_interval_percent": [
+            -22.611931195909552,
+            138.1063293781187
+          ]
+        },
+        "same_site_total": {
+          "mean": -0.1539232789388427,
+          "median": -0.1075802761718867,
+          "min_max": [
+            -0.6197831769812971,
+            0.3727587317212002
+          ],
+          "positive_sites": 4,
+          "negative_sites": 11,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.2871160324424987,
+            -0.02396037546193674
+          ],
+          "geometric_relative_change_percent": -14.266220564632203,
+          "geometric_relative_change_95_interval_percent": [
+            -24.95753498198806,
+            -2.3675604605378586
+          ]
+        }
+      },
+      "log_joint_vs_control": {
+        "graminoids": {
+          "mean": 0.21955175489748616,
+          "median": 0.13077307455196152,
+          "min_max": [
+            -0.5542517142809356,
+            1.0256345830638676
+          ],
+          "positive_sites": 11,
+          "negative_sites": 4,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            0.023793413616832418,
+            0.42359360717549
+          ],
+          "geometric_relative_change_percent": 24.55183079599925,
+          "geometric_relative_change_95_interval_percent": [
+            2.4078735314327018,
+            52.74407266834462
+          ]
+        },
+        "forbs": {
+          "mean": -0.20187078510365605,
+          "median": -0.11137686384397183,
+          "min_max": [
+            -2.9378382951350885,
+            1.709802558742628
+          ],
+          "positive_sites": 6,
+          "negative_sites": 9,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.7790670407630315,
+            0.3259016400719907
+          ],
+          "geometric_relative_change_percent": -18.27994843997439,
+          "geometric_relative_change_95_interval_percent": [
+            -54.11661150089292,
+            38.52791062183416
+          ]
+        },
+        "graminoids_minus_forbs": {
+          "mean": 0.42142254000114215,
+          "median": 0.5027046633159795,
+          "min_max": [
+            -1.6017964872977757,
+            3.066566662801725
+          ],
+          "positive_sites": 10,
+          "negative_sites": 5,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.10055802228499819,
+            0.9874580483661042
+          ],
+          "geometric_relative_change_percent": 52.41281474781317,
+          "geometric_relative_change_95_interval_percent": [
+            -9.566736055565462,
+            168.44021718527017
+          ]
+        },
+        "same_site_total": {
+          "mean": 0.1450274273810643,
+          "median": 0.09993130945056539,
+          "min_max": [
+            -0.4515452456450353,
+            1.028386681962945
+          ],
+          "positive_sites": 9,
+          "negative_sites": 6,
+          "zero_sites": 0,
+          "paired_site_mean_95_interval": [
+            -0.04108653010108017,
+            0.3373643027842303
+          ],
+          "geometric_relative_change_percent": 15.607127784066662,
+          "geometric_relative_change_95_interval_percent": [
+            -4.025392057059847,
+            40.12494498413297
+          ]
+        }
+      }
+    },
+    "opposite_sign_group_log_interaction_sites": 11,
+    "positive_differential_interaction_sites": 10
+  },
+  "equal_count_sensitivity": {
+    "n_sites": 5,
+    "excluded_site_counts": {
+      "fewer_than_3_numeric_in_any_group_arm": 11,
+      "numeric_count_not_equal_total_in_every_arm": 10
+    },
+    "exact_count_sensitivity": true,
+    "minimum_numeric_records_per_group_arm": 3,
+    "unconditional_share_inferred": false,
+    "group_record_counts_equal_total_all_arms_required": true,
+    "status": "SMALL_SUPPORT_DESCRIPTIVE_ONLY",
+    "bootstrap_draws": 0,
+    "log_contrasts": {
+      "log_interaction": {
+        "graminoids": {
+          "mean": -0.05736822369725534,
+          "median": -0.060940121821781545,
+          "min_max": [
+            -0.5543376285104937,
+            0.3761821957220133
+          ],
+          "positive_sites": 2,
+          "negative_sites": 3,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -5.575368852382685
+        },
+        "forbs": {
+          "mean": -0.10542220282967714,
+          "median": -0.3736102494859477,
+          "min_max": [
+            -0.5881159921005432,
+            0.5823956307902485
+          ],
+          "positive_sites": 2,
+          "negative_sites": 3,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -10.005551674231274
+        },
+        "graminoids_minus_forbs": {
+          "mean": 0.0480539791324218,
+          "median": 0.4295384265609914,
+          "min_max": [
+            -1.1367332593007422,
+            0.8838989183255892
+          ],
+          "positive_sites": 3,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 4.922729017474363
+        },
+        "same_site_total": {
+          "mean": -0.11369744176613902,
+          "median": -0.07778315789849444,
+          "min_max": [
+            -0.31319349974684485,
+            -0.003154352399840299
+          ],
+          "positive_sites": 0,
+          "negative_sites": 5,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -10.747204328288333
+        }
+      },
+      "log_nutrient_without_drought": {
+        "graminoids": {
+          "mean": 0.21743252926663087,
+          "median": 0.2194332366788112,
+          "min_max": [
+            -0.15419774861830504,
+            0.5604062610575378
+          ],
+          "positive_sites": 4,
+          "negative_sites": 1,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 24.288156854776176
+        },
+        "forbs": {
+          "mean": 0.2897015289947074,
+          "median": 0.13299568789215277,
+          "min_max": [
+            0.0784409459329014,
+            0.664105576481143
+          ],
+          "positive_sites": 5,
+          "negative_sites": 0,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 33.602866269148045
+        },
+        "graminoids_minus_forbs": {
+          "mean": -0.07226899972807654,
+          "median": 0.024800295674988426,
+          "min_max": [
+            -0.6187309357680308,
+            0.427410573165385
+          ],
+          "positive_sites": 3,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -6.97193830827479
+        },
+        "same_site_total": {
+          "mean": 0.3345087733297798,
+          "median": 0.40877489053849203,
+          "min_max": [
+            0.16823793133626186,
+            0.48107514588414135
+          ],
+          "positive_sites": 5,
+          "negative_sites": 0,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 39.72538482583066
+        }
+      },
+      "log_nutrient_with_drought": {
+        "graminoids": {
+          "mean": 0.1600643055693755,
+          "median": 0.15849311485702966,
+          "min_max": [
+            -0.22604927448798584,
+            0.6163344381325815
+          ],
+          "positive_sites": 4,
+          "negative_sites": 1,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 17.358633670294445
+        },
+        "forbs": {
+          "mean": 0.18427932616503034,
+          "median": -0.043183535453849675,
+          "min_max": [
+            -0.5096750461676418,
+            1.2465012072713915
+          ],
+          "positive_sites": 2,
+          "negative_sites": 3,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 20.235162446334343
+        },
+        "graminoids_minus_forbs": {
+          "mean": -0.024215020595654835,
+          "median": 0.2651679825575579,
+          "min_max": [
+            -1.4725504817593773,
+            0.8569489997263764
+          ],
+          "positive_sites": 3,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -2.3924189209822897
+        },
+        "same_site_total": {
+          "mean": 0.22081133156364077,
+          "median": 0.10303817005383209,
+          "min_max": [
+            0.06748050919495974,
+            0.47792079348430105
+          ],
+          "positive_sites": 5,
+          "negative_sites": 0,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 24.708812220111458
+        }
+      },
+      "log_drought_without_nutrient": {
+        "graminoids": {
+          "mean": -0.15279923174738813,
+          "median": 0.02866693670167919,
+          "min_max": [
+            -0.5838105165224796,
+            0.10351501484676007
+          ],
+          "positive_sites": 3,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -14.169797568798659
+        },
+        "forbs": {
+          "mean": -0.01316591546154191,
+          "median": 0.12923769774982308,
+          "min_max": [
+            -0.7386378898708603,
+            0.23276102038515845
+          ],
+          "positive_sites": 4,
+          "negative_sites": 1,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -1.3079623914109753
+        },
+        "graminoids_minus_forbs": {
+          "mean": -0.13963331628584622,
+          "median": -0.12924600553839838,
+          "min_max": [
+            -0.5275244311817149,
+            0.1548273733483807
+          ],
+          "positive_sites": 1,
+          "negative_sites": 4,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -13.032292664173687
+        },
+        "same_site_total": {
+          "mean": -0.08075486577771489,
+          "median": 0.06275584503140319,
+          "min_max": [
+            -0.5420000190828027,
+            0.17062692050852668
+          ],
+          "positive_sites": 3,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -7.758021961210693
+        }
+      },
+      "log_drought_with_nutrient": {
+        "graminoids": {
+          "mean": -0.21016745544464346,
+          "median": -0.0346630754419035,
+          "min_max": [
+            -0.687484257473538,
+            0.15440585447606026
+          ],
+          "positive_sites": 1,
+          "negative_sites": 4,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -18.955147941084867
+        },
+        "forbs": {
+          "mean": -0.11858811829121896,
+          "median": -0.37870157061942766,
+          "min_max": [
+            -0.3939855576901721,
+            0.8151566511754069
+          ],
+          "positive_sites": 1,
+          "negative_sites": 4,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -11.182645212690105
+        },
+        "graminoids_minus_forbs": {
+          "mean": -0.0915793371534245,
+          "median": 0.3563744871438739,
+          "min_max": [
+            -1.2659792648391406,
+            0.39877840621218485
+          ],
+          "positive_sites": 3,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -8.751108099320792
+        },
+        "same_site_total": {
+          "mean": -0.19445230754385393,
+          "median": -0.06798787486296387,
+          "min_max": [
+            -0.6197831769812971,
+            0.12701444161737818
+          ],
+          "positive_sites": 2,
+          "negative_sites": 3,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -17.671455817494234
+        }
+      },
+      "log_joint_vs_control": {
+        "graminoids": {
+          "mean": 0.0072650738219874,
+          "median": -0.12253425964122577,
+          "min_max": [
+            -0.5542517142809356,
+            0.714812115533598
+          ],
+          "positive_sites": 2,
+          "negative_sites": 3,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 0.7291528497057417
+        },
+        "forbs": {
+          "mean": 0.17111341070348846,
+          "median": -0.11137686384397183,
+          "min_max": [
+            -0.31554461175727067,
+            1.47926222765655
+          ],
+          "positive_sites": 2,
+          "negative_sites": 3,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 18.6625317402844
+        },
+        "graminoids_minus_forbs": {
+          "mean": -0.16384833688150105,
+          "median": -0.26235644862415697,
+          "min_max": [
+            -1.6017964872977757,
+            0.8261889793775699
+          ],
+          "positive_sites": 2,
+          "negative_sites": 3,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": -15.112924549620498
+        },
+        "same_site_total": {
+          "mean": 0.14005646578592587,
+          "median": 0.13023635422636293,
+          "min_max": [
+            -0.4515452456450353,
+            0.5832249377674965
+          ],
+          "positive_sites": 3,
+          "negative_sites": 2,
+          "zero_sites": 0,
+          "geometric_relative_change_percent": 15.033875180510204
+        }
+      }
+    },
+    "opposite_sign_group_log_interaction_sites": 4,
+    "positive_differential_interaction_sites": 3
+  },
+  "aggregate_source_mass_accounting": {
+    "n_site_arms": 104,
+    "arm_diagnostics": {
+      "has_unresolved_keyed_mass": 35,
+      "mass_closure_only": 34,
+      "any_group_count_exceeds_total": 4
+    },
+    "qualified_arms_by_context": {
+      "control": 9,
+      "nutrient": 8,
+      "drought": 3,
+      "joint": 5
+    },
+    "qualified_arm_count": 25,
+    "qualified_arms_without_numeric_records_by_group": {
+      "woody": 25,
+      "legumes": 16,
+      "graminoids": 4
+    },
+    "all_four_arms_closure_sites": 2,
+    "matched_numeric_arm_relative_reported_sum_minus_total_quantiles": [
+      -0.6942943364446628,
+      -0.065210196050898,
+      -0.005485598585958238,
+      -9.01246493861111e-17,
+      2.464395229982964
+    ],
+    "n_arms_with_any_matched_numeric_record": 100,
+    "unconditional_allocation_certified": false,
+    "no_inference_of_absence_from_unreported_rows": true,
+    "status": "INSUFFICIENT_ALL_ARM_MASS_CLOSURE_SUPPORT"
+  },
+  "strict_plot_block_allocation_HOLD": true,
+  "exact_string_group_site_crosswalk_HOLD": true,
+  "format_only_unique_site_crosswalk": true,
+  "nd_meaning_unresolved": true,
+  "no_zero_fill": true,
+  "no_CE_SE_FD_effect": true,
+  "raw_rows_exported": false,
+  "provenance": {
+    "run_id": 46444453019,
+    "job_id": 141937968034,
+    "artifact_id": 15391476692,
+    "artifact_digest": "sha256:8e0cbc1f9570fa825bec57ccc692d265e97bbc9737097f2847d42266f40531a0",
+    "code_commit": "fc569d6dacb201c40f67f884fa73767d3a223f59",
+    "recovered_from_verified_CI_stdout": true,
+    "identifier_only_diagnosis_run": 46444252758,
+    "exact_string_source_run": 46443844712,
+    "format_only_source_run": 46444044719
+  }
+}

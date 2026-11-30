@@ -1,0 +1,2376 @@
+{
+  "status": "BIOCON_LONG_TERM_ALLOCATION_COMPLETE",
+  "source_support": {
+    "source_csv_md5": "8185b8effca37c8740ad065c53eb75d2",
+    "original_rows": 17808,
+    "original_16_species_plots": 48,
+    "original_August_plot_years": 1152,
+    "source_counts_by_status": {
+      "qualified": 1150,
+      "species_sum_mismatch": 1,
+      "missing_total_or_species_mass": 1
+    },
+    "source_counts_by_treatment": [
+      {
+        "co2": "Camb",
+        "N": "Namb",
+        "qualified": 287,
+        "missing_total_or_species_mass": 1
+      },
+      {
+        "co2": "Camb",
+        "N": "Nenrich",
+        "qualified": 287,
+        "species_sum_mismatch": 1
+      },
+      {
+        "co2": "Cenrich",
+        "N": "Namb",
+        "qualified": 288
+      },
+      {
+        "co2": "Cenrich",
+        "N": "Nenrich",
+        "qualified": 288
+      }
+    ],
+    "original_functional_groups": 4,
+    "species_per_group": 4,
+    "original_sown_composition_fixed": true,
+    "source_continuous_trait_timing_HOLD_unchanged": true,
+    "no_raw_observations_exported": true,
+    "common_years": [
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "n_common_years": 24,
+    "n_common_year_plot_records": 1150,
+    "n_distinct_qualified_common_year_plots": 48,
+    "n_ring_year_N_contrasts": 144,
+    "ring_clusters": 6
+  },
+  "N_effects": {
+    "all": {
+      "n_common_years": 24,
+      "ambient_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 2.6692675925925897,
+          "descriptive_ring_resample_95_interval": [
+            -31.40179618055555,
+            23.26814062499999
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.08497088490890879,
+          "descriptive_ring_resample_95_interval": [
+            -0.13636698941338435,
+            -0.0523273439239717
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.1308388918690807,
+          "descriptive_ring_resample_95_interval": [
+            -0.1797660179116426,
+            -0.09701640411228163
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.045868006960171924,
+          "descriptive_ring_resample_95_interval": [
+            0.043399028498258295,
+            0.049515932193947516
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.3230968825847726,
+          "descriptive_ring_resample_95_interval": [
+            -0.40881223089601454,
+            -0.2410634571478172
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.3031161246842295,
+          "descriptive_ring_resample_95_interval": [
+            -0.39772898060183337,
+            -0.21787048269836765
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.9710648148148149,
+          "descriptive_ring_resample_95_interval": [
+            -1.2916666666666667,
+            -0.5694444444444445
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.010716890181869934,
+          "descriptive_ring_resample_95_interval": [
+            -0.005531409002548798,
+            0.026630665604093953
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 62.012693865740744,
+          "descriptive_ring_resample_95_interval": [
+            52.641875,
+            68.206796875
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": 10.225335995370367,
+          "descriptive_ring_resample_95_interval": [
+            -43.29037881944444,
+            57.75770624999999
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -69.5342252314815,
+          "descriptive_ring_resample_95_interval": [
+            -87.02633645833333,
+            -57.12444444444446
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": -0.03453703703703859,
+          "descriptive_ring_resample_95_interval": [
+            -8.1321875,
+            8.133680555555554
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.16637113383020058,
+          "descriptive_ring_resample_95_interval": [
+            0.15046932446201783,
+            0.19399400473584275
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.0076633712528270835,
+          "descriptive_ring_resample_95_interval": [
+            -0.0634373127168522,
+            0.028600856682408592
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.15390449179514665,
+          "descriptive_ring_resample_95_interval": [
+            -0.19260752918123245,
+            -0.12952662020464367
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": -0.00480327078222685,
+          "descriptive_ring_resample_95_interval": [
+            -0.02273634073841635,
+            0.009356600206082685
+          ]
+        }
+      },
+      "enriched_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 0.401998958333337,
+          "descriptive_ring_resample_95_interval": [
+            -72.82414270833333,
+            53.98829166666667
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.04486700336034372,
+          "descriptive_ring_resample_95_interval": [
+            -0.09768421591117644,
+            -0.011982384557719055
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.06553529684490049,
+          "descriptive_ring_resample_95_interval": [
+            -0.10863666238623643,
+            -0.030828902352977552
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.020668293484556757,
+          "descriptive_ring_resample_95_interval": [
+            0.010952446475059947,
+            0.03220591618335185
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.13090148739970478,
+          "descriptive_ring_resample_95_interval": [
+            -0.3736148741062504,
+            0.005620051256612922
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.14786917916492007,
+          "descriptive_ring_resample_95_interval": [
+            -0.25148489295133275,
+            -0.06117069248765569
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.6354166666666666,
+          "descriptive_ring_resample_95_interval": [
+            -1,
+            -0.4375
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.005315430471981679,
+          "descriptive_ring_resample_95_interval": [
+            -0.007484146512938455,
+            0.013041023927870753
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 46.83083645833333,
+          "descriptive_ring_resample_95_interval": [
+            41.91489583333333,
+            53.58656250000001
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -5.620802083333335,
+          "descriptive_ring_resample_95_interval": [
+            -50.56687500000001,
+            44.02520833333333
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -65.42309687499998,
+          "descriptive_ring_resample_95_interval": [
+            -74.08685104166665,
+            -56.92339583333334
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 24.61506145833334,
+          "descriptive_ring_resample_95_interval": [
+            -1.7569791666666659,
+            50.63058020833335
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.12172932269285992,
+          "descriptive_ring_resample_95_interval": [
+            0.06999704241060446,
+            0.18824394348158532
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.015307058643423613,
+          "descriptive_ring_resample_95_interval": [
+            -0.03847015445732359,
+            0.028702555857019613
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.13452863296543002,
+          "descriptive_ring_resample_95_interval": [
+            -0.1539927862760054,
+            -0.11560346935092962
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.028106368915993763,
+          "descriptive_ring_resample_95_interval": [
+            0.0019024201243870154,
+            0.06551281554028873
+          ]
+        }
+      },
+      "all_rings": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 1.5356332754629627,
+          "descriptive_ring_resample_95_interval": [
+            -35.07743755787037,
+            31.782695138888883
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.06491894413462625,
+          "descriptive_ring_resample_95_interval": [
+            -0.0932091902751046,
+            -0.03662869799414792
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.09818709435699058,
+          "descriptive_ring_resample_95_interval": [
+            -0.12494665666242724,
+            -0.07142753205155396
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.03326815022236434,
+          "descriptive_ring_resample_95_interval": [
+            0.028491416040025544,
+            0.03882195629008661
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.22699918499223867,
+          "descriptive_ring_resample_95_interval": [
+            -0.3352972945850667,
+            -0.13583523514039522
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.22549265192457477,
+          "descriptive_ring_resample_95_interval": [
+            -0.2871881016524319,
+            -0.16379720219671765
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.8032407407407408,
+          "descriptive_ring_resample_95_interval": [
+            -1.0173611111111112,
+            -0.5891203703703703
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.008016160326925805,
+          "descriptive_ring_resample_95_interval": [
+            -0.0007650471809828542,
+            0.016797367834834466
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 54.42176516203704,
+          "descriptive_ring_resample_95_interval": [
+            49.736355729166675,
+            58.96119658564815
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": 2.302266956018514,
+          "descriptive_ring_resample_95_interval": [
+            -30.304427777777782,
+            34.90896168981481
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -67.47866105324074,
+          "descriptive_ring_resample_95_interval": [
+            -76.14269010416666,
+            -59.63443651620372
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 12.290262210648152,
+          "descriptive_ring_resample_95_interval": [
+            -0.8957581018518522,
+            23.960174363425935
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.14405022826153024,
+          "descriptive_ring_resample_95_interval": [
+            0.11708829803739595,
+            0.17730753865589294
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.011485214948125348,
+          "descriptive_ring_resample_95_interval": [
+            -0.03898608949224512,
+            0.01504993167080865
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.14421656238028832,
+          "descriptive_ring_resample_95_interval": [
+            -0.16356808107333123,
+            -0.12730485806334424
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.011651549066883456,
+          "descriptive_ring_resample_95_interval": [
+            -0.004299006993183335,
+            0.02862366037562601
+          ]
+        }
+      },
+      "CO2_modification_of_N_effect": {
+        "B": {
+          "mean_N_enriched_minus_ambient": -2.2672686342592527,
+          "descriptive_ring_resample_95_interval": [
+            -73.11784953703703,
+            58.22685509259259
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": 0.04010388154856507,
+          "descriptive_ring_resample_95_interval": [
+            -0.01678959486938561,
+            0.09668437382952173
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": 0.06530359502418022,
+          "descriptive_ring_resample_95_interval": [
+            0.011784470413306963,
+            0.11882271963505352
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": -0.025199713475615167,
+          "descriptive_ring_resample_95_interval": [
+            -0.03491556048511198,
+            -0.015271048112032594
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": 0.1921953951850678,
+          "descriptive_ring_resample_95_interval": [
+            -0.02440082400058824,
+            0.3745232948887547
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": 0.15524694551930943,
+          "descriptive_ring_resample_95_interval": [
+            0.0318560460635951,
+            0.27863784497502364
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": 0.33564814814814825,
+          "descriptive_ring_resample_95_interval": [
+            -0.09259259259259256,
+            0.7638888888888888
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": -0.005401459709888255,
+          "descriptive_ring_resample_95_interval": [
+            -0.02296387472570557,
+            0.012160955305929066
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": -15.181857407407414,
+          "descriptive_ring_resample_95_interval": [
+            -24.260720254629625,
+            -5.811038541666655
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -15.846138078703703,
+          "descriptive_ring_resample_95_interval": [
+            -81.0595275462963,
+            49.367251388888896
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": 4.111128356481515,
+          "descriptive_ring_resample_95_interval": [
+            -11.577320717592556,
+            21.603239583333334
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 24.649598495370377,
+          "descriptive_ring_resample_95_interval": [
+            -0.9811388888888848,
+            50.20976875000001
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": -0.044641811137340656,
+          "descriptive_ring_resample_95_interval": [
+            -0.09856567158560926,
+            0.021872809651384717
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.00764368739059653,
+          "descriptive_ring_resample_95_interval": [
+            -0.05994178825267896,
+            0.04813025407342859
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": 0.019375858829716625,
+          "descriptive_ring_resample_95_interval": [
+            -0.014447549804171594,
+            0.058078896215802395
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.03290963969822061,
+          "descriptive_ring_resample_95_interval": [
+            0.0025467872242500144,
+            0.0671274510196311
+          ]
+        }
+      },
+      "overall_arm_means": {
+        "Namb": {
+          "B": 456.14668090277803,
+          "H_species": 1.2702864395027893,
+          "H_guild": 0.9081311542837042,
+          "H_within": 0.362155285219085,
+          "effective_species": 3.8207734029356564,
+          "effective_guilds": 2.544028734881655,
+          "realized_richness": 7.715277777777778,
+          "top_species_share": 0.5182067505417107,
+          "mass_C3": 105.01893379629628,
+          "mass_C4": 183.72025462962964,
+          "mass_legume": 141.6656001157408,
+          "mass_forb": 25.741892361111123,
+          "share_C3": 0.26668189390644137,
+          "share_C4": 0.34984401537556153,
+          "share_legume": 0.31671615376121753,
+          "share_forb": 0.06675793695677973
+        },
+        "Nenrich": {
+          "B": 457.68231417824063,
+          "H_species": 1.205367495368163,
+          "H_guild": 0.8099440599267136,
+          "H_within": 0.3954234354414494,
+          "effective_species": 3.5937742179434173,
+          "effective_guilds": 2.3185360829570794,
+          "realized_richness": 6.912037037037037,
+          "top_species_share": 0.5262229108686369,
+          "mass_C3": 159.44069895833326,
+          "mass_C4": 186.02252158564815,
+          "mass_legume": 74.18693906250002,
+          "mass_forb": 38.032154571759264,
+          "share_C3": 0.41073212216797145,
+          "share_C4": 0.33835880042743616,
+          "share_legume": 0.17249959138092896,
+          "share_forb": 0.07840948602366318
+        }
+      },
+      "ring_sign_counts": {
+        "B": {
+          "positive": 4,
+          "negative": 2
+        },
+        "H_species": {
+          "positive": 0,
+          "negative": 6
+        },
+        "H_guild": {
+          "positive": 0,
+          "negative": 6
+        },
+        "H_within": {
+          "positive": 6,
+          "negative": 0
+        },
+        "effective_species": {
+          "positive": 1,
+          "negative": 5
+        },
+        "effective_guilds": {
+          "positive": 0,
+          "negative": 6
+        },
+        "realized_richness": {
+          "positive": 0,
+          "negative": 6
+        },
+        "top_species_share": {
+          "positive": 4,
+          "negative": 2
+        },
+        "mass_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "mass_C4": {
+          "positive": 3,
+          "negative": 3
+        },
+        "mass_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "mass_forb": {
+          "positive": 3,
+          "negative": 3
+        },
+        "share_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "share_C4": {
+          "positive": 3,
+          "negative": 3
+        },
+        "share_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "share_forb": {
+          "positive": 4,
+          "negative": 2
+        }
+      },
+      "ring_years_biomass_up_species_entropy_down": 56
+    },
+    "early": {
+      "n_common_years": 12,
+      "ambient_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": -5.669814814814807,
+          "descriptive_ring_resample_95_interval": [
+            -45.693125,
+            36.59451388888892
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.05398145241860638,
+          "descriptive_ring_resample_95_interval": [
+            -0.05771989481687689,
+            -0.05102581456939711
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.09844583390809354,
+          "descriptive_ring_resample_95_interval": [
+            -0.1263142415559654,
+            -0.05014971212348998
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.04446438148948722,
+          "descriptive_ring_resample_95_interval": [
+            -0.007570182693386852,
+            0.0752884269865683
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.30730415131052824,
+          "descriptive_ring_resample_95_interval": [
+            -0.31926112126147954,
+            -0.29489502213441315
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.251528909878537,
+          "descriptive_ring_resample_95_interval": [
+            -0.327467824502881,
+            -0.12410168678970046
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -1.5185185185185184,
+          "descriptive_ring_resample_95_interval": [
+            -2.0833333333333335,
+            -0.826388888888889
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": -0.03233520234876852,
+          "descriptive_ring_resample_95_interval": [
+            -0.03603992536640123,
+            -0.029216106468109595
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 81.63097222222221,
+          "descriptive_ring_resample_95_interval": [
+            74.66437499999999,
+            85.12520833333333
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -14.410949074074075,
+          "descriptive_ring_resample_95_interval": [
+            -24.006041666666672,
+            -7.726874999999997
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -78.20944444444446,
+          "descriptive_ring_resample_95_interval": [
+            -100.61291666666669,
+            -52.932708333333345
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 5.31960648148148,
+          "descriptive_ring_resample_95_interval": [
+            -4.2264583333333325,
+            15.923819444444442
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.21942214758671452,
+          "descriptive_ring_resample_95_interval": [
+            0.17771823238206097,
+            0.24623921735374463
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.03149395147835845,
+          "descriptive_ring_resample_95_interval": [
+            -0.0487266889719823,
+            -0.014070298607149317
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.18182518322420396,
+          "descriptive_ring_resample_95_interval": [
+            -0.21397240854736,
+            -0.1433145269533884
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": -0.006103012884152066,
+          "descriptive_ring_resample_95_interval": [
+            -0.03205008024532512,
+            0.01645988016559772
+          ]
+        }
+      },
+      "enriched_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 7.433263888888892,
+          "descriptive_ring_resample_95_interval": [
+            -2.261458333333328,
+            22.64125000000001
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": 0.002558547323642584,
+          "descriptive_ring_resample_95_interval": [
+            -0.09461480145654388,
+            0.08631701396854824
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.04134670568259515,
+          "descriptive_ring_resample_95_interval": [
+            -0.0668876824132441,
+            0.00850490625214966
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.043905253006237766,
+          "descriptive_ring_resample_95_interval": [
+            -0.02895746056985284,
+            0.08286111187216756
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.005003906227856847,
+          "descriptive_ring_resample_95_interval": [
+            -0.4069939641044451,
+            0.3288772852074547
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.10732749441818713,
+          "descriptive_ring_resample_95_interval": [
+            -0.17698735334622576,
+            0.013324179805077016
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.7569444444444445,
+          "descriptive_ring_resample_95_interval": [
+            -1.1041666666666667,
+            -0.375
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": -0.024612017804855627,
+          "descriptive_ring_resample_95_interval": [
+            -0.04307423990020903,
+            -0.0034895649925145342
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 76.24277777777777,
+          "descriptive_ring_resample_95_interval": [
+            66.0775,
+            92.77208333333334
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -9.965833333333334,
+          "descriptive_ring_resample_95_interval": [
+            -19.871458333333333,
+            -0.6372916666666667
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -76.92847222222223,
+          "descriptive_ring_resample_95_interval": [
+            -93.42020833333333,
+            -49.841041666666676
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 18.08479166666667,
+          "descriptive_ring_resample_95_interval": [
+            3.240833333333334,
+            43.238125000000004
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.18161687633439336,
+          "descriptive_ring_resample_95_interval": [
+            0.13505223356146054,
+            0.23588846189631643
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.02829945167233422,
+          "descriptive_ring_resample_95_interval": [
+            -0.04107145332846631,
+            -0.016600850309960443
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.17169718179978777,
+          "descriptive_ring_resample_95_interval": [
+            -0.22860480344364387,
+            -0.10297126825810175
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.018379757137728627,
+          "descriptive_ring_resample_95_interval": [
+            -0.015480114993398386,
+            0.05067699348068094
+          ]
+        }
+      },
+      "all_rings": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 0.8817245370370421,
+          "descriptive_ring_resample_95_interval": [
+            -18.433020833333334,
+            22.013888888888907
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.025711452547481892,
+          "descriptive_ring_resample_95_interval": [
+            -0.07393598805421712,
+            0.01580564189161293
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.06989626979534434,
+          "descriptive_ring_resample_95_interval": [
+            -0.09515578947832254,
+            -0.04463675011236615
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.044184817247862496,
+          "descriptive_ring_resample_95_interval": [
+            0.00775346045981719,
+            0.07663101426819176
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.15615402876919257,
+          "descriptive_ring_resample_95_interval": [
+            -0.3571490577074866,
+            0.008869098494165312
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.17942820214836205,
+          "descriptive_ring_resample_95_interval": [
+            -0.24504114729244264,
+            -0.11381525700428151
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -1.1377314814814814,
+          "descriptive_ring_resample_95_interval": [
+            -1.46875,
+            -0.7916666666666667
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": -0.02847361007681207,
+          "descriptive_ring_resample_95_interval": [
+            -0.03728247633387459,
+            -0.018334628461255716
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 78.936875,
+          "descriptive_ring_resample_95_interval": [
+            72.74430555555554,
+            87.20152777777778
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -12.188391203703704,
+          "descriptive_ring_resample_95_interval": [
+            -18.107280092592596,
+            -6.269502314814814
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -77.56895833333336,
+          "descriptive_ring_resample_95_interval": [
+            -92.77885416666666,
+            -62.35906250000001
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 11.702199074074075,
+          "descriptive_ring_resample_95_interval": [
+            1.7744791666666684,
+            22.914756944444445
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.20051951196055393,
+          "descriptive_ring_resample_95_interval": [
+            0.17229330974279733,
+            0.22874571417831055
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.029896701575346334,
+          "descriptive_ring_resample_95_interval": [
+            -0.03975120047256948,
+            -0.02004220267812319
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.17676118251199588,
+          "descriptive_ring_resample_95_interval": [
+            -0.2094764186419148,
+            -0.14239822574115285
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.0061383721267882834,
+          "descriptive_ring_resample_95_interval": [
+            -0.012972806020712081,
+            0.025249550274288643
+          ]
+        }
+      },
+      "CO2_modification_of_N_effect": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 13.103078703703698,
+          "descriptive_ring_resample_95_interval": [
+            -27.76743055555559,
+            53.1263888888889
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": 0.056539999742248964,
+          "descriptive_ring_resample_95_interval": [
+            -0.040633349037937506,
+            0.1395741886204386
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": 0.05709912822549839,
+          "descriptive_ring_resample_95_interval": [
+            0.006580088859542005,
+            0.10761816759145479
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": -0.0005591284832494534,
+          "descriptive_ring_resample_95_interval": [
+            -0.07342184205934006,
+            0.06433326555740908
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": 0.3023002450826714,
+          "descriptive_ring_resample_95_interval": [
+            -0.09585487588532104,
+            0.632346499609387
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": 0.14420141546034987,
+          "descriptive_ring_resample_95_interval": [
+            0.012975525172188779,
+            0.27542730574851104
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": 0.7615740740740738,
+          "descriptive_ring_resample_95_interval": [
+            0.06944444444444442,
+            1.4236111111111112
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.007723184543912895,
+          "descriptive_ring_resample_95_interval": [
+            -0.009894547970212136,
+            0.028001147775025607
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": -5.388194444444437,
+          "descriptive_ring_resample_95_interval": [
+            -17.773333333333326,
+            11.133819444444455
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": 4.445115740740741,
+          "descriptive_ring_resample_95_interval": [
+            -7.39266203703704,
+            16.28289351851852
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": 1.280972222222232,
+          "descriptive_ring_resample_95_interval": [
+            -29.138819444444422,
+            31.7007638888889
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 12.765185185185192,
+          "descriptive_ring_resample_95_interval": [
+            -7.284004629629627,
+            35.643680555555555
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": -0.037805271252321165,
+          "descriptive_ring_resample_95_interval": [
+            -0.0942576756878343,
+            0.018647133183192055
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": 0.00319449980602423,
+          "descriptive_ring_resample_95_interval": [
+            -0.01651449798842206,
+            0.02290349760047051
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": 0.010128001424416194,
+          "descriptive_ring_resample_95_interval": [
+            -0.055302470835421724,
+            0.07885391496610218
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.024482770021880693,
+          "descriptive_ring_resample_95_interval": [
+            -0.013739586273120028,
+            0.06270512631688142
+          ]
+        }
+      },
+      "overall_arm_means": {
+        "Namb": {
+          "B": 389.65250000000003,
+          "H_species": 1.4878455960219967,
+          "H_guild": 0.9862557537381191,
+          "H_within": 0.5015898422838773,
+          "effective_species": 4.577650497326077,
+          "effective_guilds": 2.723197048510075,
+          "realized_richness": 9.399305555555555,
+          "top_species_share": 0.44401263522815854,
+          "mass_C3": 111.39944444444444,
+          "mass_C4": 54.21263888888889,
+          "mass_legume": 188.22482638888889,
+          "mass_forb": 35.81559027777778,
+          "share_C3": 0.3128977789796184,
+          "share_C4": 0.13501314933519526,
+          "share_legume": 0.44310750491042866,
+          "share_forb": 0.10898156677475775
+        },
+        "Nenrich": {
+          "B": 390.5342245370371,
+          "H_species": 1.4621341434745145,
+          "H_guild": 0.9163594839427746,
+          "H_within": 0.5457746595317399,
+          "effective_species": 4.421496468556885,
+          "effective_guilds": 2.5437688463617145,
+          "realized_richness": 8.261574074074074,
+          "top_species_share": 0.4155390251513466,
+          "mass_C3": 190.33631944444448,
+          "mass_C4": 42.024247685185195,
+          "mass_legume": 110.65586805555554,
+          "mass_forb": 47.51778935185186,
+          "share_C3": 0.5134172909401723,
+          "share_C4": 0.1051164477598489,
+          "share_legume": 0.2663463223984327,
+          "share_forb": 0.11511993890154604
+        }
+      },
+      "ring_sign_counts": {
+        "B": {
+          "positive": 3,
+          "negative": 3
+        },
+        "H_species": {
+          "positive": 2,
+          "negative": 4
+        },
+        "H_guild": {
+          "positive": 1,
+          "negative": 5
+        },
+        "H_within": {
+          "positive": 4,
+          "negative": 2
+        },
+        "effective_species": {
+          "positive": 2,
+          "negative": 4
+        },
+        "effective_guilds": {
+          "positive": 1,
+          "negative": 5
+        },
+        "realized_richness": {
+          "positive": 0,
+          "negative": 6
+        },
+        "top_species_share": {
+          "positive": 0,
+          "negative": 6
+        },
+        "mass_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "mass_C4": {
+          "positive": 0,
+          "negative": 6
+        },
+        "mass_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "mass_forb": {
+          "positive": 5,
+          "negative": 1
+        },
+        "share_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "share_C4": {
+          "positive": 0,
+          "negative": 6
+        },
+        "share_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "share_forb": {
+          "positive": 3,
+          "negative": 3
+        }
+      },
+      "ring_years_biomass_up_species_entropy_down": 27
+    },
+    "late": {
+      "n_common_years": 12,
+      "ambient_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 11.008349999999986,
+          "descriptive_ring_resample_95_interval": [
+            -99.39810625000003,
+            92.22940625
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.11596031739921121,
+          "descriptive_ring_resample_95_interval": [
+            -0.21953533095722358,
+            -0.046934793031066506
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.16323194983006786,
+          "descriptive_ring_resample_95_interval": [
+            -0.2406584877784599,
+            -0.10515426561067036
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.047271632430856615,
+          "descriptive_ring_resample_95_interval": [
+            0.0211231568212364,
+            0.09694830307000672
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.3388896138590169,
+          "descriptive_ring_resample_95_interval": [
+            -0.5098681512563371,
+            -0.18723189216122124
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.35470333948992194,
+          "descriptive_ring_resample_95_interval": [
+            -0.49244074286063727,
+            -0.26002999700209367
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.4236111111111111,
+          "descriptive_ring_resample_95_interval": [
+            -0.5,
+            -0.3125
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.05376898271250838,
+          "descriptive_ring_resample_95_interval": [
+            0.018153288463011997,
+            0.08930125657458914
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 42.39441550925926,
+          "descriptive_ring_resample_95_interval": [
+            30.619375,
+            51.310260416666665
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": 34.861621064814805,
+          "descriptive_ring_resample_95_interval": [
+            -75.08082708333335,
+            139.52145416666667
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -60.85900601851853,
+          "descriptive_ring_resample_95_interval": [
+            -75.97108125000001,
+            -33.166180555555556
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": -5.388680555555556,
+          "descriptive_ring_resample_95_interval": [
+            -12.037916666666668,
+            0.34354166666666663
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.1133201200736867,
+          "descriptive_ring_resample_95_interval": [
+            0.0630609272317378,
+            0.21026977708962458
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": 0.016167208972704284,
+          "descriptive_ring_resample_95_interval": [
+            -0.09518975857776067,
+            0.1059284023367995
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.12598380036608933,
+          "descriptive_ring_resample_95_interval": [
+            -0.17124264981510492,
+            -0.09097003782726416
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": -0.0035035286803016315,
+          "descriptive_ring_resample_95_interval": [
+            -0.013422601231507575,
+            0.002253320246567654
+          ]
+        }
+      },
+      "enriched_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": -6.629265972222228,
+          "descriptive_ring_resample_95_interval": [
+            -143.38682708333334,
+            85.33533333333332
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.09229255404433005,
+          "descriptive_ring_resample_95_interval": [
+            -0.11028178308398634,
+            -0.06584224868319476
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.08972388800720581,
+          "descriptive_ring_resample_95_interval": [
+            -0.15161598388578182,
+            -0.04739296917773083
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": -0.0025686660371242592,
+          "descriptive_ring_resample_95_interval": [
+            -0.04011907212588164,
+            0.05086235351997273
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.25679906857155266,
+          "descriptive_ring_resample_95_interval": [
+            -0.3402357841080556,
+            -0.1125242389123736
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.18841086391165304,
+          "descriptive_ring_resample_95_interval": [
+            -0.3446504761892528,
+            -0.08491655076531784
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.513888888888889,
+          "descriptive_ring_resample_95_interval": [
+            -0.8958333333333334,
+            -0.08333333333333333
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.03524287874881899,
+          "descriptive_ring_resample_95_interval": [
+            0.012303955495966403,
+            0.06915628775595055
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 17.41889513888889,
+          "descriptive_ring_resample_95_interval": [
+            13.951041666666669,
+            23.904602083333327
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -1.2757708333333302,
+          "descriptive_ring_resample_95_interval": [
+            -91.745,
+            88.68770833333333
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -53.91772152777778,
+          "descriptive_ring_resample_95_interval": [
+            -64.00574999999999,
+            -42.993920833333334
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 31.145331249999998,
+          "descriptive_ring_resample_95_interval": [
+            -11.289375,
+            58.02303541666666
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.06184176905132644,
+          "descriptive_ring_resample_95_interval": [
+            0.00494185125974839,
+            0.14059942506685408
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.0023146656145130126,
+          "descriptive_ring_resample_95_interval": [
+            -0.04508110328135784,
+            0.07400596202399966
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.09736008413107233,
+          "descriptive_ring_resample_95_interval": [
+            -0.12823567044375753,
+            -0.07938076910836693
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.03783298069425889,
+          "descriptive_ring_resample_95_interval": [
+            -0.0161375526771293,
+            0.08034863759989652
+          ]
+        }
+      },
+      "all_rings": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 2.1895420138888837,
+          "descriptive_ring_resample_95_interval": [
+            -67.86873680555557,
+            72.24782083333332
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.10412643572177065,
+          "descriptive_ring_resample_95_interval": [
+            -0.15432591704774726,
+            -0.06795309033394586
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.12647791891863683,
+          "descriptive_ring_resample_95_interval": [
+            -0.16643245839794357,
+            -0.08652337943933008
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.02235148319686617,
+          "descriptive_ring_resample_95_interval": [
+            -0.005449612118904599,
+            0.050152578512636964
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.29784434121528475,
+          "descriptive_ring_resample_95_interval": [
+            -0.3895689752637511,
+            -0.20611970716681846
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.27155710170078745,
+          "descriptive_ring_resample_95_interval": [
+            -0.35358121358120054,
+            -0.1895329898203744
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.46875000000000006,
+          "descriptive_ring_resample_95_interval": [
+            -0.6527777777777778,
+            -0.2708333333333333
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.04450593073066369,
+          "descriptive_ring_resample_95_interval": [
+            0.02317254733540347,
+            0.0658393141259239
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 29.906655324074077,
+          "descriptive_ring_resample_95_interval": [
+            24.094135069444448,
+            35.01406296296296
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": 16.792925115740736,
+          "descriptive_ring_resample_95_interval": [
+            -49.046239814814825,
+            82.6320900462963
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -57.38836377314815,
+          "descriptive_ring_resample_95_interval": [
+            -68.02448541666666,
+            -44.79231331018518
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 12.878325347222221,
+          "descriptive_ring_resample_95_interval": [
+            -8.339027777777778,
+            26.493970138888887
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.08758094456250658,
+          "descriptive_ring_resample_95_interval": [
+            0.04043654061834116,
+            0.1360557730704755
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": 0.0069262716790956325,
+          "descriptive_ring_resample_95_interval": [
+            -0.047976640640086804,
+            0.06029380938241525
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.11167194224858085,
+          "descriptive_ring_resample_95_interval": [
+            -0.13430136697308864,
+            -0.0901506900280423
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.01716472600697863,
+          "descriptive_ring_resample_95_interval": [
+            -0.009554769794960028,
+            0.03612418218325091
+          ]
+        }
+      },
+      "CO2_modification_of_N_effect": {
+        "B": {
+          "mean_N_enriched_minus_ambient": -17.637615972222214,
+          "descriptive_ring_resample_95_interval": [
+            -157.75417361111113,
+            122.47894166666669
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": 0.02366776335488116,
+          "descriptive_ring_resample_95_interval": [
+            -0.048678927420768375,
+            0.11891382622679811
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": 0.07350806182286206,
+          "descriptive_ring_resample_95_interval": [
+            -0.006401017135751433,
+            0.15341714078147553
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": -0.049840298467980874,
+          "descriptive_ring_resample_95_interval": [
+            -0.10544248909952245,
+            0.0057618921635606835
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": 0.08209054528746423,
+          "descriptive_ring_resample_95_interval": [
+            -0.10135872280946842,
+            0.2655398133843968
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": 0.1662924755782689,
+          "descriptive_ring_resample_95_interval": [
+            0.0019574959541525105,
+            0.3300539434758049
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.09027777777777785,
+          "descriptive_ring_resample_95_interval": [
+            -0.47222222222222227,
+            0.32638888888888884
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": -0.018526103963689387,
+          "descriptive_ring_resample_95_interval": [
+            -0.05804652365862802,
+            0.024140662826831034
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": -24.975520370370372,
+          "descriptive_ring_resample_95_interval": [
+            -35.190335648148135,
+            -13.350479861111111
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -36.13739189814814,
+          "descriptive_ring_resample_95_interval": [
+            -167.81572175925928,
+            95.54093796296297
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": 6.941284490740749,
+          "descriptive_ring_resample_95_interval": [
+            -17.66745555555555,
+            28.213527777777784
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 36.53401180555555,
+          "descriptive_ring_resample_95_interval": [
+            -4.2956249999999985,
+            63.765301388888886
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": -0.051478351022360265,
+          "descriptive_ring_resample_95_interval": [
+            -0.14842800803829814,
+            0.04281045686597057
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.018481874587217298,
+          "descriptive_ring_resample_95_interval": [
+            -0.12521694999385652,
+            0.09287509296324767
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": 0.028623716235017,
+          "descriptive_ring_resample_95_interval": [
+            -0.014418788206060115,
+            0.07336056858700267
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.04133650937456052,
+          "descriptive_ring_resample_95_interval": [
+            -0.012102482229316792,
+            0.0833230500336561
+          ]
+        }
+      },
+      "overall_arm_means": {
+        "Namb": {
+          "B": 522.6408618055557,
+          "H_species": 1.0527272829835819,
+          "H_guild": 0.8300065548292898,
+          "H_within": 0.22272072815429256,
+          "effective_species": 3.063896308545234,
+          "effective_guilds": 2.364860421253232,
+          "realized_richness": 6.03125,
+          "top_species_share": 0.5924008658552636,
+          "mass_C3": 98.6384231481481,
+          "mass_C4": 313.22787037037034,
+          "mass_legume": 95.10637384259259,
+          "mass_forb": 15.668194444444444,
+          "share_C3": 0.2204660088332642,
+          "share_C4": 0.5646748814159279,
+          "share_legume": 0.1903248026120062,
+          "share_forb": 0.024534307138801704
+        },
+        "Nenrich": {
+          "B": 524.8304038194445,
+          "H_species": 0.9486008472618115,
+          "H_guild": 0.7035286359106527,
+          "H_within": 0.2450722113511587,
+          "effective_species": 2.7660519673299504,
+          "effective_guilds": 2.0933033195524455,
+          "realized_richness": 5.5625,
+          "top_species_share": 0.6369067965859272,
+          "mass_C3": 128.54507847222223,
+          "mass_C4": 330.02079548611107,
+          "mass_legume": 37.71801006944443,
+          "mass_forb": 28.546519791666665,
+          "share_C3": 0.30804695339577076,
+          "share_C4": 0.5716011530950236,
+          "share_legume": 0.07865286036342536,
+          "share_forb": 0.04169903314578033
+        }
+      },
+      "ring_sign_counts": {
+        "B": {
+          "positive": 4,
+          "negative": 2
+        },
+        "H_species": {
+          "positive": 0,
+          "negative": 6
+        },
+        "H_guild": {
+          "positive": 0,
+          "negative": 6
+        },
+        "H_within": {
+          "positive": 4,
+          "negative": 2
+        },
+        "effective_species": {
+          "positive": 0,
+          "negative": 6
+        },
+        "effective_guilds": {
+          "positive": 0,
+          "negative": 6
+        },
+        "realized_richness": {
+          "positive": 0,
+          "negative": 6
+        },
+        "top_species_share": {
+          "positive": 6,
+          "negative": 0
+        },
+        "mass_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "mass_C4": {
+          "positive": 3,
+          "negative": 3
+        },
+        "mass_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "mass_forb": {
+          "positive": 3,
+          "negative": 3
+        },
+        "share_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "share_C4": {
+          "positive": 3,
+          "negative": 3
+        },
+        "share_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "share_forb": {
+          "positive": 4,
+          "negative": 2
+        }
+      },
+      "ring_years_biomass_up_species_entropy_down": 29
+    }
+  },
+  "complete_plot_sensitivity": {
+    "status": "COMPLETE_LONGITUDINAL_PLOT_SENSITIVITY_COMPLETE",
+    "n_plots": 46,
+    "n_plot_years": 1104,
+    "all_years": {
+      "n_common_years": 24,
+      "ambient_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 1.960403587962956,
+          "descriptive_ring_resample_95_interval": [
+            -20.15625451388889,
+            23.26814062499999
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.09718892850102333,
+          "descriptive_ring_resample_95_interval": [
+            -0.13636698941338435,
+            -0.06668236685667672
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.13213009598093053,
+          "descriptive_ring_resample_95_interval": [
+            -0.1797660179116426,
+            -0.08158057271855103
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.03494116747990724,
+          "descriptive_ring_resample_95_interval": [
+            0.0148982058618743,
+            0.046526268079589116
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.3556422963662904,
+          "descriptive_ring_resample_95_interval": [
+            -0.40881223089601454,
+            -0.2646570922864666
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.30789765464358965,
+          "descriptive_ring_resample_95_interval": [
+            -0.39772898060183337,
+            -0.18214411560176158
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -1.0439814814814812,
+          "descriptive_ring_resample_95_interval": [
+            -1.2916666666666667,
+            -0.642361111111111
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.015563843209286672,
+          "descriptive_ring_resample_95_interval": [
+            0.004226625873796017,
+            0.026630665604093953
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 58.281663773148146,
+          "descriptive_ring_resample_95_interval": [
+            52.641875,
+            66.32472222222222
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": 13.505718287037036,
+          "descriptive_ring_resample_95_interval": [
+            -20.508988888888883,
+            57.75770624999999
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -68.23342523148149,
+          "descriptive_ring_resample_95_interval": [
+            -87.02633645833333,
+            -55.117480902777764
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": -1.5935532407407413,
+          "descriptive_ring_resample_95_interval": [
+            -11.706354166666666,
+            7.03079861111111
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.1588688417863168,
+          "descriptive_ring_resample_95_interval": [
+            0.1546500722927412,
+            0.1610322541323144
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.0013605247686361438,
+          "descriptive_ring_resample_95_interval": [
+            -0.03189552692368625,
+            0.028600856682408592
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.15290079312933613,
+          "descriptive_ring_resample_95_interval": [
+            -0.19260752918123245,
+            -0.1267717108560216
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": -0.0046075238883445165,
+          "descriptive_ring_resample_95_interval": [
+            -0.020814155518509705,
+            0.009356600206082685
+          ]
+        }
+      },
+      "enriched_CO2": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 0.401998958333337,
+          "descriptive_ring_resample_95_interval": [
+            -72.82414270833333,
+            53.98829166666667
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.04486700336034372,
+          "descriptive_ring_resample_95_interval": [
+            -0.09768421591117644,
+            -0.011982384557719055
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.06553529684490049,
+          "descriptive_ring_resample_95_interval": [
+            -0.10863666238623643,
+            -0.030828902352977552
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.020668293484556757,
+          "descriptive_ring_resample_95_interval": [
+            0.010952446475059947,
+            0.03220591618335185
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.13090148739970478,
+          "descriptive_ring_resample_95_interval": [
+            -0.3736148741062504,
+            0.005620051256612922
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.14786917916492007,
+          "descriptive_ring_resample_95_interval": [
+            -0.25148489295133275,
+            -0.06117069248765569
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.6354166666666666,
+          "descriptive_ring_resample_95_interval": [
+            -1,
+            -0.4375
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.005315430471981679,
+          "descriptive_ring_resample_95_interval": [
+            -0.007484146512938455,
+            0.013041023927870753
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 46.83083645833333,
+          "descriptive_ring_resample_95_interval": [
+            41.91489583333333,
+            53.58656250000001
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -5.620802083333335,
+          "descriptive_ring_resample_95_interval": [
+            -50.56687500000001,
+            44.02520833333333
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -65.42309687499998,
+          "descriptive_ring_resample_95_interval": [
+            -74.08685104166665,
+            -56.92339583333334
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 24.61506145833334,
+          "descriptive_ring_resample_95_interval": [
+            -1.7569791666666659,
+            50.63058020833335
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.12172932269285992,
+          "descriptive_ring_resample_95_interval": [
+            0.06999704241060446,
+            0.18824394348158532
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.015307058643423613,
+          "descriptive_ring_resample_95_interval": [
+            -0.03847015445732359,
+            0.028702555857019613
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.13452863296543002,
+          "descriptive_ring_resample_95_interval": [
+            -0.1539927862760054,
+            -0.11560346935092962
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.028106368915993763,
+          "descriptive_ring_resample_95_interval": [
+            0.0019024201243870154,
+            0.06551281554028873
+          ]
+        }
+      },
+      "all_rings": {
+        "B": {
+          "mean_N_enriched_minus_ambient": 1.1812012731481447,
+          "descriptive_ring_resample_95_interval": [
+            -32.01540023148148,
+            29.55400619212962
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": -0.07102796593068353,
+          "descriptive_ring_resample_95_interval": [
+            -0.09743657220609989,
+            -0.0451302236123227
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": -0.09883269641291552,
+          "descriptive_ring_resample_95_interval": [
+            -0.12816489728397393,
+            -0.06950049554185711
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": 0.027804730482232,
+          "descriptive_ring_resample_95_interval": [
+            0.01778324967321553,
+            0.03661831913656645
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": -0.2432718918829976,
+          "descriptive_ring_resample_95_interval": [
+            -0.36206947440633297,
+            -0.1560402145542624
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": -0.22788341690425484,
+          "descriptive_ring_resample_95_interval": [
+            -0.295533261148213,
+            -0.16023357266029672
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": -0.839699074074074,
+          "descriptive_ring_resample_95_interval": [
+            -1.0416666666666667,
+            -0.6377314814814814
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": 0.010439636840634176,
+          "descriptive_ring_resample_95_interval": [
+            0.0032847684787829846,
+            0.01759450520248537
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": 52.55625011574074,
+          "descriptive_ring_resample_95_interval": [
+            48.35722511574073,
+            56.78200243055556
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": 3.942458101851851,
+          "descriptive_ring_resample_95_interval": [
+            -24.867338310185186,
+            32.752254513888886
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": -66.82826105324074,
+          "descriptive_ring_resample_95_interval": [
+            -76.14269010416666,
+            -58.649542592592596
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 11.510754108796299,
+          "descriptive_ring_resample_95_interval": [
+            -1.6752662037037036,
+            23.364872800925934
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": 0.14029908223958837,
+          "descriptive_ring_resample_95_interval": [
+            0.11445095129819724,
+            0.1735383834342145
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.008333791706029879,
+          "descriptive_ring_resample_95_interval": [
+            -0.029611974026102883,
+            0.013671015544191735
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": -0.14371471304738306,
+          "descriptive_ring_resample_95_interval": [
+            -0.16356808107333123,
+            -0.12634385717233532
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.011749422513824624,
+          "descriptive_ring_resample_95_interval": [
+            -0.0038807693429243942,
+            0.028499043066190572
+          ]
+        }
+      },
+      "CO2_modification_of_N_effect": {
+        "B": {
+          "mean_N_enriched_minus_ambient": -1.558404629629619,
+          "descriptive_ring_resample_95_interval": [
+            -67.95160763888887,
+            55.18720520833333
+          ]
+        },
+        "H_species": {
+          "mean_N_enriched_minus_ambient": 0.052321925140679605,
+          "descriptive_ring_resample_95_interval": [
+            -0.0024345719366805907,
+            0.10411740977740128
+          ]
+        },
+        "H_guild": {
+          "mean_N_enriched_minus_ambient": 0.06659479913603004,
+          "descriptive_ring_resample_95_interval": [
+            0.007930397393913269,
+            0.1252592008781469
+          ]
+        },
+        "H_within": {
+          "mean_N_enriched_minus_ambient": -0.014272873995350484,
+          "descriptive_ring_resample_95_interval": [
+            -0.03190005130401938,
+            0.005770087622682456
+          ]
+        },
+        "effective_species": {
+          "mean_N_enriched_minus_ambient": 0.22474080896658563,
+          "descriptive_ring_resample_95_interval": [
+            -0.012854356080085172,
+            0.39920416362405603
+          ]
+        },
+        "effective_guilds": {
+          "mean_N_enriched_minus_ambient": 0.16002847547866958,
+          "descriptive_ring_resample_95_interval": [
+            0.02472878699075326,
+            0.29532816396658584
+          ]
+        },
+        "realized_richness": {
+          "mean_N_enriched_minus_ambient": 0.40856481481481455,
+          "descriptive_ring_resample_95_interval": [
+            0.004629629629629539,
+            0.8125
+          ]
+        },
+        "top_species_share": {
+          "mean_N_enriched_minus_ambient": -0.010248412737304993,
+          "descriptive_ring_resample_95_interval": [
+            -0.024558149461007376,
+            0.0040613239863973895
+          ]
+        },
+        "mass_C3": {
+          "mean_N_enriched_minus_ambient": -11.450827314814816,
+          "descriptive_ring_resample_95_interval": [
+            -19.90233194444444,
+            -2.9993226851851773
+          ]
+        },
+        "mass_C4": {
+          "mean_N_enriched_minus_ambient": -19.126520370370372,
+          "descriptive_ring_resample_95_interval": [
+            -76.74611319444445,
+            38.4930724537037
+          ]
+        },
+        "mass_legume": {
+          "mean_N_enriched_minus_ambient": 2.810328356481506,
+          "descriptive_ring_resample_95_interval": [
+            -13.547108564814806,
+            21.603239583333334
+          ]
+        },
+        "mass_forb": {
+          "mean_N_enriched_minus_ambient": 26.208614699074083,
+          "descriptive_ring_resample_95_interval": [
+            0.12174305555555875,
+            52.22413344907409
+          ]
+        },
+        "share_C3": {
+          "mean_N_enriched_minus_ambient": -0.03713951909345688,
+          "descriptive_ring_resample_95_interval": [
+            -0.08883578097623919,
+            0.02933908329579535
+          ]
+        },
+        "share_C4": {
+          "mean_N_enriched_minus_ambient": -0.013946533874787469,
+          "descriptive_ring_resample_95_interval": [
+            -0.055730706139147906,
+            0.030063080625655755
+          ]
+        },
+        "share_legume": {
+          "mean_N_enriched_minus_ambient": 0.01837216016390611,
+          "descriptive_ring_resample_95_interval": [
+            -0.016369551586189468,
+            0.058078896215802395
+          ]
+        },
+        "share_forb": {
+          "mean_N_enriched_minus_ambient": 0.03271389280433828,
+          "descriptive_ring_resample_95_interval": [
+            0.0025467872242500144,
+            0.06793389458128789
+          ]
+        }
+      },
+      "overall_arm_means": {
+        "Namb": {
+          "B": 458.37536984953726,
+          "H_species": 1.2740029574767284,
+          "H_guild": 0.9113493949052507,
+          "H_within": 0.36265356257147807,
+          "effective_species": 3.8331138373033062,
+          "effective_guilds": 2.5523738943774363,
+          "realized_richness": 7.739583333333332,
+          "top_species_share": 0.5174096131740599,
+          "mass_C3": 104.82971504629627,
+          "mass_C4": 185.87696180555557,
+          "mass_legume": 141.33110619212965,
+          "mass_forb": 26.337586805555574,
+          "share_C3": 0.2649394148277952,
+          "share_C4": 0.35194955643232717,
+          "share_legume": 0.3166734559864159,
+          "share_forb": 0.06643757275346195
+        },
+        "Nenrich": {
+          "B": 459.5565711226852,
+          "H_species": 1.202974991546046,
+          "H_guild": 0.8125166984923354,
+          "H_within": 0.39045829305371016,
+          "effective_species": 3.5898419454203077,
+          "effective_guilds": 2.32449047747318,
+          "realized_richness": 6.8998842592592595,
+          "top_species_share": 0.5278492500146943,
+          "mass_C3": 157.385965162037,
+          "mass_C4": 189.8194199074074,
+          "mass_legume": 74.50284513888892,
+          "mass_forb": 37.84834091435186,
+          "share_C3": 0.4052384970673834,
+          "share_C4": 0.3436157647262972,
+          "share_legume": 0.1729587429390326,
+          "share_forb": 0.07818699526728658
+        }
+      },
+      "ring_sign_counts": {
+        "B": {
+          "positive": 4,
+          "negative": 2
+        },
+        "H_species": {
+          "positive": 0,
+          "negative": 6
+        },
+        "H_guild": {
+          "positive": 0,
+          "negative": 6
+        },
+        "H_within": {
+          "positive": 6,
+          "negative": 0
+        },
+        "effective_species": {
+          "positive": 1,
+          "negative": 5
+        },
+        "effective_guilds": {
+          "positive": 0,
+          "negative": 6
+        },
+        "realized_richness": {
+          "positive": 0,
+          "negative": 6
+        },
+        "top_species_share": {
+          "positive": 5,
+          "negative": 1
+        },
+        "mass_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "mass_C4": {
+          "positive": 3,
+          "negative": 3
+        },
+        "mass_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "mass_forb": {
+          "positive": 3,
+          "negative": 3
+        },
+        "share_C3": {
+          "positive": 6,
+          "negative": 0
+        },
+        "share_C4": {
+          "positive": 2,
+          "negative": 4
+        },
+        "share_legume": {
+          "positive": 0,
+          "negative": 6
+        },
+        "share_forb": {
+          "positive": 4,
+          "negative": 2
+        }
+      },
+      "ring_years_biomass_up_species_entropy_down": 53
+    }
+  },
+  "within_guild_entropy_decomposition": {
+    "n_supported_ring_years": 84,
+    "n_target_ring_years": 144,
+    "exact_decomposition_on_common_support": true,
+    "status": "DESCRIPTIVE_SUPPORTED_RING_YEAR_DECOMPOSITION",
+    "ring_equal_means": {
+      "delta_within": 0.04398248719174711,
+      "guild_share_reweighting": 0.09777531663686517,
+      "conditional_within_guild_entropy_change": -0.05379282944511806
+    }
+  },
+  "bootstrap_draws": 10000,
+  "only_one_field_experiment": true,
+  "ring_resampling_descriptive": true,
+  "realized_biomass_diversity_not_assigned_FD": true,
+  "no_K_FD_causal_mediation": true,
+  "previous_results_unchanged": true,
+  "aggregate_checks": {
+    "mass_partition": true,
+    "entropy_partition": true,
+    "conditional_partition": true,
+    "all_six_Hspecies_decline": true,
+    "all_six_Hguild_decline": true
+  },
+  "post_result_accounting": {
+    "definition": "Cancellation of four signed long-term grand-mean guild mass contrasts, not mean within-year cancellation or proof of compensatory biological process.",
+    "fraction": 0.9887493587404138,
+    "net_mass_difference": 1.5356332754629634,
+    "guild_positive_sum": 69.0142943287037,
+    "guild_negative_sum": -67.47866105324074
+  },
+  "provenance": {
+    "run_id": 46453048826,
+    "job_id": 141968458488,
+    "artifact_id": 15394503707,
+    "artifact_digest": "sha256:7a56d8be9e9026ad95566ba36b06073a9d026bec6fe2b1c62db3222cb1b8289a",
+    "code_commit": "8d9c3ef098be8b8ccb6ff3572eada99c6592449d",
+    "recovered_from_verified_CI_stdout": true
+  }
+}

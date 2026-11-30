@@ -3,7 +3,7 @@
 Aggregate-only source accounting; not plot/block-matched allocation.
 """
 from __future__ import annotations
-import collections, importlib.util, io, json, math
+import collections, importlib.util, io, json, math, re
 from pathlib import Path
 import numpy as np
 import openpyxl
@@ -40,6 +40,9 @@ def source():
     unresolved=collections.Counter()
     meta={}
     valid_sites={r["site"] for r in rows}
+    def canon(x):return re.sub(r"[\s.,_-]+","",x.casefold(),flags=re.ASCII)
+    canonical={canon(k):k for k in valid_sites}
+    require(len(canonical)==26 and all(canonical),"format-only total site key collision or empty key")
     for g in GROUPS:
         s=b[g];rr=list(s.values);h=list(rr[0]);keys=[]
         for j,c in enumerate(("biom_c","biom_n","biom_d","biom_nd")):
@@ -63,7 +66,11 @@ def source():
                 if not site:
                     stats["mass_record_without_site_key"]+=1
                     continue
-                if site not in valid_sites:
+                if site in valid_sites:stats["exact_site_code_matches"]+=1
+                elif canon(site) in canonical:
+                    stats["format_only_site_code_matches"]+=1
+                    site=canonical[canon(site)]
+                else:
                     stats["records_with_unmatched_site_code"]+=1;unknown.add(site);continue
                 keyed_by_arm[j]+=1
                 if z is None:
@@ -152,7 +159,7 @@ def accounting(rows,by,v,unresolved):
             a=np.array([sum(z) for z in x])
             err=float(a.sum()-t)
             lim=.05*(n+sum(len(z) for z in x))+1e-6*abs(t)
-            if t>0:relative.append(err/t)
+            if t>0 and sum(len(z) for z in x)>0:relative.append(err/t)
             if any(len(z)>n for z in x):armcounts["any_group_count_exceeds_total"]+=1
             if unresolved[(s,j)]:armcounts["has_unresolved_keyed_mass"]+=1
             if abs(err)<=lim:armcounts["mass_closure_only"]+=1
@@ -169,7 +176,8 @@ def accounting(rows,by,v,unresolved):
          "qualified_arms_by_context":dict(armpasses),"qualified_arm_count":sum(armpasses.values()),
          "qualified_arms_without_numeric_records_by_group":dict(miss_groups),
          "all_four_arms_closure_sites":n,
-         "all_arm_relative_reported_sum_minus_total_quantiles":np.quantile(relative,[0,.25,.5,.75,1]).tolist(),
+         "matched_numeric_arm_relative_reported_sum_minus_total_quantiles":np.quantile(relative,[0,.25,.5,.75,1]).tolist() if relative else None,
+         "n_arms_with_any_matched_numeric_record":len(relative),
          "unconditional_allocation_certified":False,
          "no_inference_of_absence_from_unreported_rows":True}
     if n<5:
@@ -202,7 +210,7 @@ def run():
             "source_total_replayed":True,"source_support":s,"group_source_metadata":meta,
             "primary_reported_numeric_records":study(r,by,v,False),"equal_count_sensitivity":study(r,by,v,True),
             "aggregate_source_mass_accounting":accounting(r,by,v,u),
-            "strict_plot_block_allocation_HOLD":True,"nd_meaning_unresolved":True,
+            "strict_plot_block_allocation_HOLD":True,"exact_string_group_site_crosswalk_HOLD":True,"format_only_unique_site_crosswalk":True,"nd_meaning_unresolved":True,
             "no_zero_fill":True,"no_CE_SE_FD_effect":True,"raw_rows_exported":False}
 
 if __name__=="__main__":

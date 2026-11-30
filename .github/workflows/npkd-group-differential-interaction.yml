@@ -1,0 +1,26 @@
+name: NPK-D functional group differential interaction and aggregate accounting
+on:
+  push:
+    branches: [analysis/npkd-resource-context-allocation-20261129]
+    paths:
+      - scripts/analysis/npkd_group_differential_interaction.py
+      - .github/workflows/npkd-group-differential-interaction.yml
+  workflow_dispatch:
+jobs:
+  groups:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.1.3 openpyxl==3.1.5
+      - run: python scripts/analysis/npkd_group_differential_interaction.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: npkd-functional-group-reported-records-aggregate
+          path: results/npkd_group_differential_interaction_20261130_v0_1.json
+          if-no-files-found: warn

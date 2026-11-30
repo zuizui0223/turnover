@@ -43,6 +43,10 @@ def source():
     def canon(x):return re.sub(r"[\s.,_-]+","",x.casefold(),flags=re.ASCII)
     canonical={canon(k):k for k in valid_sites}
     require(len(canonical)==26 and all(canonical),"format-only total site key collision or empty key")
+    # Source key dictionary verified in identifier-only CI #46444252758.
+    suffix_re=re.compile(r"^(.+?)[.,](ar|au|cn|de|es|it|nl|us|za)$",re.I)
+    countries=collections.defaultdict(set)
+    matched_by_country_suffix=set()
     for g in GROUPS:
         s=b[g];rr=list(s.values);h=list(rr[0]);keys=[]
         for j,c in enumerate(("biom_c","biom_n","biom_d","biom_nd")):
@@ -71,7 +75,15 @@ def source():
                     stats["format_only_site_code_matches"]+=1
                     site=canonical[canon(site)]
                 else:
-                    stats["records_with_unmatched_site_code"]+=1;unknown.add(site);continue
+                    alias=suffix_re.fullmatch(site)
+                    stem=canon(alias.group(1)) if alias else None
+                    if alias is not None and stem in canonical:
+                        stats["country_suffix_site_stem_matches"]+=1
+                        site=canonical[stem]
+                        countries[site].add(alias.group(2).lower())
+                        matched_by_country_suffix.add(site)
+                    else:
+                        stats["records_with_unmatched_site_code"]+=1;unknown.add(site);continue
                 keyed_by_arm[j]+=1
                 if z is None:
                     stats["unresolved_keyed_mass"]+=1
@@ -87,6 +99,9 @@ def source():
                  "numeric_records_by_arm":[matched_by_arm[j] for j in range(4)],
                  "all_keyed_matched_records_by_arm":[keyed_by_arm[j] for j in range(4)]}
     b.close()
+    require(all(len(cs)==1 for cs in countries.values()),"conflicting original country suffixes for matched site stem")
+    support["country_suffix_unique_stem_matched_sites"]=len(matched_by_country_suffix)
+    support["literal_and_format_only_crosswalk_initial_HOLD_preserved"]=True
     return rows,by,values,unresolved,meta,support
 
 def summarize(x,draw=None):

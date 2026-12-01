@@ -1,0 +1,26 @@
+name: Park Grass source-only archive gate
+on:
+  push:
+    branches: [source/parkgrass-allocation-20261201]
+    paths:
+      - 'scripts/source/audit_parkgrass_public_archives_20261201.py'
+      - '.github/workflows/parkgrass-source-gate-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.52.0 openpyxl==3.1.5
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/source/audit_parkgrass_public_archives_20261201.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parkgrass-source-gate-schema-only
+          path: parkgrass_source_gate.json
+          if-no-files-found: error

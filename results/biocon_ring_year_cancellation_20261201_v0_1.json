@@ -1,0 +1,124 @@
+{
+  "status": "BIOCON_RING_YEAR_CANCELLATION_COMPLETE",
+  "source_support": {
+    "source_csv_md5": "8185b8effca37c8740ad065c53eb75d2",
+    "original_rows": 17808,
+    "original_16_species_plots": 48,
+    "original_August_plot_years": 1152,
+    "source_counts_by_status": {
+      "qualified": 1150,
+      "species_sum_mismatch": 1,
+      "missing_total_or_species_mass": 1
+    },
+    "source_counts_by_treatment": [
+      {
+        "co2": "Camb",
+        "N": "Namb",
+        "qualified": 287,
+        "missing_total_or_species_mass": 1
+      },
+      {
+        "co2": "Camb",
+        "N": "Nenrich",
+        "qualified": 287,
+        "species_sum_mismatch": 1
+      },
+      {
+        "co2": "Cenrich",
+        "N": "Namb",
+        "qualified": 288
+      },
+      {
+        "co2": "Cenrich",
+        "N": "Nenrich",
+        "qualified": 288
+      }
+    ],
+    "original_functional_groups": 4,
+    "species_per_group": 4,
+    "original_sown_composition_fixed": true,
+    "source_continuous_trait_timing_HOLD_unchanged": true,
+    "no_raw_observations_exported": true
+  },
+  "parent_mean_max_abs_error": 1.4210854715202004e-14,
+  "n_years": 24,
+  "n_rings": 6,
+  "all": {
+    "S_mean_abs_group_contrasts": 237.18533836805557,
+    "T_mean_abs_total_contrast": 113.12702077546295,
+    "V_mean_abs_ring_mean_total": 36.27761290509259,
+    "U_abs_grand_mean_total": 1.535633275462961,
+    "local_cancel_mass": 124.05831759259262,
+    "within_ring_year_pooling_cancel_mass": 76.84940787037036,
+    "between_ring_pooling_cancel_mass": 34.741979629629625,
+    "local_fraction_of_abs_group_contrast": 0.5230437869649575,
+    "local_fraction_of_all_hidden_amplitude": 0.5264522505718691,
+    "median_cell_cancellation": 0.6050725629089718,
+    "n_zero_denominator_cells": 0,
+    "n_cells": 144,
+    "n_C3_up_legume_down": 119,
+    "n_C3_legume_opposite": 120,
+    "C3_legume_pair_lower_bound_of_local_cancellation": 0.5714092932607717,
+    "ring_local_cancellation_range": [
+      0.49869461645767094,
+      0.581059652085025
+    ],
+    "n_rings_local_over_half_abs_group": 5,
+    "n_cells_B_up_Hspecies_down": 56,
+    "descriptive_ring_resample_local_over_S": {
+      "valid_draws": 10000,
+      "interval": [
+        0.5041257259114793,
+        0.5451342101053728
+      ]
+    },
+    "descriptive_ring_resample_local_over_all_hidden": {
+      "valid_draws": 10000,
+      "interval": [
+        0.517485733323119,
+        0.6094846110218496
+      ]
+    },
+    "local_majority_of_hidden_amplitude": true
+  },
+  "complete_46_plot_sensitivity": {
+    "S_mean_abs_group_contrasts": 237.88749699074074,
+    "T_mean_abs_total_contrast": 116.08615532407407,
+    "V_mean_abs_ring_mean_total": 32.174667013888886,
+    "U_abs_grand_mean_total": 1.1812012731481474,
+    "local_cancel_mass": 121.80134166666667,
+    "within_ring_year_pooling_cancel_mass": 83.91148831018518,
+    "between_ring_pooling_cancel_mass": 30.99346574074074,
+    "local_fraction_of_abs_group_contrast": 0.5120123722660697,
+    "local_fraction_of_all_hidden_amplitude": 0.5145673937290807,
+    "median_cell_cancellation": 0.5550565844209163,
+    "n_zero_denominator_cells": 0,
+    "n_cells": 144,
+    "n_C3_up_legume_down": 116,
+    "n_C3_legume_opposite": 118,
+    "C3_legume_pair_lower_bound_of_local_cancellation": 0.5579096383258383,
+    "ring_local_cancellation_range": [
+      0.43180815756717567,
+      0.581059652085025
+    ],
+    "n_rings_local_over_half_abs_group": 4,
+    "n_cells_B_up_Hspecies_down": 53,
+    "descriptive_ring_resample_local_over_S": {
+      "valid_draws": 10000,
+      "interval": [
+        0.4834464655986822,
+        0.5375095251688841
+      ]
+    },
+    "descriptive_ring_resample_local_over_all_hidden": {
+      "valid_draws": 10000,
+      "interval": [
+        0.4926090076605938,
+        0.5948581665718317
+      ]
+    },
+    "local_majority_of_hidden_amplitude": true
+  },
+  "scope": "one original field; descriptive nested treatment contrast cancellation, not active compensation or FD causation",
+  "no_raw_records_exported": true
+}

@@ -1,0 +1,26 @@
+name: BioCON ring-year cancellation diagnostic
+on:
+  push:
+    branches: [analysis/biocon-ring-year-cancellation-20261201]
+    paths:
+      - scripts/analysis/biocon_ring_year_cancellation.py
+      - .github/workflows/biocon-ring-year-cancellation.yml
+permissions:
+  contents: read
+jobs:
+  cancellation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.1.3
+      - run: python scripts/analysis/biocon_ring_year_cancellation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biocon-ring-year-cancellation-aggregate
+          path: results/biocon_ring_year_cancellation_20261201_v0_1.json
+          if-no-files-found: error

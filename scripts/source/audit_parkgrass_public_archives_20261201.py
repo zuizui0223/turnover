@@ -7,6 +7,8 @@ SOURCES = [
     ("species_1991_2000", "https://www.era.rothamsted.ac.uk/dataset/rpg5/01-OAPGspecies9100", "10.23637/rpg5-species_1991-2000-01"),
     ("yields_1965_2018", "https://www.era.rothamsted.ac.uk/dataset/rpg5/01-OAyieldsperiod3", "10.23637/rpg5-yields1965-2018-01"),
     ("yields_1965_2024_v2", "https://www.era.rothamsted.ac.uk/dataset/rpg5/02-PGYields19652024", "10.23637/rpg5-PGYields19652024-2"),
+    ("plot_timeline", "https://www.era.rothamsted.ac.uk/dataset/rpg5/01-PGplottime", "10.23637/rpg5-PGtimeline-1856-2025-01"),
+    ("soil_ph", "https://www.era.rothamsted.ac.uk/dataset/rpg5/01-PGsoilpH", "10.23637/rpg5-PGsoilpH-1876-2023-01"),
 ]
 MAX = 80 * 1024 * 1024
 

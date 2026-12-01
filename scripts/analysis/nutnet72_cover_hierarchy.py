@@ -90,7 +90,7 @@ def source():
         need(k not in seen,"duplicate positive plot-taxon source key")
         seen.add(k)
         g=r["functional_group"].strip().upper()
-        if g in ("","NA","NAN","NONE"):g="UNKNOWN";st["missing_group_positive_rows"]+=1
+        if g in ("","NA","NAN","NONE","NULL"):g="UNKNOWN";st["missing_group_positive_rows"]+=1
         need(g in NATIVE,"unexpected original functional-group literal: "+g)
         domains[g]+=1
         groups[key].append((g,c));st["positive_cover_rows"]+=1

@@ -1,0 +1,24 @@
+name: CoRRE and LEDA measured reference trait source gate
+on:
+  push:
+    branches: [source/corre-leda-multitrait-20261202]
+    paths:
+      - scripts/source/audit_corre_leda_multitrait.py
+      - .github/workflows/corre-leda-multitrait-source.yml
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/source/audit_corre_leda_multitrait.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corre-leda-source-aggregate
+          path: results/corre_leda_multitrait_source_gate_20261202_v0_1.json
+          if-no-files-found: error

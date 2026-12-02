@@ -1,0 +1,26 @@
+name: DivResource shade-context guild cancellation
+on:
+  push:
+    branches: [analysis/divresource-shade-cancellation-20261202]
+    paths:
+      - scripts/analysis/divresource_shade_cancellation.py
+      - .github/workflows/divresource-shade-cancellation.yml
+permissions:
+  contents: read
+jobs:
+  cancellation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.1.3
+      - run: python scripts/analysis/divresource_shade_cancellation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: divresource-shade-cancellation-aggregate
+          path: results/divresource_shade_cancellation_20261202_v0_1.json
+          if-no-files-found: error

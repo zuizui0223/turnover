@@ -1,0 +1,1803 @@
+{
+  "status": "NUTNET72_FD_ENCOUNTER_COMPLETE",
+  "source_support": {
+    "source_version": "10.6084/m9.figshare.26412295.v4",
+    "original_file_pins": {
+      "cover": [
+        52508654,
+        374626,
+        "2ab0e3bac17f0766265a4fdf23992fce",
+        "33135011701f0f8652bc070e8e2808e08017e8fb989ac520867061837abf2a1a"
+      ],
+      "meta": [
+        52508528,
+        5568,
+        "4a82219fc2799b285c7fe4e56a229bdb",
+        "b69703ad3ebfe0924b40c0449ad1d96ce47eccfd6af68e15f8dba051d7799f20"
+      ]
+    },
+    "total_source_rows": 5668,
+    "year4": {
+      "year4_rows": 4934,
+      "positive_cover_rows": 4934,
+      "missing_group_positive_rows": 103
+    },
+    "positive_rows_by_native_group": {
+      "WOODY": 233,
+      "FORB": 2425,
+      "GRAMINOID": 267,
+      "GRASS": 1572,
+      "UNKNOWN": 103,
+      "LEGUME": 332,
+      "CACTUS": 2
+    },
+    "sites": 72,
+    "exact_coordinate_groups": 70,
+    "source_continent_count": 6,
+    "blocks": 216,
+    "plots": 444,
+    "blocks_by_plots_per_arm": {
+      "1": 210,
+      "2": 6
+    },
+    "block_pairing_verified": true,
+    "pre_treatment_baseline_available": false,
+    "plot_biomass_available": false,
+    "plot_light_available": false,
+    "source_native_label_not_always_species": true
+  },
+  "GIFT": {
+    "API": "https://gift.uni-goettingen.de/api/extended/index3.1.php",
+    "trait_id": "1.6.2",
+    "unit": "m",
+    "aggregation": "GIFT maximum across contributing sources",
+    "biasref": 0,
+    "biasderiv": 0,
+    "retrieved_at_utc": "2026-12-02T06:56:03.974785+00:00",
+    "species_pages": [
+      {
+        "startat": 0,
+        "n": 10000,
+        "sha256": "633d7ff1622238da88770413b21d5919fe7452768a0b798cc7bb1c6f33eb0bfb"
+      },
+      {
+        "startat": 10000,
+        "n": 10000,
+        "sha256": "6993cd2c39bb7dc7a476dc241354fd5d7b8dddc25de6436a92afb5d09cfab579"
+      },
+      {
+        "startat": 20000,
+        "n": 10000,
+        "sha256": "7a201cb6a31b63698f77d08b63f3a78a6f5c04c7247c46fd0b223540958d22d3"
+      },
+      {
+        "startat": 30000,
+        "n": 10000,
+        "sha256": "39dde65a96f65b5548f5cecd3aa0b62a3f7537c9e7b46b954605cbf95c1c03dd"
+      },
+      {
+        "startat": 40000,
+        "n": 10000,
+        "sha256": "4b19b4f95873d85aa17af38d10edeb11513f4bc1d05c7f2a7b4bedd218367c3c"
+      },
+      {
+        "startat": 50000,
+        "n": 10000,
+        "sha256": "8b195196a4491c0da0c40f9aaec4adcea0a9d64d769e722fd35d88215d7daab9"
+      },
+      {
+        "startat": 60000,
+        "n": 10000,
+        "sha256": "777d26d3a0005fa3d13cb2b194a508c73103c10036d14ccfa63d15d41ce70d01"
+      },
+      {
+        "startat": 70000,
+        "n": 10000,
+        "sha256": "67add9db8d7aa56aaeaa998c419aa2f40092d177a859f899572379493db3b35e"
+      },
+      {
+        "startat": 80000,
+        "n": 10000,
+        "sha256": "7014c8fe46026538d1eed18da034e9abe9c2848654cdc88359043c7d9b6377da"
+      },
+      {
+        "startat": 90000,
+        "n": 10000,
+        "sha256": "0d15ea5b2f6f1e317498d2b825ec72f7bef948c86ef2de7bf22aec7f2e35cad9"
+      },
+      {
+        "startat": 100000,
+        "n": 10000,
+        "sha256": "3e8e70f76a0d1d2706edeaade318934fffa660db6c27dc24868c770da590b661"
+      },
+      {
+        "startat": 110000,
+        "n": 10000,
+        "sha256": "a23ee3643b38686a14d8d2c1ddfb019742f4bba39f831303b1f03606341e995b"
+      },
+      {
+        "startat": 120000,
+        "n": 10000,
+        "sha256": "9ba6483a938b21c20d380e014a769d332662eb245e48838d7fd73743a38f5629"
+      },
+      {
+        "startat": 130000,
+        "n": 10000,
+        "sha256": "63466121a34fad4147fab6bf0f49677720f33d9cd18741e3db2d2e1c942b244b"
+      },
+      {
+        "startat": 140000,
+        "n": 10000,
+        "sha256": "adf03c88043fa3ca8af66a440e99ff04e88b217781b5c91d2a0b3817235b2082"
+      },
+      {
+        "startat": 150000,
+        "n": 10000,
+        "sha256": "850762dd498332c52cde2ea075600b5b27fc2d18baf81d801da43a2778dcd522"
+      },
+      {
+        "startat": 160000,
+        "n": 10000,
+        "sha256": "9e179e8b7078e932c5fa141bfe655f4788d0b144e9924fcd0b6d8858b0ba3c60"
+      },
+      {
+        "startat": 170000,
+        "n": 10000,
+        "sha256": "50edefdc1561ae106de6f9bad52d47d95e6ac1d4a93d5c94ac1da5c9a693a2df"
+      },
+      {
+        "startat": 180000,
+        "n": 10000,
+        "sha256": "d068212699fe6000252de82cb6d3bda0eb893f3a5016ca8873846810f8fc0fd2"
+      },
+      {
+        "startat": 190000,
+        "n": 10000,
+        "sha256": "70eae71620d39fb02749301a84e7b46053b67dda2a613c8b5b0853679433905b"
+      },
+      {
+        "startat": 200000,
+        "n": 10000,
+        "sha256": "23188c0d086cf722be9b345fda39b545e5109fb1d2bb1c4ace7e22341b2da7df"
+      },
+      {
+        "startat": 210000,
+        "n": 10000,
+        "sha256": "af82a80393a967c955c69f12ddf7ba9a78214082fc4e8531ce28dfefb508de65"
+      },
+      {
+        "startat": 220000,
+        "n": 10000,
+        "sha256": "2c9f8aacedee993eba2d7952e7ed0e5ad3ea8493ac6cebb15786b145f715215e"
+      },
+      {
+        "startat": 230000,
+        "n": 10000,
+        "sha256": "1e5bf202f97af02691d2bab8050af0f555b360c7d4579a41afa2b0ed2204523e"
+      },
+      {
+        "startat": 240000,
+        "n": 10000,
+        "sha256": "87dd819577e2eb1f403cf5612ea91562ba3c5b68fb8349e9ed6b7a5beee79de8"
+      },
+      {
+        "startat": 250000,
+        "n": 10000,
+        "sha256": "4577e6cf9c2d4bb1776e7ac6c1fa4e2316ed1a85a63a4d247e828bdbb9566e1f"
+      },
+      {
+        "startat": 260000,
+        "n": 10000,
+        "sha256": "72d4d64382a2001ee4abdf3235ed2117941393951cd4b59660218eb7c91345eb"
+      },
+      {
+        "startat": 270000,
+        "n": 10000,
+        "sha256": "fa32944324d9c19869461e440c254fec05609159881166d3a507746ba944d9f3"
+      },
+      {
+        "startat": 280000,
+        "n": 10000,
+        "sha256": "26dab9194deab43715b447ef484387d7ccfcf780f6f3ba24f2e3e249b20fd70f"
+      },
+      {
+        "startat": 290000,
+        "n": 10000,
+        "sha256": "86298cf2297cc07cdb0a24244b19f304440ad9e4de6ff023a763a0bd0422fcff"
+      },
+      {
+        "startat": 300000,
+        "n": 10000,
+        "sha256": "0d6a7208f1dcba291fa586562a6f8286385450c4fb84b8538c9ea2ff8bc19d5b"
+      },
+      {
+        "startat": 310000,
+        "n": 10000,
+        "sha256": "dc9345c14d65874dc455d44badb0cf4b1fdd2f80e1573082a7eb72835adcf323"
+      },
+      {
+        "startat": 320000,
+        "n": 10000,
+        "sha256": "21b21e3760c38a4cfa7b6a6cb0c631b81188c17fb3096ad6f93dd7e440b5fee7"
+      },
+      {
+        "startat": 330000,
+        "n": 10000,
+        "sha256": "1e3db478bfb13274ad08aeea4c7dca06e430b7bc4237bad736e1c518a5cf95f9"
+      },
+      {
+        "startat": 340000,
+        "n": 10000,
+        "sha256": "837a5042e2a8a7474cc6e8bce120f93b2946ee7d08bf05141f15c49004f469af"
+      },
+      {
+        "startat": 350000,
+        "n": 10000,
+        "sha256": "2d4dc6a76ba2d94f3413e7f8730d939285000d53471eee309434498bd820e051"
+      },
+      {
+        "startat": 360000,
+        "n": 10000,
+        "sha256": "00a64f1522242e0ca19c89a5442144f246a07be40dcaa2636129cd05bea7408d"
+      },
+      {
+        "startat": 370000,
+        "n": 2046,
+        "sha256": "fdf9c296f1f0f40dad5dec427fabad984e5a06e2a9d3e0860860ce9aff918057"
+      }
+    ],
+    "trait_pages": [
+      {
+        "startat": 0,
+        "n": 10000,
+        "sha256": "1d0106e4e8f33daf29bee1822cf2df3270125479900186ccda358557357cf4d2"
+      },
+      {
+        "startat": 10000,
+        "n": 10000,
+        "sha256": "264a0684c77fb05e76f6eba5b5764a2a30eb6f62b7eb36506d64975cbac20a13"
+      },
+      {
+        "startat": 20000,
+        "n": 10000,
+        "sha256": "08d6b4e97e3cc5198dba29d8721f0fecb99aa1a9c07d7755aba62e0534605352"
+      },
+      {
+        "startat": 30000,
+        "n": 10000,
+        "sha256": "2c8a0917f3eb6c1b9501a764767bd81ad1c4c0585edefcf280cf61295266dc5d"
+      },
+      {
+        "startat": 40000,
+        "n": 10000,
+        "sha256": "e05a1b9062b4469501585316461cbf6b13042a34b57183b8ccfcd382c040dbf6"
+      },
+      {
+        "startat": 50000,
+        "n": 10000,
+        "sha256": "2af6ac2fcd1d4c59a3df1c0d6b1480a8def4f7a279ad074cd6d8dc96916d67af"
+      },
+      {
+        "startat": 60000,
+        "n": 10000,
+        "sha256": "a8179ef5a7d5e5d72ec5271e44c2eb3b632c72dda79b7cc168d22d8c2689bc46"
+      },
+      {
+        "startat": 70000,
+        "n": 231,
+        "sha256": "c9406e359c7e9304b2adb89ea6ee211fb158b309fea5e8d1dac873b113e64ebe"
+      }
+    ],
+    "accepted_species_rows": 372046,
+    "height_rows": 70231,
+    "target_original_binomials": 841,
+    "unique_exact_accepted_names": 744,
+    "unambiguous_positive_heights": 492,
+    "ambiguous_accepted_names": 0,
+    "target_work_ids_conflicting_height": 0,
+    "target_invalid_numeric_rows": 0,
+    "live_versioned_not_immutable": true
+  },
+  "LEDA": {
+    "sha256": "d44bbbb91212610b885453dbd885431d0cf6ee0026c31ea33ca7077df2ac98d1",
+    "exact_target_binomials": 257,
+    "eligible_target_binomials": 257,
+    "method_counts": {
+      "laboratory/greenhouse/garden experiment": 72,
+      "field experiment": 135,
+      "actual measurement": 946,
+      "actual measurement (following LEDA data standards)": 137,
+      "unknown": 80
+    },
+    "leaf_method_counts": {
+      "no leaf rehydration": 472,
+      "unknown": 74,
+      "leaf rehydration": 824
+    },
+    "unit": "mm^2/mg"
+  },
+  "n_common_species": 244,
+  "results": {
+    "combined_height_only": {
+      "source_block_status": {
+        "qualified": 98,
+        "fewer_than_three_scored_taxa": 40,
+        "donor_coverage_below_70pct": 76,
+        "zero_roster_cover_in_either_arm": 2
+      },
+      "capture_min_median_max": {
+        "donor_scope": [
+          0.7016129032258065,
+          0.9579562594268476,
+          1.0000000000000002
+        ],
+        "donor_total": [
+          0.1442869057547957,
+          0.8585615622767325,
+          1
+        ],
+        "control_scope": [
+          0.18478260869565216,
+          0.9187753036437247,
+          1.0000000000000002
+        ],
+        "npk_scope": [
+          0.15384615384615385,
+          0.9166397817663021,
+          1
+        ]
+      },
+      "n_taxa_min_median_max": [
+        3,
+        10.5,
+        35
+      ],
+      "n_conditionally_supported_blocks": 86,
+      "axes": {
+        "height": {
+          "all_Q": {
+            "n_cases": 98,
+            "n_sites": 38,
+            "n_coordinates": 37,
+            "site_counts_by_continent": {
+              "Europe": 17,
+              "Australia": 5,
+              "South America": 3,
+              "North America": 11,
+              "Africa": 2
+            },
+            "status": "COORDINATE_INTERVAL_COMPLETE",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.043174972725632636,
+                "median": -0.02188437463932915,
+                "positive_sites": 12,
+                "negative_sites": 25,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.07133498078868974,
+                  -0.013839014613298357
+                ]
+              },
+              "delta_G": {
+                "mean": -0.06882653121468113,
+                "median": -0.031994762500322495,
+                "positive_sites": 13,
+                "negative_sites": 24,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.11858566209069236,
+                  -0.022858077496002865
+                ]
+              },
+              "delta_within_Q": {
+                "mean": -0.02378571831600009,
+                "median": -0.007286022690136992,
+                "positive_sites": 13,
+                "negative_sites": 23,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.044680762867240424,
+                  -0.002179826528725629
+                ]
+              },
+              "delta_between_Q": {
+                "mean": -0.01938925440963255,
+                "median": 0,
+                "positive_sites": 15,
+                "negative_sites": 18,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.04251242449314186,
+                  0.0018913016754882176
+                ]
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 86,
+            "n_sites": 34,
+            "n_coordinates": 33,
+            "site_counts_by_continent": {
+              "Europe": 17,
+              "Australia": 5,
+              "North America": 9,
+              "South America": 1,
+              "Africa": 2
+            },
+            "status": "COORDINATE_INTERVAL_COMPLETE",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.03382832744728886,
+                "median": -0.02188437463932915,
+                "positive_sites": 11,
+                "negative_sites": 23,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.06025076976006803,
+                  -0.006134358198184431
+                ]
+              },
+              "D_control": {
+                "mean": 0.4080189642605803,
+                "median": 0.3861462732822304,
+                "positive_sites": 34,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0.3361704372046819,
+                  0.48614066021988506
+                ]
+              },
+              "D_npk": {
+                "mean": 0.36935618424123945,
+                "median": 0.31751710375426884,
+                "positive_sites": 34,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0.297925464135688,
+                  0.4509554698787248
+                ]
+              },
+              "delta_D": {
+                "mean": -0.038662780019340946,
+                "median": -0.01709307878302384,
+                "positive_sites": 11,
+                "negative_sites": 21,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.08195261743293183,
+                  0.00016543696068542027
+                ]
+              },
+              "encounter_term": {
+                "mean": -0.01646930225580076,
+                "median": -0.012154530296737104,
+                "positive_sites": 10,
+                "negative_sites": 24,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.035530508342560746,
+                  0.0014049194299178736
+                ]
+              },
+              "distance_term": {
+                "mean": -0.0173590251914881,
+                "median": -0.010082619674248,
+                "positive_sites": 11,
+                "negative_sites": 21,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.03878117350606214,
+                  0.002945149449050721
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "combined_common": {
+      "source_block_status": {
+        "qualified": 50,
+        "donor_coverage_below_70pct": 78,
+        "fewer_than_three_scored_taxa": 87,
+        "zero_roster_cover_in_either_arm": 1
+      },
+      "capture_min_median_max": {
+        "donor_scope": [
+          0.7076023391812866,
+          0.9566239316239317,
+          1.0000000000000002
+        ],
+        "donor_total": [
+          0.1175979983319433,
+          0.8419514548221718,
+          0.9905821917808221
+        ],
+        "control_scope": [
+          0.18478260869565216,
+          0.8867768595041321,
+          1.0000000000000002
+        ],
+        "npk_scope": [
+          0.057887120115774245,
+          0.9173365487674169,
+          1
+        ]
+      },
+      "n_taxa_min_median_max": [
+        3,
+        11,
+        28
+      ],
+      "n_conditionally_supported_blocks": 44,
+      "axes": {
+        "height": {
+          "all_Q": {
+            "n_cases": 50,
+            "n_sites": 19,
+            "n_coordinates": 19,
+            "site_counts_by_continent": {
+              "Europe": 12,
+              "North America": 7
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.036894452417475035,
+                "median": -0.021026057268479403,
+                "positive_sites": 5,
+                "negative_sites": 13
+              },
+              "delta_G": {
+                "mean": -0.04903598678782448,
+                "median": -0.031446820336147284,
+                "positive_sites": 5,
+                "negative_sites": 13
+              },
+              "delta_within_Q": {
+                "mean": -0.022787118235385734,
+                "median": -0.011348056867930004,
+                "positive_sites": 5,
+                "negative_sites": 13
+              },
+              "delta_between_Q": {
+                "mean": -0.014107334182089298,
+                "median": 0,
+                "positive_sites": 7,
+                "negative_sites": 8
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 44,
+            "n_sites": 16,
+            "n_coordinates": 16,
+            "site_counts_by_continent": {
+              "Europe": 12,
+              "North America": 4
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.04178878011222602,
+                "median": -0.037214748624137504,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "D_control": {
+                "mean": 0.3331971278013441,
+                "median": 0.31788641367106424,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.27347176149970776,
+                "median": 0.2727698375168679,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": -0.05972536630163636,
+                "median": -0.02499934021293208,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "encounter_term": {
+                "mean": -0.01679335714468429,
+                "median": -0.00942177400933156,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "distance_term": {
+                "mean": -0.024995422967541724,
+                "median": -0.01935322537180954,
+                "positive_sites": 6,
+                "negative_sites": 10
+              }
+            }
+          }
+        },
+        "sla": {
+          "all_Q": {
+            "n_cases": 50,
+            "n_sites": 19,
+            "n_coordinates": 19,
+            "site_counts_by_continent": {
+              "Europe": 12,
+              "North America": 7
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.02562343482506003,
+                "median": -0.019923004696702707,
+                "positive_sites": 5,
+                "negative_sites": 13
+              },
+              "delta_G": {
+                "mean": -0.04903598678782448,
+                "median": -0.031446820336147284,
+                "positive_sites": 5,
+                "negative_sites": 13
+              },
+              "delta_within_Q": {
+                "mean": -0.027606010378192495,
+                "median": -0.008823844755517622,
+                "positive_sites": 4,
+                "negative_sites": 14
+              },
+              "delta_between_Q": {
+                "mean": 0.0019825755531324585,
+                "median": 0,
+                "positive_sites": 7,
+                "negative_sites": 8
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 44,
+            "n_sites": 16,
+            "n_coordinates": 16,
+            "site_counts_by_continent": {
+              "Europe": 12,
+              "North America": 4
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.026963942234738796,
+                "median": -0.025261102980391408,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "D_control": {
+                "mean": 0.33721315801448226,
+                "median": 0.31391792980869637,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.3137069482848854,
+                "median": 0.295685113863946,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": -0.0235062097295968,
+                "median": -0.02055277402369723,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "encounter_term": {
+                "mean": -0.016862037630522204,
+                "median": -0.009709846235977213,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "distance_term": {
+                "mean": -0.010101904604216592,
+                "median": -0.011618102451638156,
+                "positive_sites": 6,
+                "negative_sites": 10
+              }
+            }
+          }
+        },
+        "both": {
+          "all_Q": {
+            "n_cases": 50,
+            "n_sites": 19,
+            "n_coordinates": 19,
+            "site_counts_by_continent": {
+              "Europe": 12,
+              "North America": 7
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.031258943621267535,
+                "median": -0.027608993043285485,
+                "positive_sites": 6,
+                "negative_sites": 12
+              },
+              "delta_G": {
+                "mean": -0.04903598678782448,
+                "median": -0.031446820336147284,
+                "positive_sites": 5,
+                "negative_sites": 13
+              },
+              "delta_within_Q": {
+                "mean": -0.025196564306789116,
+                "median": -0.016935596474020945,
+                "positive_sites": 5,
+                "negative_sites": 13
+              },
+              "delta_between_Q": {
+                "mean": -0.00606237931447842,
+                "median": 0,
+                "positive_sites": 8,
+                "negative_sites": 7
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 44,
+            "n_sites": 16,
+            "n_coordinates": 16,
+            "site_counts_by_continent": {
+              "Europe": 12,
+              "North America": 4
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.0343763611734824,
+                "median": -0.028636882389861666,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "D_control": {
+                "mean": 0.33520514290791315,
+                "median": 0.3227624603467156,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.29358935489229654,
+                "median": 0.30743023433041994,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": -0.04161578801561658,
+                "median": -0.01587376678195859,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "encounter_term": {
+                "mean": -0.016827697387603244,
+                "median": -0.0080070781376762,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "distance_term": {
+                "mean": -0.01754866378587916,
+                "median": -0.012477854777225565,
+                "positive_sites": 6,
+                "negative_sites": 10
+              }
+            }
+          }
+        }
+      },
+      "paired_axis_difference": {
+        "n_cases": 44,
+        "n_sites": 16,
+        "n_coordinates": 16,
+        "site_counts_by_continent": {
+          "Europe": 12,
+          "North America": 4
+        },
+        "status": "DESCRIPTIVE_SMALL_SUPPORT",
+        "endpoints": {
+          "delta_D_SLA_minus_height": {
+            "mean": 0.03621915657203956,
+            "median": 0.02986987542337677,
+            "positive_sites": 10,
+            "negative_sites": 6
+          },
+          "delta_Q_SLA_minus_height": {
+            "mean": 0.014824837877487215,
+            "median": 0.027099897736630414,
+            "positive_sites": 10,
+            "negative_sites": 6
+          }
+        }
+      }
+    },
+    "GRAMINOID_height_only": {
+      "source_block_status": {
+        "qualified": 82,
+        "donor_coverage_below_70pct": 32,
+        "fewer_than_three_scored_taxa": 99,
+        "zero_roster_cover_in_either_arm": 3
+      },
+      "capture_min_median_max": {
+        "donor_scope": [
+          0.7269544924154026,
+          0.9999999999999999,
+          1.0000000000000002
+        ],
+        "donor_total": [
+          0.020576131687242812,
+          0.6338304940976885,
+          1
+        ],
+        "control_scope": [
+          0.19298245614035087,
+          0.9732905982905983,
+          1.0000000000000002
+        ],
+        "npk_scope": [
+          0.027777777777777776,
+          0.9805097451274363,
+          1
+        ]
+      },
+      "n_taxa_min_median_max": [
+        3,
+        5,
+        12
+      ],
+      "n_conditionally_supported_blocks": 70,
+      "axes": {
+        "height": {
+          "all_Q": {
+            "n_cases": 82,
+            "n_sites": 31,
+            "n_coordinates": 30,
+            "site_counts_by_continent": {
+              "Europe": 14,
+              "Asia": 1,
+              "Australia": 4,
+              "South America": 2,
+              "North America": 8,
+              "Africa": 2
+            },
+            "status": "COORDINATE_INTERVAL_COMPLETE",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.029571287689083032,
+                "median": -0.00406141041198943,
+                "positive_sites": 15,
+                "negative_sites": 16,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.07110903769774672,
+                  0.011628957803806133
+                ]
+              },
+              "delta_G": {
+                "mean": -0.07146372975346463,
+                "median": -0.07664119583727791,
+                "positive_sites": 11,
+                "negative_sites": 20,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.14240871484341858,
+                  -0.0026991861703771773
+                ]
+              },
+              "delta_within_Q": {
+                "mean": -0.029571287689083032,
+                "median": -0.00406141041198943,
+                "positive_sites": 15,
+                "negative_sites": 16,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.07110903769774672,
+                  0.011628957803806133
+                ]
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 70,
+            "n_sites": 28,
+            "n_coordinates": 27,
+            "site_counts_by_continent": {
+              "Europe": 14,
+              "Asia": 1,
+              "Australia": 4,
+              "North America": 7,
+              "Africa": 2
+            },
+            "status": "COORDINATE_INTERVAL_COMPLETE",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.021649420304284652,
+                "median": -0.006378035691445287,
+                "positive_sites": 13,
+                "negative_sites": 15,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.06490077657887898,
+                  0.020365383434818866
+                ]
+              },
+              "D_control": {
+                "mean": 0.47642563770088914,
+                "median": 0.44473482250467405,
+                "positive_sites": 28,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0.3883080878374874,
+                  0.5650661786338003
+                ]
+              },
+              "D_npk": {
+                "mean": 0.4737553239143638,
+                "median": 0.4564301217129823,
+                "positive_sites": 28,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0.39784746229777423,
+                  0.5507164994169675
+                ]
+              },
+              "delta_D": {
+                "mean": -0.0026703137865254087,
+                "median": 0.020687957172627742,
+                "positive_sites": 15,
+                "negative_sites": 12,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.06306139575520883,
+                  0.054764847793028856
+                ]
+              },
+              "encounter_term": {
+                "mean": -0.02666286183023859,
+                "median": -0.041725509040669476,
+                "positive_sites": 8,
+                "negative_sites": 20,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.05212802928373587,
+                  -0.001400208713521791
+                ]
+              },
+              "distance_term": {
+                "mean": 0.0050134415259539345,
+                "median": 0.00925670841658329,
+                "positive_sites": 15,
+                "negative_sites": 12,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.02249205312091358,
+                  0.03229350546625238
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "GRAMINOID_common": {
+      "source_block_status": {
+        "donor_coverage_below_70pct": 27,
+        "fewer_than_three_scored_taxa": 144,
+        "qualified": 43,
+        "zero_roster_cover_in_either_arm": 2
+      },
+      "capture_min_median_max": {
+        "donor_scope": [
+          0.7214285714285714,
+          1,
+          1.0000000000000002
+        ],
+        "donor_total": [
+          0.03317535545023697,
+          0.55,
+          0.9169054441260746
+        ],
+        "control_scope": [
+          0.18248175182481752,
+          0.9859154929577465,
+          1.0000000000000002
+        ],
+        "npk_scope": [
+          0.06,
+          1,
+          1
+        ]
+      },
+      "n_taxa_min_median_max": [
+        3,
+        6,
+        12
+      ],
+      "n_conditionally_supported_blocks": 37,
+      "axes": {
+        "height": {
+          "all_Q": {
+            "n_cases": 43,
+            "n_sites": 17,
+            "n_coordinates": 17,
+            "site_counts_by_continent": {
+              "Europe": 10,
+              "North America": 7
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.009814160413633137,
+                "median": -0.006224514016650473,
+                "positive_sites": 8,
+                "negative_sites": 9
+              },
+              "delta_G": {
+                "mean": -0.059491727317335846,
+                "median": -0.03698224852071008,
+                "positive_sites": 4,
+                "negative_sites": 13
+              },
+              "delta_within_Q": {
+                "mean": -0.009814160413633137,
+                "median": -0.006224514016650473,
+                "positive_sites": 8,
+                "negative_sites": 9
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 37,
+            "n_sites": 15,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 10,
+              "North America": 5
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.031091857481519856,
+                "median": -0.006224514016650473,
+                "positive_sites": 7,
+                "negative_sites": 8
+              },
+              "D_control": {
+                "mean": 0.4150741658725095,
+                "median": 0.39410537660576045,
+                "positive_sites": 15,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.4214593332115257,
+                "median": 0.4097300013619361,
+                "positive_sites": 15,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": 0.00638516733901624,
+                "median": 0.01562462475617569,
+                "positive_sites": 8,
+                "negative_sites": 5
+              },
+              "encounter_term": {
+                "mean": -0.03934211149885628,
+                "median": -0.036882168929597794,
+                "positive_sites": 2,
+                "negative_sites": 13
+              },
+              "distance_term": {
+                "mean": 0.008250254017336431,
+                "median": 0.011999683451597796,
+                "positive_sites": 8,
+                "negative_sites": 5
+              }
+            }
+          }
+        },
+        "sla": {
+          "all_Q": {
+            "n_cases": 43,
+            "n_sites": 17,
+            "n_coordinates": 17,
+            "site_counts_by_continent": {
+              "Europe": 10,
+              "North America": 7
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.029297459802138784,
+                "median": -0.011951521612228039,
+                "positive_sites": 4,
+                "negative_sites": 13
+              },
+              "delta_G": {
+                "mean": -0.059491727317335846,
+                "median": -0.03698224852071008,
+                "positive_sites": 4,
+                "negative_sites": 13
+              },
+              "delta_within_Q": {
+                "mean": -0.029297459802138784,
+                "median": -0.011951521612228039,
+                "positive_sites": 4,
+                "negative_sites": 13
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 37,
+            "n_sites": 15,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 10,
+              "North America": 5
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.027117735094131776,
+                "median": -0.01324671133393801,
+                "positive_sites": 3,
+                "negative_sites": 12
+              },
+              "D_control": {
+                "mean": 0.4752490303233024,
+                "median": 0.4553235932217756,
+                "positive_sites": 15,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.4962560557433047,
+                "median": 0.5185832907763301,
+                "positive_sites": 15,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": 0.021007025420002382,
+                "median": 0.02044804750424828,
+                "positive_sites": 9,
+                "negative_sites": 4
+              },
+              "encounter_term": {
+                "mean": -0.042822100142682694,
+                "median": -0.03124339744725219,
+                "positive_sites": 2,
+                "negative_sites": 13
+              },
+              "distance_term": {
+                "mean": 0.015704365048550925,
+                "median": 0.015382848807071914,
+                "positive_sites": 9,
+                "negative_sites": 4
+              }
+            }
+          }
+        },
+        "both": {
+          "all_Q": {
+            "n_cases": 43,
+            "n_sites": 17,
+            "n_coordinates": 17,
+            "site_counts_by_continent": {
+              "Europe": 10,
+              "North America": 7
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.019555810107885947,
+                "median": -0.010797856577124731,
+                "positive_sites": 7,
+                "negative_sites": 10
+              },
+              "delta_G": {
+                "mean": -0.059491727317335846,
+                "median": -0.03698224852071008,
+                "positive_sites": 4,
+                "negative_sites": 13
+              },
+              "delta_within_Q": {
+                "mean": -0.019555810107885947,
+                "median": -0.010797856577124731,
+                "positive_sites": 7,
+                "negative_sites": 10
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 37,
+            "n_sites": 15,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 10,
+              "North America": 5
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.029104796287825797,
+                "median": -0.009088017814439242,
+                "positive_sites": 7,
+                "negative_sites": 8
+              },
+              "D_control": {
+                "mean": 0.44516159809790584,
+                "median": 0.3728201883763868,
+                "positive_sites": 15,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.4588576944774152,
+                "median": 0.4024787114290143,
+                "positive_sites": 15,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": 0.013696096379509333,
+                "median": 0.0018001132565879467,
+                "positive_sites": 8,
+                "negative_sites": 5
+              },
+              "encounter_term": {
+                "mean": -0.04108210582076948,
+                "median": -0.04004703294304751,
+                "positive_sites": 2,
+                "negative_sites": 13
+              },
+              "distance_term": {
+                "mean": 0.011977309532943688,
+                "median": 0.00031860258977386285,
+                "positive_sites": 8,
+                "negative_sites": 5
+              }
+            }
+          }
+        }
+      },
+      "paired_axis_difference": {
+        "n_cases": 37,
+        "n_sites": 15,
+        "n_coordinates": 15,
+        "site_counts_by_continent": {
+          "Europe": 10,
+          "North America": 5
+        },
+        "status": "DESCRIPTIVE_SMALL_SUPPORT",
+        "endpoints": {
+          "delta_D_SLA_minus_height": {
+            "mean": 0.01462185808098615,
+            "median": -5.551115123125783e-17,
+            "positive_sites": 7,
+            "negative_sites": 6
+          },
+          "delta_Q_SLA_minus_height": {
+            "mean": 0.003974122387388085,
+            "median": -0.005727007595577566,
+            "positive_sites": 7,
+            "negative_sites": 8
+          }
+        }
+      }
+    },
+    "FORB_height_only": {
+      "source_block_status": {
+        "qualified": 74,
+        "donor_coverage_below_70pct": 44,
+        "fewer_than_three_scored_taxa": 80,
+        "zero_roster_cover_in_either_arm": 11,
+        "donor_scope_absent": 4,
+        "constant_trait": 3
+      },
+      "capture_min_median_max": {
+        "donor_scope": [
+          0.7,
+          0.9739344540669044,
+          1
+        ],
+        "donor_total": [
+          0.024793388429752067,
+          0.2800927848506781,
+          0.7719112988384371
+        ],
+        "control_scope": [
+          0.10256410256410256,
+          0.8840996168582376,
+          1
+        ],
+        "npk_scope": [
+          0.07142857142857142,
+          0.9084541062801932,
+          1
+        ]
+      },
+      "n_taxa_min_median_max": [
+        3,
+        8,
+        22
+      ],
+      "n_conditionally_supported_blocks": 61,
+      "axes": {
+        "height": {
+          "all_Q": {
+            "n_cases": 74,
+            "n_sites": 30,
+            "n_coordinates": 29,
+            "site_counts_by_continent": {
+              "Europe": 15,
+              "Asia": 1,
+              "North America": 7,
+              "Australia": 4,
+              "South America": 1,
+              "Africa": 2
+            },
+            "status": "COORDINATE_INTERVAL_COMPLETE",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.06606144979769496,
+                "median": -0.0671829756016122,
+                "positive_sites": 4,
+                "negative_sites": 26,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.1023335020074181,
+                  -0.021691715635379777
+                ]
+              },
+              "delta_G": {
+                "mean": -0.1718697773990033,
+                "median": -0.175165249633241,
+                "positive_sites": 5,
+                "negative_sites": 25,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.2551217536812679,
+                  -0.08482315381245398
+                ]
+              },
+              "delta_within_Q": {
+                "mean": -0.06606144979769496,
+                "median": -0.0671829756016122,
+                "positive_sites": 4,
+                "negative_sites": 26,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.1023335020074181,
+                  -0.021691715635379777
+                ]
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 61,
+            "n_sites": 26,
+            "n_coordinates": 25,
+            "site_counts_by_continent": {
+              "Europe": 15,
+              "Asia": 1,
+              "North America": 5,
+              "Australia": 3,
+              "South America": 1,
+              "Africa": 1
+            },
+            "status": "COORDINATE_INTERVAL_COMPLETE",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.0438720828254411,
+                "median": -0.05431503010990876,
+                "positive_sites": 6,
+                "negative_sites": 20,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.07686337210203684,
+                  -0.005655002309225795
+                ]
+              },
+              "D_control": {
+                "mean": 0.403657033713075,
+                "median": 0.39110383134974364,
+                "positive_sites": 26,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0.35360696718330364,
+                  0.4558816400868005
+                ]
+              },
+              "D_npk": {
+                "mean": 0.3925848291563186,
+                "median": 0.3663984762511864,
+                "positive_sites": 25,
+                "negative_sites": 0,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  0.3298141734666165,
+                  0.45243854413725654
+                ]
+              },
+              "delta_D": {
+                "mean": -0.011072204556756428,
+                "median": -0.02109449590494076,
+                "positive_sites": 8,
+                "negative_sites": 18,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.043689520710252776,
+                  0.023672706581685375
+                ]
+              },
+              "encounter_term": {
+                "mean": -0.040244317525817724,
+                "median": -0.04484281965183601,
+                "positive_sites": 6,
+                "negative_sites": 20,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.06948305115357545,
+                  -0.009881733823060894
+                ]
+              },
+              "distance_term": {
+                "mean": -0.0036277652996233745,
+                "median": -0.015413889589800844,
+                "positive_sites": 8,
+                "negative_sites": 18,
+                "coordinate_cluster_bootstrap_95_interval": [
+                  -0.019254852719165702,
+                  0.014014834618828997
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "FORB_common": {
+      "source_block_status": {
+        "qualified": 38,
+        "donor_coverage_below_70pct": 51,
+        "fewer_than_three_scored_taxa": 118,
+        "donor_scope_absent": 4,
+        "zero_roster_cover_in_either_arm": 2,
+        "constant_trait": 3
+      },
+      "capture_min_median_max": {
+        "donor_scope": [
+          0.7038216560509554,
+          0.8977984894745299,
+          1
+        ],
+        "donor_total": [
+          0.031746031746031765,
+          0.27384865630105837,
+          0.6768743400211193
+        ],
+        "control_scope": [
+          0.1372881355932203,
+          0.8477192982456141,
+          1
+        ],
+        "npk_scope": [
+          0.21140472878998606,
+          0.8917259211376858,
+          1
+        ]
+      },
+      "n_taxa_min_median_max": [
+        4,
+        7,
+        18
+      ],
+      "n_conditionally_supported_blocks": 35,
+      "axes": {
+        "height": {
+          "all_Q": {
+            "n_cases": 38,
+            "n_sites": 16,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 13,
+              "North America": 3
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.05477680057718945,
+                "median": -0.03404457015877964,
+                "positive_sites": 3,
+                "negative_sites": 13
+              },
+              "delta_G": {
+                "mean": -0.09780683872028259,
+                "median": -0.08918706126813408,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "delta_within_Q": {
+                "mean": -0.05477680057718945,
+                "median": -0.03404457015877964,
+                "positive_sites": 3,
+                "negative_sites": 13
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 35,
+            "n_sites": 16,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 13,
+              "North America": 3
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.044004391515479344,
+                "median": -0.02540700211402732,
+                "positive_sites": 4,
+                "negative_sites": 12
+              },
+              "D_control": {
+                "mean": 0.3856070299832962,
+                "median": 0.3514047863203197,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.37802489768956843,
+                "median": 0.34354812611607916,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": -0.007582132293727777,
+                "median": -0.023581278184473163,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "encounter_term": {
+                "mean": -0.03794211697297929,
+                "median": -0.03388761822404234,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "distance_term": {
+                "mean": -0.006062274542500054,
+                "median": -0.012688638998377863,
+                "positive_sites": 6,
+                "negative_sites": 10
+              }
+            }
+          }
+        },
+        "sla": {
+          "all_Q": {
+            "n_cases": 38,
+            "n_sites": 16,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 13,
+              "North America": 3
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.04631576210568296,
+                "median": -0.042404074805296774,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "delta_G": {
+                "mean": -0.09780683872028259,
+                "median": -0.08918706126813408,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "delta_within_Q": {
+                "mean": -0.04631576210568296,
+                "median": -0.042404074805296774,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 35,
+            "n_sites": 16,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 13,
+              "North America": 3
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.03809542365342438,
+                "median": -0.042404074805296774,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "D_control": {
+                "mean": 0.4500268471190041,
+                "median": 0.3992715700117979,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.4162526583899485,
+                "median": 0.4054492062423472,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": -0.03377418872905551,
+                "median": -0.0037568844165655523,
+                "positive_sites": 7,
+                "negative_sites": 9
+              },
+              "encounter_term": {
+                "mean": -0.029731737647536945,
+                "median": -0.025393537066556636,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "distance_term": {
+                "mean": -0.008363686005887435,
+                "median": -0.0022618151117042014,
+                "positive_sites": 7,
+                "negative_sites": 9
+              }
+            }
+          }
+        },
+        "both": {
+          "all_Q": {
+            "n_cases": 38,
+            "n_sites": 16,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 13,
+              "North America": 3
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q": {
+                "mean": -0.05054628134143622,
+                "median": -0.04014124414718698,
+                "positive_sites": 4,
+                "negative_sites": 12
+              },
+              "delta_G": {
+                "mean": -0.09780683872028259,
+                "median": -0.08918706126813408,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "delta_within_Q": {
+                "mean": -0.05054628134143622,
+                "median": -0.04014124414718698,
+                "positive_sites": 4,
+                "negative_sites": 12
+              },
+              "delta_between_Q": {
+                "mean": 0,
+                "median": 0,
+                "positive_sites": 0,
+                "negative_sites": 0
+              }
+            }
+          },
+          "conditional": {
+            "n_cases": 35,
+            "n_sites": 16,
+            "n_coordinates": 15,
+            "site_counts_by_continent": {
+              "Europe": 13,
+              "North America": 3
+            },
+            "status": "DESCRIPTIVE_SMALL_SUPPORT",
+            "endpoints": {
+              "delta_Q_restricted": {
+                "mean": -0.04104990758445187,
+                "median": -0.038224322482038234,
+                "positive_sites": 5,
+                "negative_sites": 11
+              },
+              "D_control": {
+                "mean": 0.41781693855115015,
+                "median": 0.39137749567376995,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "D_npk": {
+                "mean": 0.3971387780397585,
+                "median": 0.3737453463088303,
+                "positive_sites": 16,
+                "negative_sites": 0
+              },
+              "delta_D": {
+                "mean": -0.02067816051139167,
+                "median": -0.019609391271013958,
+                "positive_sites": 7,
+                "negative_sites": 9
+              },
+              "encounter_term": {
+                "mean": -0.03383692731025812,
+                "median": -0.03130848451119876,
+                "positive_sites": 6,
+                "negative_sites": 10
+              },
+              "distance_term": {
+                "mean": -0.007212980274193757,
+                "median": -0.012015350831748203,
+                "positive_sites": 7,
+                "negative_sites": 9
+              }
+            }
+          }
+        }
+      },
+      "paired_axis_difference": {
+        "n_cases": 35,
+        "n_sites": 16,
+        "n_coordinates": 15,
+        "site_counts_by_continent": {
+          "Europe": 13,
+          "North America": 3
+        },
+        "status": "DESCRIPTIVE_SMALL_SUPPORT",
+        "endpoints": {
+          "delta_D_SLA_minus_height": {
+            "mean": -0.026192056435327724,
+            "median": -0.00613836971554065,
+            "positive_sites": 7,
+            "negative_sites": 9
+          },
+          "delta_Q_SLA_minus_height": {
+            "mean": 0.005908967862054969,
+            "median": -0.004356095972055975,
+            "positive_sites": 7,
+            "negative_sites": 9
+          }
+        }
+      }
+    }
+  },
+  "primary": "combined_common paired_axis_difference conditional >=20 coordinates",
+  "no_raw_trait_or_cover_rows_exported": true,
+  "cover_not_biomass": true,
+  "source_conditional_reference_traits": true
+}

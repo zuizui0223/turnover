@@ -1,0 +1,1809 @@
+{
+  "status": "ANALYSIS_COMPLETE",
+  "source": {
+    "height": {
+      "sha256": "cbf5e761390d78a843512dfc1139acfc1154d46d6c1995a827354840a9f78a92",
+      "reference_source": "LEDA official export",
+      "unit": "m",
+      "modes": {
+        "mean": {
+          "n_eligible_species": 3,
+          "full_nonconstant_support": false,
+          "by_species_code": {
+            "Arr_ela": {
+              "exact_name_rows": 4,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 4
+              },
+              "eligible_method_counts": {
+                "unknown": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Cen_jac": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Ant_odo": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Pla_lan": {
+              "exact_name_rows": 4,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 4
+              },
+              "eligible_method_counts": {
+                "field experiment": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Dac_glo": {
+              "exact_name_rows": 2,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 2
+              },
+              "eligible_method_counts": {
+                "field experiment": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Kna_arv": {
+              "exact_name_rows": 3,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 3
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Lol_per": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Pru_vul": {
+              "exact_name_rows": 3,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 3
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            }
+          }
+        },
+        "single": {
+          "n_eligible_species": 8,
+          "full_nonconstant_support": true,
+          "by_species_code": {
+            "Arr_ela": {
+              "exact_name_rows": 4,
+              "eligible_reference_count": 2,
+              "source_status_counts": {
+                "source_1": 4
+              },
+              "eligible_method_counts": {
+                "unknown": 4
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Cen_jac": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {
+                "derivation from photos or drawings": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Ant_odo": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {
+                "derivation from photos or drawings": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Pla_lan": {
+              "exact_name_rows": 4,
+              "eligible_reference_count": 3,
+              "source_status_counts": {
+                "source_1": 4
+              },
+              "eligible_method_counts": {
+                "field experiment": 1,
+                "derivation from photos or drawings": 1,
+                "observation (like obvious taxonomical traits)": 2
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Dac_glo": {
+              "exact_name_rows": 2,
+              "eligible_reference_count": 2,
+              "source_status_counts": {
+                "source_1": 2
+              },
+              "eligible_method_counts": {
+                "field experiment": 1,
+                "unknown": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Kna_arv": {
+              "exact_name_rows": 3,
+              "eligible_reference_count": 2,
+              "source_status_counts": {
+                "source_1": 3
+              },
+              "eligible_method_counts": {
+                "observation (like obvious taxonomical traits)": 2,
+                "derivation from photos or drawings": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Lol_per": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {
+                "derivation from photos or drawings": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Pru_vul": {
+              "exact_name_rows": 3,
+              "eligible_reference_count": 2,
+              "source_status_counts": {
+                "source_1": 3
+              },
+              "eligible_method_counts": {
+                "observation (like obvious taxonomical traits)": 2,
+                "derivation from photos or drawings": 1
+              },
+              "eligible_leaf_method_counts": {}
+            }
+          }
+        },
+        "valid1_mean": {
+          "n_eligible_species": 3,
+          "full_nonconstant_support": false,
+          "by_species_code": {
+            "Arr_ela": {
+              "exact_name_rows": 4,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 4
+              },
+              "eligible_method_counts": {
+                "unknown": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Cen_jac": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Ant_odo": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Pla_lan": {
+              "exact_name_rows": 4,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 4
+              },
+              "eligible_method_counts": {
+                "field experiment": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Dac_glo": {
+              "exact_name_rows": 2,
+              "eligible_reference_count": 1,
+              "source_status_counts": {
+                "source_1": 2
+              },
+              "eligible_method_counts": {
+                "field experiment": 1
+              },
+              "eligible_leaf_method_counts": {}
+            },
+            "Kna_arv": {
+              "exact_name_rows": 3,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 3
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Lol_per": {
+              "exact_name_rows": 1,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 1
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            },
+            "Pru_vul": {
+              "exact_name_rows": 3,
+              "eligible_reference_count": 0,
+              "source_status_counts": {
+                "source_1": 3
+              },
+              "eligible_method_counts": {},
+              "eligible_leaf_method_counts": {}
+            }
+          }
+        }
+      }
+    },
+    "sla": {
+      "sha256": "d44bbbb91212610b885453dbd885431d0cf6ee0026c31ea33ca7077df2ac98d1",
+      "reference_source": "LEDA official export",
+      "unit": "mm^2/mg",
+      "modes": {
+        "mean": {
+          "n_eligible_species": 8,
+          "full_nonconstant_support": true,
+          "by_species_code": {
+            "Arr_ela": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 5,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "actual measurement": 9
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 4,
+                "leaf rehydration": 6
+              }
+            },
+            "Cen_jac": {
+              "exact_name_rows": 8,
+              "eligible_reference_count": 4,
+              "source_status_counts": {
+                "source_1": 6,
+                "source_-2": 2
+              },
+              "eligible_method_counts": {
+                "field experiment": 5,
+                "actual measurement": 3
+              },
+              "eligible_leaf_method_counts": {
+                "leaf rehydration": 6,
+                "no leaf rehydration": 2
+              }
+            },
+            "Ant_odo": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 7,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "actual measurement": 7,
+                "field experiment": 3
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 5,
+                "leaf rehydration": 5
+              }
+            },
+            "Pla_lan": {
+              "exact_name_rows": 22,
+              "eligible_reference_count": 8,
+              "source_status_counts": {
+                "source_1": 17,
+                "source_-2": 5
+              },
+              "eligible_method_counts": {
+                "field experiment": 10,
+                "actual measurement": 11,
+                "laboratory/greenhouse/garden experiment": 1
+              },
+              "eligible_leaf_method_counts": {
+                "leaf rehydration": 17,
+                "unknown": 1,
+                "no leaf rehydration": 4
+              }
+            },
+            "Dac_glo": {
+              "exact_name_rows": 24,
+              "eligible_reference_count": 9,
+              "source_status_counts": {
+                "source_1": 22,
+                "source_-2": 2
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "field experiment": 13,
+                "actual measurement": 10
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 7,
+                "leaf rehydration": 17
+              }
+            },
+            "Kna_arv": {
+              "exact_name_rows": 9,
+              "eligible_reference_count": 3,
+              "source_status_counts": {
+                "source_1": 6,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "unknown": 1,
+                "actual measurement": 8
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 4,
+                "leaf rehydration": 5
+              }
+            },
+            "Lol_per": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 5,
+              "source_status_counts": {
+                "source_1": 9,
+                "source_-2": 1
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "field experiment": 2,
+                "actual measurement": 7
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 2,
+                "leaf rehydration": 8
+              }
+            },
+            "Pru_vul": {
+              "exact_name_rows": 11,
+              "eligible_reference_count": 6,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 4
+              },
+              "eligible_method_counts": {
+                "actual measurement": 10,
+                "laboratory/greenhouse/garden experiment": 1
+              },
+              "eligible_leaf_method_counts": {
+                "unknown": 1,
+                "no leaf rehydration": 4,
+                "leaf rehydration": 6
+              }
+            }
+          }
+        },
+        "single": {
+          "n_eligible_species": 8,
+          "full_nonconstant_support": true,
+          "by_species_code": {
+            "Arr_ela": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 5,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "actual measurement": 9
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 4,
+                "leaf rehydration": 6
+              }
+            },
+            "Cen_jac": {
+              "exact_name_rows": 8,
+              "eligible_reference_count": 4,
+              "source_status_counts": {
+                "source_1": 6,
+                "source_-2": 2
+              },
+              "eligible_method_counts": {
+                "field experiment": 5,
+                "actual measurement": 3
+              },
+              "eligible_leaf_method_counts": {
+                "leaf rehydration": 6,
+                "no leaf rehydration": 2
+              }
+            },
+            "Ant_odo": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 7,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "actual measurement": 7,
+                "field experiment": 3
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 5,
+                "leaf rehydration": 5
+              }
+            },
+            "Pla_lan": {
+              "exact_name_rows": 22,
+              "eligible_reference_count": 8,
+              "source_status_counts": {
+                "source_1": 17,
+                "source_-2": 5
+              },
+              "eligible_method_counts": {
+                "field experiment": 10,
+                "actual measurement": 11,
+                "laboratory/greenhouse/garden experiment": 1
+              },
+              "eligible_leaf_method_counts": {
+                "leaf rehydration": 17,
+                "unknown": 1,
+                "no leaf rehydration": 4
+              }
+            },
+            "Dac_glo": {
+              "exact_name_rows": 24,
+              "eligible_reference_count": 9,
+              "source_status_counts": {
+                "source_1": 22,
+                "source_-2": 2
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "field experiment": 13,
+                "actual measurement": 10
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 7,
+                "leaf rehydration": 17
+              }
+            },
+            "Kna_arv": {
+              "exact_name_rows": 9,
+              "eligible_reference_count": 3,
+              "source_status_counts": {
+                "source_1": 6,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "unknown": 1,
+                "actual measurement": 8
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 4,
+                "leaf rehydration": 5
+              }
+            },
+            "Lol_per": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 5,
+              "source_status_counts": {
+                "source_1": 9,
+                "source_-2": 1
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "field experiment": 2,
+                "actual measurement": 7
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 2,
+                "leaf rehydration": 8
+              }
+            },
+            "Pru_vul": {
+              "exact_name_rows": 11,
+              "eligible_reference_count": 6,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 4
+              },
+              "eligible_method_counts": {
+                "actual measurement": 10,
+                "laboratory/greenhouse/garden experiment": 1
+              },
+              "eligible_leaf_method_counts": {
+                "unknown": 1,
+                "no leaf rehydration": 4,
+                "leaf rehydration": 6
+              }
+            }
+          }
+        },
+        "valid1_mean": {
+          "n_eligible_species": 8,
+          "full_nonconstant_support": true,
+          "by_species_code": {
+            "Arr_ela": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 3,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "actual measurement": 6
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 2,
+                "leaf rehydration": 5
+              }
+            },
+            "Cen_jac": {
+              "exact_name_rows": 8,
+              "eligible_reference_count": 2,
+              "source_status_counts": {
+                "source_1": 6,
+                "source_-2": 2
+              },
+              "eligible_method_counts": {
+                "field experiment": 5,
+                "actual measurement": 1
+              },
+              "eligible_leaf_method_counts": {
+                "leaf rehydration": 5,
+                "no leaf rehydration": 1
+              }
+            },
+            "Ant_odo": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 5,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "actual measurement": 4,
+                "field experiment": 3
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 3,
+                "leaf rehydration": 4
+              }
+            },
+            "Pla_lan": {
+              "exact_name_rows": 22,
+              "eligible_reference_count": 6,
+              "source_status_counts": {
+                "source_1": 17,
+                "source_-2": 5
+              },
+              "eligible_method_counts": {
+                "field experiment": 10,
+                "actual measurement": 6,
+                "laboratory/greenhouse/garden experiment": 1
+              },
+              "eligible_leaf_method_counts": {
+                "leaf rehydration": 15,
+                "unknown": 1,
+                "no leaf rehydration": 1
+              }
+            },
+            "Dac_glo": {
+              "exact_name_rows": 24,
+              "eligible_reference_count": 8,
+              "source_status_counts": {
+                "source_1": 22,
+                "source_-2": 2
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "field experiment": 13,
+                "actual measurement": 8
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 5,
+                "leaf rehydration": 17
+              }
+            },
+            "Kna_arv": {
+              "exact_name_rows": 9,
+              "eligible_reference_count": 2,
+              "source_status_counts": {
+                "source_1": 6,
+                "source_-2": 3
+              },
+              "eligible_method_counts": {
+                "unknown": 1,
+                "actual measurement": 5
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 1,
+                "leaf rehydration": 5
+              }
+            },
+            "Lol_per": {
+              "exact_name_rows": 10,
+              "eligible_reference_count": 4,
+              "source_status_counts": {
+                "source_1": 9,
+                "source_-2": 1
+              },
+              "eligible_method_counts": {
+                "laboratory/greenhouse/garden experiment": 1,
+                "field experiment": 2,
+                "actual measurement": 6
+              },
+              "eligible_leaf_method_counts": {
+                "no leaf rehydration": 2,
+                "leaf rehydration": 7
+              }
+            },
+            "Pru_vul": {
+              "exact_name_rows": 11,
+              "eligible_reference_count": 4,
+              "source_status_counts": {
+                "source_1": 7,
+                "source_-2": 4
+              },
+              "eligible_method_counts": {
+                "actual measurement": 6,
+                "laboratory/greenhouse/garden experiment": 1
+              },
+              "eligible_leaf_method_counts": {
+                "unknown": 1,
+                "no leaf rehydration": 2,
+                "leaf rehydration": 4
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "modes": {
+    "mean": {
+      "status": "INCOMPLETE_8_SPECIES_SUPPORT_HOLD"
+    },
+    "single": {
+      "status": "COMPLETE",
+      "axes": {
+        "height": {
+          "four_species": {
+            "by_shade": {
+              "0": {
+                "pooled": {
+                  "n": 2,
+                  "control": {
+                    "B": 526.525,
+                    "H_species": 0.6473641422205698,
+                    "H_group": 0.40173744796419397,
+                    "Q": 0.13349669573344347,
+                    "Q_within": 0.06977761704739582,
+                    "Q_between": 0.06371907868604765,
+                    "G": 0.34192665355568896,
+                    "equal_roster_Q": 0.3687094754315783
+                  },
+                  "fertilized": {
+                    "B": 872.7249999999999,
+                    "H_species": 0.955414530226806,
+                    "H_group": 0.6897742227928942,
+                    "Q": 0.13675404130588525,
+                    "Q_within": 0.055252303389514784,
+                    "Q_between": 0.08150173791637047,
+                    "G": 0.5711691994701129,
+                    "equal_roster_Q": 0.3687094754315783
+                  },
+                  "delta": {
+                    "B": 346.19999999999993,
+                    "H_species": 0.3080503880062362,
+                    "H_group": 0.2880367748287004,
+                    "Q": 0.0032573455724417832,
+                    "Q_within": -0.014525313657881043,
+                    "Q_between": 0.01778265923032282,
+                    "G": 0.22924254591442403,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 2,
+                  "conditional_decomposition": {
+                    "D_control": 0.3754404531070002,
+                    "D_fertilized": 0.23690119702606552,
+                    "delta_D": -0.1385392560809347,
+                    "encounter_component": 0.06848505068035689,
+                    "distance_component": -0.06522770510791512
+                  }
+                },
+                "A": {
+                  "n": 1,
+                  "control": {
+                    "B": 546.6999999999999,
+                    "H_species": 0.7124332717826194,
+                    "H_group": 0.35495352711896955,
+                    "Q": 0.2095886162983275,
+                    "Q_within": 0.1242467305586177,
+                    "Q_between": 0.08534188573970981,
+                    "G": 0.3684108505562787,
+                    "equal_roster_Q": 0.4391569126495808
+                  },
+                  "fertilized": {
+                    "B": 734.5999999999999,
+                    "H_species": 0.9943207025415198,
+                    "H_group": 0.6869307841011698,
+                    "Q": 0.19600910526191961,
+                    "Q_within": 0.07675862950459736,
+                    "Q_between": 0.11925047575732226,
+                    "G": 0.5859563143265873,
+                    "equal_roster_Q": 0.4391569126495808
+                  },
+                  "delta": {
+                    "B": 187.89999999999998,
+                    "H_species": 0.28188743075890044,
+                    "H_group": 0.33197725698220026,
+                    "Q": -0.013579511036407893,
+                    "Q_within": -0.047488101054020335,
+                    "Q_between": 0.03390859001761244,
+                    "G": 0.21754546377030864,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.5688991406791115,
+                    "D_fertilized": 0.33451146522276815,
+                    "delta_D": -0.23438767545634337,
+                    "encounter_component": 0.09826643961796996,
+                    "distance_component": -0.11184595065437787
+                  }
+                },
+                "B": {
+                  "n": 1,
+                  "control": {
+                    "B": 506.34999999999997,
+                    "H_species": 0.5822950126585202,
+                    "H_group": 0.44852136880941834,
+                    "Q": 0.057404775168559435,
+                    "Q_within": 0.015308503536173959,
+                    "Q_between": 0.04209627163238548,
+                    "G": 0.31544245655509917,
+                    "equal_roster_Q": 0.29826203821357583
+                  },
+                  "fertilized": {
+                    "B": 1010.8499999999999,
+                    "H_species": 0.9165083579120922,
+                    "H_group": 0.6926176614846188,
+                    "Q": 0.0774989773498509,
+                    "Q_within": 0.03374597727443221,
+                    "Q_between": 0.04375300007541868,
+                    "G": 0.5563820846136386,
+                    "equal_roster_Q": 0.29826203821357583
+                  },
+                  "delta": {
+                    "B": 504.49999999999994,
+                    "H_species": 0.33421334525357194,
+                    "H_group": 0.24409629267520044,
+                    "Q": 0.02009420218129146,
+                    "Q_within": 0.01843747373825825,
+                    "Q_between": 0.0016567284430331966,
+                    "G": 0.2409396280585394,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 0,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.1819817655348889,
+                    "D_fertilized": 0.1392909288293629,
+                    "delta_D": -0.04269083670552601,
+                    "encounter_component": 0.03870366174274382,
+                    "distance_component": -0.01860945956145236
+                  }
+                }
+              },
+              "1": {
+                "pooled": {
+                  "n": 2,
+                  "control": {
+                    "B": 415.87499999999994,
+                    "H_species": 0.9251319287251508,
+                    "H_group": 0.6082894483250846,
+                    "Q": 0.21948753905156176,
+                    "Q_within": 0.08576382058686034,
+                    "Q_between": 0.13372371846470144,
+                    "G": 0.5286074668354541,
+                    "equal_roster_Q": 0.3687094754315783
+                  },
+                  "fertilized": {
+                    "B": 611.0749999999999,
+                    "H_species": 0.31394776753477205,
+                    "H_group": 0.09414856449239087,
+                    "Q": 0.14667094671006584,
+                    "Q_within": 0.12266941886945759,
+                    "Q_between": 0.02400152784060823,
+                    "G": 0.18154891848980237,
+                    "equal_roster_Q": 0.3687094754315783
+                  },
+                  "delta": {
+                    "B": 195.20000000000002,
+                    "H_species": -0.6111841611903788,
+                    "H_group": -0.5141408838326937,
+                    "Q": -0.07281659234149596,
+                    "Q_within": 0.036905598282597256,
+                    "Q_between": -0.10972219062409322,
+                    "G": -0.34705854834565175,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 2,
+                  "conditional_distance_support": 2,
+                  "conditional_decomposition": {
+                    "D_control": 0.4014689650893702,
+                    "D_fertilized": 0.5063284977575604,
+                    "delta_D": 0.10485953266819023,
+                    "encounter_component": -0.11917683653141606,
+                    "distance_component": 0.046360244189920095
+                  }
+                },
+                "A": {
+                  "n": 1,
+                  "control": {
+                    "B": 351.69999999999993,
+                    "H_species": 1.0036971134272283,
+                    "H_group": 0.5766153861140562,
+                    "Q": 0.36429394883040545,
+                    "Q_within": 0.14144809319832552,
+                    "Q_between": 0.22284585563207995,
+                    "G": 0.5574445633205631,
+                    "equal_roster_Q": 0.4391569126495808
+                  },
+                  "fertilized": {
+                    "B": 449.7,
+                    "H_species": 0.5586134666924457,
+                    "H_group": 0.12585157429343952,
+                    "Q": 0.28938070920618275,
+                    "Q_within": 0.24527489725432794,
+                    "Q_between": 0.0441058119518548,
+                    "G": 0.3376373035535403,
+                    "equal_roster_Q": 0.4391569126495808
+                  },
+                  "delta": {
+                    "B": 98.00000000000006,
+                    "H_species": -0.4450836467347826,
+                    "H_group": -0.45076381182061664,
+                    "Q": -0.0749132396242227,
+                    "Q_within": 0.10382680405600242,
+                    "Q_between": -0.17874004368022517,
+                    "G": -0.2198072597670228,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.6535070441092726,
+                    "D_fertilized": 0.8570756434805333,
+                    "delta_D": 0.2035685993712607,
+                    "encounter_component": -0.16601852060530997,
+                    "distance_component": 0.09110528098108724
+                  }
+                },
+                "B": {
+                  "n": 1,
+                  "control": {
+                    "B": 480.04999999999995,
+                    "H_species": 0.8465667440230733,
+                    "H_group": 0.639963510536113,
+                    "Q": 0.07468112927271811,
+                    "Q_within": 0.03007954797539516,
+                    "Q_between": 0.044601581297322945,
+                    "G": 0.49977037035034516,
+                    "equal_roster_Q": 0.29826203821357583
+                  },
+                  "fertilized": {
+                    "B": 772.4499999999999,
+                    "H_species": 0.0692820683770984,
+                    "H_group": 0.062445554691342234,
+                    "Q": 0.003961184213948909,
+                    "Q_within": 0.00006394048458724854,
+                    "Q_between": 0.003897243729361661,
+                    "G": 0.025460533426064413,
+                    "equal_roster_Q": 0.29826203821357583
+                  },
+                  "delta": {
+                    "B": 292.4,
+                    "H_species": -0.7772846756459749,
+                    "H_group": -0.5775179558447707,
+                    "Q": -0.0707199450587692,
+                    "Q_within": -0.03001560749080791,
+                    "Q_between": -0.04070433756796128,
+                    "G": -0.47430983692428075,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.14943088606946772,
+                    "D_fertilized": 0.15558135203458748,
+                    "delta_D": 0.006150465965119756,
+                    "encounter_component": -0.07233515245752216,
+                    "distance_component": 0.0016152073987529482
+                  }
+                }
+              }
+            },
+            "shade_minus_unshaded_delta_Q": {
+              "pooled": -0.07607393791393774,
+              "A": -0.0613337285878148,
+              "B": -0.09081414724006066
+            },
+            "both_pool_direction_pass": true
+          },
+          "two_species": {
+            "0": {
+              "n": 12,
+              "control": {
+                "B": 415.15833333333325,
+                "H_species": 0.4564830380881526,
+                "H_group": 0.3337837663461238,
+                "Q": 0.13463172313759855,
+                "Q_within": 0.056376922561998194,
+                "Q_between": 0.07825480057560036,
+                "G": 0.29581455469785595,
+                "equal_roster_Q": 0.2458063169543855
+              },
+              "fertilized": {
+                "B": 928.8000000000001,
+                "H_species": 0.3280340719598117,
+                "H_group": 0.24659300834168194,
+                "Q": 0.069509156741852,
+                "Q_within": 0.03547189509395443,
+                "Q_between": 0.034037261647897575,
+                "G": 0.20304076678204394,
+                "equal_roster_Q": 0.2458063169543855
+              },
+              "delta": {
+                "B": 513.6416666666668,
+                "H_species": -0.12844896612834086,
+                "H_group": -0.08719075800444177,
+                "Q": -0.06512256639574654,
+                "Q_within": -0.020905027468043763,
+                "Q_between": -0.04421753892770278,
+                "G": -0.09277378791581203,
+                "equal_roster_Q": 0
+              },
+              "Q_negative_n": 8,
+              "conditional_distance_support": 12,
+              "conditional_decomposition": {
+                "D_control": 0.49161263390877163,
+                "D_fertilized": 0.49161263390877763,
+                "delta_D": 6.000697623983105e-15,
+                "encounter_component": -0.06512256639574754,
+                "distance_component": 9.906544781768143e-16
+              }
+            },
+            "1": {
+              "n": 12,
+              "control": {
+                "B": 512.5416666666666,
+                "H_species": 0.34875867048005177,
+                "H_group": 0.250570395265833,
+                "Q": 0.12491497476171387,
+                "Q_within": 0.0534636890667162,
+                "Q_between": 0.07145128569499769,
+                "G": 0.22430239300276986,
+                "equal_roster_Q": 0.2458063169543855
+              },
+              "fertilized": {
+                "B": 499.3833333333334,
+                "H_species": 0.23890987031437996,
+                "H_group": 0.15545814869118849,
+                "Q": 0.10107745183963905,
+                "Q_within": 0.035181250652670915,
+                "Q_between": 0.06589620118696812,
+                "G": 0.1453708740017389,
+                "equal_roster_Q": 0.2458063169543855
+              },
+              "delta": {
+                "B": -13.158333333333346,
+                "H_species": -0.10984880016567182,
+                "H_group": -0.09511224657464452,
+                "Q": -0.023837522922074833,
+                "Q_within": -0.018282438414045282,
+                "Q_between": -0.00555508450802955,
+                "G": -0.07893151900103096,
+                "equal_roster_Q": 0
+              },
+              "Q_negative_n": 9,
+              "conditional_distance_support": 10,
+              "conditional_decomposition": null
+            }
+          },
+          "within_guild_reference": {
+            "n": 16,
+            "n_at_or_below_observed": 13,
+            "n_direction_pass": 16,
+            "min_median_max": [
+              -0.32478618344518045,
+              -0.18685601895837306,
+              -0.04892585447156568
+            ]
+          }
+        },
+        "sla": {
+          "four_species": {
+            "by_shade": {
+              "0": {
+                "pooled": {
+                  "n": 2,
+                  "control": {
+                    "B": 526.525,
+                    "H_species": 0.6473641422205698,
+                    "H_group": 0.40173744796419397,
+                    "Q": 0.15258032429669108,
+                    "Q_within": 0.006680739629799691,
+                    "Q_between": 0.14589958466689137,
+                    "G": 0.34192665355568896,
+                    "equal_roster_Q": 0.3753806280675212
+                  },
+                  "fertilized": {
+                    "B": 872.7249999999999,
+                    "H_species": 0.955414530226806,
+                    "H_group": 0.6897742227928942,
+                    "Q": 0.31413965186632825,
+                    "Q_within": 0.012136323542804476,
+                    "Q_between": 0.3020033283235237,
+                    "G": 0.5711691994701129,
+                    "equal_roster_Q": 0.3753806280675212
+                  },
+                  "delta": {
+                    "B": 346.19999999999993,
+                    "H_species": 0.3080503880062362,
+                    "H_group": 0.2880367748287004,
+                    "Q": 0.1615593275696372,
+                    "Q_within": 0.005455583913004784,
+                    "Q_between": 0.15610374365663235,
+                    "G": 0.22924254591442403,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 0,
+                  "conditional_distance_support": 2,
+                  "conditional_decomposition": {
+                    "D_control": 0.43635912139127986,
+                    "D_fertilized": 0.543650566623582,
+                    "delta_D": 0.10729144523230216,
+                    "encounter_component": 0.11015106689507803,
+                    "distance_component": 0.05140826067455914
+                  }
+                },
+                "A": {
+                  "n": 1,
+                  "control": {
+                    "B": 546.6999999999999,
+                    "H_species": 0.7124332717826194,
+                    "H_group": 0.35495352711896955,
+                    "Q": 0.20774259995559652,
+                    "Q_within": 0.003997090356886428,
+                    "Q_between": 0.20374550959871007,
+                    "G": 0.3684108505562787,
+                    "equal_roster_Q": 0.4879894679285268
+                  },
+                  "fertilized": {
+                    "B": 734.5999999999999,
+                    "H_species": 0.9943207025415198,
+                    "H_group": 0.6869307841011698,
+                    "Q": 0.46212864040118584,
+                    "Q_within": 0.003650120987068651,
+                    "Q_between": 0.4584785194141171,
+                    "G": 0.5859563143265873,
+                    "equal_roster_Q": 0.4879894679285268
+                  },
+                  "delta": {
+                    "B": 187.89999999999998,
+                    "H_species": 0.28188743075890044,
+                    "H_group": 0.33197725698220026,
+                    "Q": 0.2543860404455893,
+                    "Q_within": -0.00034696936981777745,
+                    "Q_between": 0.25473300981540703,
+                    "G": 0.21754546377030864,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 0,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.5638883861371549,
+                    "D_fertilized": 0.7886742221257382,
+                    "delta_D": 0.22478583598858337,
+                    "encounter_component": 0.1471219299464647,
+                    "distance_component": 0.10726411049912461
+                  }
+                },
+                "B": {
+                  "n": 1,
+                  "control": {
+                    "B": 506.34999999999997,
+                    "H_species": 0.5822950126585202,
+                    "H_group": 0.44852136880941834,
+                    "Q": 0.09741804863778564,
+                    "Q_within": 0.009364388902712954,
+                    "Q_between": 0.08805365973507269,
+                    "G": 0.31544245655509917,
+                    "equal_roster_Q": 0.2627717882065156
+                  },
+                  "fertilized": {
+                    "B": 1010.8499999999999,
+                    "H_species": 0.9165083579120922,
+                    "H_group": 0.6926176614846188,
+                    "Q": 0.1661506633314707,
+                    "Q_within": 0.0206225260985403,
+                    "Q_between": 0.14552813723293037,
+                    "G": 0.5563820846136386,
+                    "equal_roster_Q": 0.2627717882065156
+                  },
+                  "delta": {
+                    "B": 504.49999999999994,
+                    "H_species": 0.33421334525357194,
+                    "H_group": 0.24409629267520044,
+                    "Q": 0.06873261469368505,
+                    "Q_within": 0.011258137195827345,
+                    "Q_between": 0.05747447749785768,
+                    "G": 0.2409396280585394,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 0,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.3088298566454049,
+                    "D_fertilized": 0.29862691112142586,
+                    "delta_D": -0.010202945523979046,
+                    "encounter_component": 0.07318020384369138,
+                    "distance_component": -0.0044475891500063295
+                  }
+                }
+              },
+              "1": {
+                "pooled": {
+                  "n": 2,
+                  "control": {
+                    "B": 415.87499999999994,
+                    "H_species": 0.9251319287251508,
+                    "H_group": 0.6082894483250846,
+                    "Q": 0.26139940761652275,
+                    "Q_within": 0.016343381277864857,
+                    "Q_between": 0.2450560263386579,
+                    "G": 0.5286074668354541,
+                    "equal_roster_Q": 0.3753806280675212
+                  },
+                  "fertilized": {
+                    "B": 611.0749999999999,
+                    "H_species": 0.31394776753477205,
+                    "H_group": 0.09414856449239087,
+                    "Q": 0.039350137921317134,
+                    "Q_within": 0.0102769406485047,
+                    "Q_between": 0.029073197272812434,
+                    "G": 0.18154891848980237,
+                    "equal_roster_Q": 0.3753806280675212
+                  },
+                  "delta": {
+                    "B": 195.20000000000002,
+                    "H_species": -0.6111841611903788,
+                    "H_group": -0.5141408838326937,
+                    "Q": -0.22204926969520564,
+                    "Q_within": -0.006066440629360157,
+                    "Q_between": -0.21598282906584546,
+                    "G": -0.34705854834565175,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 2,
+                  "conditional_distance_support": 2,
+                  "conditional_decomposition": {
+                    "D_control": 0.4845764769921499,
+                    "D_fertilized": 0.25164470397636884,
+                    "delta_D": -0.2329317730157811,
+                    "encounter_component": -0.11875796006684704,
+                    "distance_component": -0.10329130962835856
+                  }
+                },
+                "A": {
+                  "n": 1,
+                  "control": {
+                    "B": 351.69999999999993,
+                    "H_species": 1.0036971134272283,
+                    "H_group": 0.5766153861140562,
+                    "Q": 0.37158546561431294,
+                    "Q_within": 0.00985117204911002,
+                    "Q_between": 0.3617342935652029,
+                    "G": 0.5574445633205631,
+                    "equal_roster_Q": 0.4879894679285268
+                  },
+                  "fertilized": {
+                    "B": 449.7,
+                    "H_species": 0.5586134666924457,
+                    "H_group": 0.12585157429343952,
+                    "Q": 0.07125981487114288,
+                    "Q_within": 0.02048341376245135,
+                    "Q_between": 0.05077640110869154,
+                    "G": 0.3376373035535403,
+                    "equal_roster_Q": 0.4879894679285268
+                  },
+                  "delta": {
+                    "B": 98.00000000000006,
+                    "H_species": -0.4450836467347826,
+                    "H_group": -0.45076381182061664,
+                    "Q": -0.3003256507431701,
+                    "Q_within": 0.010632241713341331,
+                    "Q_between": -0.3109578924565114,
+                    "G": -0.2198072597670228,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.6665872986559734,
+                    "D_fertilized": 0.2110543299604422,
+                    "delta_D": -0.4555329686955312,
+                    "encounter_component": -0.09645600072182073,
+                    "distance_component": -0.2038696500213493
+                  }
+                },
+                "B": {
+                  "n": 1,
+                  "control": {
+                    "B": 480.04999999999995,
+                    "H_species": 0.8465667440230733,
+                    "H_group": 0.639963510536113,
+                    "Q": 0.15121334961873256,
+                    "Q_within": 0.022835590506619693,
+                    "Q_between": 0.12837775911211285,
+                    "G": 0.49977037035034516,
+                    "equal_roster_Q": 0.2627717882065156
+                  },
+                  "fertilized": {
+                    "B": 772.4499999999999,
+                    "H_species": 0.0692820683770984,
+                    "H_group": 0.062445554691342234,
+                    "Q": 0.007440460971491379,
+                    "Q_within": 0.00007046753455804982,
+                    "Q_between": 0.007369993436933329,
+                    "G": 0.025460533426064413,
+                    "equal_roster_Q": 0.2627717882065156
+                  },
+                  "delta": {
+                    "B": 292.4,
+                    "H_species": -0.7772846756459749,
+                    "H_group": -0.5775179558447707,
+                    "Q": -0.1437728886472412,
+                    "Q_within": -0.022765122972061645,
+                    "Q_between": -0.12100776567517953,
+                    "G": -0.47430983692428075,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.3025656553283264,
+                    "D_fertilized": 0.2922350779922954,
+                    "delta_D": -0.010330577336030988,
+                    "encounter_component": -0.14105991941187335,
+                    "distance_component": -0.0027129692353678246
+                  }
+                }
+              }
+            },
+            "shade_minus_unshaded_delta_Q": {
+              "pooled": -0.38360859726484287,
+              "A": -0.5547116911887594,
+              "B": -0.21250550334092624
+            },
+            "both_pool_direction_pass": true
+          },
+          "two_species": {
+            "0": {
+              "n": 12,
+              "control": {
+                "B": 415.15833333333325,
+                "H_species": 0.4564830380881526,
+                "H_group": 0.3337837663461238,
+                "Q": 0.16088490178630488,
+                "Q_within": 0.011262959454925609,
+                "Q_between": 0.14962194233137927,
+                "G": 0.29581455469785595,
+                "equal_roster_Q": 0.25025375204501416
+              },
+              "fertilized": {
+                "B": 928.8000000000001,
+                "H_species": 0.3280340719598117,
+                "H_group": 0.24659300834168194,
+                "Q": 0.10873907780509257,
+                "Q_within": 0.010513210754995709,
+                "Q_between": 0.09822586705009684,
+                "G": 0.20304076678204394,
+                "equal_roster_Q": 0.25025375204501416
+              },
+              "delta": {
+                "B": 513.6416666666668,
+                "H_species": -0.12844896612834086,
+                "H_group": -0.08719075800444177,
+                "Q": -0.052145823981212314,
+                "Q_within": -0.0007497486999299014,
+                "Q_between": -0.051396075281282406,
+                "G": -0.09277378791581203,
+                "equal_roster_Q": 0
+              },
+              "Q_negative_n": 8,
+              "conditional_distance_support": 12,
+              "conditional_decomposition": {
+                "D_control": 0.5005075040900286,
+                "D_fertilized": 0.5005075040900288,
+                "delta_D": -2.8912057932946786e-18,
+                "encounter_component": -0.052145823981212334,
+                "distance_component": 2.886703850027966e-17
+              }
+            },
+            "1": {
+              "n": 12,
+              "control": {
+                "B": 512.5416666666666,
+                "H_species": 0.34875867048005177,
+                "H_group": 0.250570395265833,
+                "Q": 0.1194869829843505,
+                "Q_within": 0.00315460829452355,
+                "Q_between": 0.11633237468982693,
+                "G": 0.22430239300276986,
+                "equal_roster_Q": 0.25025375204501416
+              },
+              "fertilized": {
+                "B": 499.3833333333334,
+                "H_species": 0.23890987031437996,
+                "H_group": 0.15545814869118849,
+                "Q": 0.0837617728547495,
+                "Q_within": 0.010819238434582261,
+                "Q_between": 0.07294253442016725,
+                "G": 0.1453708740017389,
+                "equal_roster_Q": 0.25025375204501416
+              },
+              "delta": {
+                "B": -13.158333333333346,
+                "H_species": -0.10984880016567182,
+                "H_group": -0.09511224657464452,
+                "Q": -0.035725210129601,
+                "Q_within": 0.007664630140058712,
+                "Q_between": -0.04338984026965972,
+                "G": -0.07893151900103096,
+                "equal_roster_Q": 0
+              },
+              "Q_negative_n": 9,
+              "conditional_distance_support": 10,
+              "conditional_decomposition": null
+            }
+          },
+          "within_guild_reference": {
+            "n": 16,
+            "n_at_or_below_observed": 11,
+            "n_direction_pass": 16,
+            "min_median_max": [
+              -0.4645406710340968,
+              -0.40266868029856184,
+              -0.3407966895630268
+            ]
+          }
+        },
+        "both": {
+          "four_species": {
+            "by_shade": {
+              "0": {
+                "pooled": {
+                  "n": 2,
+                  "control": {
+                    "B": 526.525,
+                    "H_species": 0.6473641422205698,
+                    "H_group": 0.40173744796419397,
+                    "Q": 0.14303851001506726,
+                    "Q_within": 0.03822917833859775,
+                    "Q_between": 0.1048093316764695,
+                    "G": 0.34192665355568896,
+                    "equal_roster_Q": 0.3720450517495497
+                  },
+                  "fertilized": {
+                    "B": 872.7249999999999,
+                    "H_species": 0.955414530226806,
+                    "H_group": 0.6897742227928942,
+                    "Q": 0.22544684658610675,
+                    "Q_within": 0.03369431346615963,
+                    "Q_between": 0.1917525331199471,
+                    "G": 0.5711691994701129,
+                    "equal_roster_Q": 0.3720450517495497
+                  },
+                  "delta": {
+                    "B": 346.19999999999993,
+                    "H_species": 0.3080503880062362,
+                    "H_group": 0.2880367748287004,
+                    "Q": 0.08240833657103949,
+                    "Q_within": -0.004534864872438121,
+                    "Q_between": 0.08694320144347761,
+                    "G": 0.22924254591442403,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 0,
+                  "conditional_distance_support": 2,
+                  "conditional_decomposition": {
+                    "D_control": 0.40589978724914,
+                    "D_fertilized": 0.39027588182482376,
+                    "delta_D": -0.015623905424316187,
+                    "encounter_component": 0.08931805878771745,
+                    "distance_component": -0.006909722216677951
+                  }
+                },
+                "A": {
+                  "n": 1,
+                  "control": {
+                    "B": 546.6999999999999,
+                    "H_species": 0.7124332717826194,
+                    "H_group": 0.35495352711896955,
+                    "Q": 0.208665608126962,
+                    "Q_within": 0.06412191045775205,
+                    "Q_between": 0.14454369766920994,
+                    "G": 0.3684108505562787,
+                    "equal_roster_Q": 0.4635731902890538
+                  },
+                  "fertilized": {
+                    "B": 734.5999999999999,
+                    "H_species": 0.9943207025415198,
+                    "H_group": 0.6869307841011698,
+                    "Q": 0.32906887283155273,
+                    "Q_within": 0.04020437524583301,
+                    "Q_between": 0.2888644975857197,
+                    "G": 0.5859563143265873,
+                    "equal_roster_Q": 0.4635731902890538
+                  },
+                  "delta": {
+                    "B": 187.89999999999998,
+                    "H_species": 0.28188743075890044,
+                    "H_group": 0.33197725698220026,
+                    "Q": 0.12040326470459073,
+                    "Q_within": -0.02391753521191904,
+                    "Q_between": 0.14432079991650976,
+                    "G": 0.21754546377030864,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 0,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.5663937634081331,
+                    "D_fertilized": 0.5615928436742532,
+                    "delta_D": -0.00480091973387986,
+                    "encounter_component": 0.12269418478221732,
+                    "distance_component": -0.002290920077626563
+                  }
+                },
+                "B": {
+                  "n": 1,
+                  "control": {
+                    "B": 506.34999999999997,
+                    "H_species": 0.5822950126585202,
+                    "H_group": 0.44852136880941834,
+                    "Q": 0.07741141190317252,
+                    "Q_within": 0.012336446219443457,
+                    "Q_between": 0.06507496568372907,
+                    "G": 0.31544245655509917,
+                    "equal_roster_Q": 0.2805169132100457
+                  },
+                  "fertilized": {
+                    "B": 1010.8499999999999,
+                    "H_species": 0.9165083579120922,
+                    "H_group": 0.6926176614846188,
+                    "Q": 0.12182482034066078,
+                    "Q_within": 0.027184251686486256,
+                    "Q_between": 0.09464056865417453,
+                    "G": 0.5563820846136386,
+                    "equal_roster_Q": 0.2805169132100457
+                  },
+                  "delta": {
+                    "B": 504.49999999999994,
+                    "H_species": 0.33421334525357194,
+                    "H_group": 0.24409629267520044,
+                    "Q": 0.044413408437488255,
+                    "Q_within": 0.014847805467042799,
+                    "Q_between": 0.029565602970445456,
+                    "G": 0.2409396280585394,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 0,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.24540581109014686,
+                    "D_fertilized": 0.21895891997539435,
+                    "delta_D": -0.026446891114752513,
+                    "encounter_component": 0.05594193279321759,
+                    "distance_component": -0.011528524355729338
+                  }
+                }
+              },
+              "1": {
+                "pooled": {
+                  "n": 2,
+                  "control": {
+                    "B": 415.87499999999994,
+                    "H_species": 0.9251319287251508,
+                    "H_group": 0.6082894483250846,
+                    "Q": 0.24044347333404226,
+                    "Q_within": 0.051053600932362594,
+                    "Q_between": 0.18938987240167965,
+                    "G": 0.5286074668354541,
+                    "equal_roster_Q": 0.3720450517495497
+                  },
+                  "fertilized": {
+                    "B": 611.0749999999999,
+                    "H_species": 0.31394776753477205,
+                    "H_group": 0.09414856449239087,
+                    "Q": 0.09301054231569147,
+                    "Q_within": 0.06647317975898114,
+                    "Q_between": 0.02653736255671033,
+                    "G": 0.18154891848980237,
+                    "equal_roster_Q": 0.3720450517495497
+                  },
+                  "delta": {
+                    "B": 195.20000000000002,
+                    "H_species": -0.6111841611903788,
+                    "H_group": -0.5141408838326937,
+                    "Q": -0.14743293101835075,
+                    "Q_within": 0.015419578826618548,
+                    "Q_between": -0.16285250984496932,
+                    "G": -0.34705854834565175,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 2,
+                  "conditional_distance_support": 2,
+                  "conditional_decomposition": {
+                    "D_control": 0.44302272104076,
+                    "D_fertilized": 0.3789866008669646,
+                    "delta_D": -0.06403612017379538,
+                    "encounter_component": -0.11896739829913155,
+                    "distance_component": -0.028465532719219214
+                  }
+                },
+                "A": {
+                  "n": 1,
+                  "control": {
+                    "B": 351.69999999999993,
+                    "H_species": 1.0036971134272283,
+                    "H_group": 0.5766153861140562,
+                    "Q": 0.36793970722235914,
+                    "Q_within": 0.07564963262371777,
+                    "Q_between": 0.2922900745986414,
+                    "G": 0.5574445633205631,
+                    "equal_roster_Q": 0.4635731902890538
+                  },
+                  "fertilized": {
+                    "B": 449.7,
+                    "H_species": 0.5586134666924457,
+                    "H_group": 0.12585157429343952,
+                    "Q": 0.1803202620386628,
+                    "Q_within": 0.13287915550838963,
+                    "Q_between": 0.04744110653027316,
+                    "G": 0.3376373035535403,
+                    "equal_roster_Q": 0.4635731902890538
+                  },
+                  "delta": {
+                    "B": 98.00000000000006,
+                    "H_species": -0.4450836467347826,
+                    "H_group": -0.45076381182061664,
+                    "Q": -0.18761944518369633,
+                    "Q_within": 0.05722952288467187,
+                    "Q_between": -0.24484896806836826,
+                    "G": -0.2198072597670228,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.6600471713826229,
+                    "D_fertilized": 0.5340649867204877,
+                    "delta_D": -0.12598218466213518,
+                    "encounter_component": -0.13123726066356534,
+                    "distance_component": -0.056382184520130996
+                  }
+                },
+                "B": {
+                  "n": 1,
+                  "control": {
+                    "B": 480.04999999999995,
+                    "H_species": 0.8465667440230733,
+                    "H_group": 0.639963510536113,
+                    "Q": 0.11294723944572535,
+                    "Q_within": 0.026457569241007423,
+                    "Q_between": 0.0864896702047179,
+                    "G": 0.49977037035034516,
+                    "equal_roster_Q": 0.2805169132100457
+                  },
+                  "fertilized": {
+                    "B": 772.4499999999999,
+                    "H_species": 0.0692820683770984,
+                    "H_group": 0.062445554691342234,
+                    "Q": 0.005700822592720145,
+                    "Q_within": 0.00006720400957264918,
+                    "Q_between": 0.0056336185831474955,
+                    "G": 0.025460533426064413,
+                    "equal_roster_Q": 0.2805169132100457
+                  },
+                  "delta": {
+                    "B": 292.4,
+                    "H_species": -0.7772846756459749,
+                    "H_group": -0.5775179558447707,
+                    "Q": -0.1072464168530052,
+                    "Q_within": -0.026390365231434773,
+                    "Q_between": -0.0808560516215704,
+                    "G": -0.47430983692428075,
+                    "equal_roster_Q": 0
+                  },
+                  "Q_negative_n": 1,
+                  "conditional_distance_support": 1,
+                  "conditional_decomposition": {
+                    "D_control": 0.22599827069889708,
+                    "D_fertilized": 0.2239082150134415,
+                    "delta_D": -0.0020900556854555885,
+                    "encounter_component": -0.10669753593469779,
+                    "distance_component": -0.0005488809183074309
+                  }
+                }
+              }
+            },
+            "shade_minus_unshaded_delta_Q": {
+              "pooled": -0.22984126758939025,
+              "A": -0.30802270988828706,
+              "B": -0.15165982529049346
+            },
+            "both_pool_direction_pass": true
+          },
+          "two_species": {
+            "0": {
+              "n": 12,
+              "control": {
+                "B": 415.15833333333325,
+                "H_species": 0.4564830380881526,
+                "H_group": 0.3337837663461238,
+                "Q": 0.1477583124619517,
+                "Q_within": 0.0338199410084619,
+                "Q_between": 0.11393837145348983,
+                "G": 0.29581455469785595,
+                "equal_roster_Q": 0.24803003449969982
+              },
+              "fertilized": {
+                "B": 928.8000000000001,
+                "H_species": 0.3280340719598117,
+                "H_group": 0.24659300834168194,
+                "Q": 0.08912411727347229,
+                "Q_within": 0.02299255292447507,
+                "Q_between": 0.06613156434899721,
+                "G": 0.20304076678204394,
+                "equal_roster_Q": 0.24803003449969982
+              },
+              "delta": {
+                "B": 513.6416666666668,
+                "H_species": -0.12844896612834086,
+                "H_group": -0.08719075800444177,
+                "Q": -0.05863419518847942,
+                "Q_within": -0.010827388083986832,
+                "Q_between": -0.047806807104492595,
+                "G": -0.09277378791581203,
+                "equal_roster_Q": 0
+              },
+              "Q_negative_n": 8,
+              "conditional_distance_support": 12,
+              "conditional_decomposition": {
+                "D_control": 0.4960600689994002,
+                "D_fertilized": 0.4960600689994031,
+                "delta_D": 3.0068540250264655e-15,
+                "encounter_component": -0.05863419518847993,
+                "distance_component": 5.126996395126788e-16
+              }
+            },
+            "1": {
+              "n": 12,
+              "control": {
+                "B": 512.5416666666666,
+                "H_species": 0.34875867048005177,
+                "H_group": 0.250570395265833,
+                "Q": 0.12220097887303218,
+                "Q_within": 0.028309148680619872,
+                "Q_between": 0.09389183019241232,
+                "G": 0.22430239300276986,
+                "equal_roster_Q": 0.24803003449969982
+              },
+              "fertilized": {
+                "B": 499.3833333333334,
+                "H_species": 0.23890987031437996,
+                "H_group": 0.15545814869118849,
+                "Q": 0.09241961234719427,
+                "Q_within": 0.023000244543626588,
+                "Q_between": 0.06941936780356768,
+                "G": 0.1453708740017389,
+                "equal_roster_Q": 0.24803003449969982
+              },
+              "delta": {
+                "B": -13.158333333333346,
+                "H_species": -0.10984880016567182,
+                "H_group": -0.09511224657464452,
+                "Q": -0.029781366525837922,
+                "Q_within": -0.005308904136993285,
+                "Q_between": -0.024472462388844627,
+                "G": -0.07893151900103096,
+                "equal_roster_Q": 0
+              },
+              "Q_negative_n": 9,
+              "conditional_distance_support": 10,
+              "conditional_decomposition": null
+            }
+          },
+          "within_guild_reference": {
+            "n": 16,
+            "n_at_or_below_observed": 13,
+            "n_direction_pass": 16,
+            "min_median_max": [
+              -0.38166675153093876,
+              -0.2949629290353003,
+              -0.20523433137209585
+            ]
+          }
+        }
+      }
+    },
+    "valid1_mean": {
+      "status": "INCOMPLETE_8_SPECIES_SUPPORT_HOLD"
+    }
+  },
+  "no_raw_rows_or_species_trait_values_exported": true,
+  "source_audit": {
+    "original_S5_sha256": "413fd1b856ce64385ea4935d8de1352e5fb5855d9c009e6a28de6c07dc516a53",
+    "original_S6_sha256": "6305db4081822e2b9105913be9b53526201f245fa40c32295d420198b1ae664b",
+    "source_S5_physical_plots": 96,
+    "source_S6_mixture_records": 64,
+    "original_species_sum_matches_BM_at_printed_precision": 96,
+    "source_distinct_Mix_within_pool_keys": 22,
+    "source_matched_author_NE": 64,
+    "source_NE_equals_TICE_plus_TDCE_plus_DE": 64,
+    "original_full_physical_shade_blocks": 8,
+    "shaded_blocks": 4,
+    "source_species_pools_disjoint": true,
+    "source_mono_species_treatment_replicates": 1
+  },
+  "parent_replay": {
+    "n_parent_summaries": 18,
+    "max_abs_error": 0
+  }
+}

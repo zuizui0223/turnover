@@ -42,33 +42,48 @@ def corre():
 
 def leda(k):
     data,final=get(LEDA+FILES[k],5000000)
+    pinned={"height":"cbf5e761390d78a843512dfc1139acfc1154d46d6c1995a827354840a9f78a92","sla":"d44bbbb91212610b885453dbd885431d0cf6ee0026c31ea33ca7077df2ac98d1","seed_mass":"34aa12c333fc1ba6de2e560a495ac5d693aa0722a09ecf68418ad94ac1c19cef"}
+    if digest(data)!=pinned[k]:raise ValueError("file hash differs from initial audit")
     if data.lstrip().startswith(b"<"):raise ValueError("received HTML instead of data")
     try:s=data.decode("utf-8-sig");encoding="utf-8-sig"
     except UnicodeDecodeError:s=data.decode("cp1252");encoding="cp1252"
     lines=s.splitlines()
-    # Inspect only header candidates whose fields have schema-like text; never
-    # print data rows. Header row must have both taxon and reference/trait fields.
-    headers=[]
-    for i,line in enumerate(lines[:35]):
-        for sep in ("\t",";"):
+    headers=[];formats=[]
+    for i,line in enumerate(lines[:30]):
+        if re.search(r"\bSELECT\b|\bFROM\b",line,re.I):
+            # SQL is metadata, not observations. Retain only the projected aliases.
+            aliases=re.findall(r'\w+\s+"([^"]+)"',line.split(" FROM ")[0],re.I)
+            if aliases:headers.append({"line":i+1,"kind":"SQL_projection","fields":aliases[:60]})
+            continue
+        for sep in ("\t",";", "|"):
             fields=next(csv.reader([line],delimiter=sep))
-            f=[x.strip() for x in fields]
+            f=[x.strip().strip('"').strip() for x in fields]
             if len(f)<4:continue
             lc=[x.casefold() for x in f]
-            if any(re.search(r"species|taxon|taxonomic|scientific.name",x) for x in lc) and any(re.search(r"reference|trait|value|mean|unit|method",x) for x in lc):
-                if sum(bool(re.search(r"\d",x)) for x in f)>len(f)/3:continue
-                # prevent exporting any actual species records
-                if any(any(t.casefold()==x.casefold() for t in TARGETS["divresource"]+TARGETS["biocon"]) for x in f):continue
-                headers.append({"line":i+1,"delimiter":"tab" if sep=="\t" else "semicolon","fields":f})
-    # count exact target binomial as entire tab field, not a value-based cohort.
-    targets={p:{t.casefold():0 for t in names} for p,names in TARGETS.items()}
-    for row in csv.reader(io.StringIO(s),delimiter="\t"):
-        seen={x.strip().casefold() for x in row}
-        for d in targets.values():
-            for t in seen.intersection(d):d[t]+=1
+            if any(re.fullmatch(r"(?:sbs name|species(?: name)?|taxon(?: name)?|scientific.name)",x) for x in lc) and any(re.search(r"reference|trait|value|mean|unit|method",x) for x in lc):
+                headers.append({"line":i+1,"kind":"literal_header","delimiter":repr(sep),"fields":f})
+            if i<12:
+                # report shape only, not any observation values.
+                formats.append({"line":i+1,"delimiter":repr(sep),"n_fields":len(f),"n_nonempty":sum(bool(x) for x in f)})
+    # No values interpreted; count species matching a binomial prefix of taxon
+    # fields only, report whether full names extend binomial and contain rank.
+    target={t.casefold() for v in TARGETS.values() for t in v}
+    counts={};candidates={}
+    for sep in ("\t",";","|"):
+        by= {}
+        for i,line in enumerate(lines):
+            if i<2:continue
+            row=next(csv.reader([line],delimiter=sep))
+            if len(row)<4:continue
+            for c,x in enumerate(row[:3]):
+                v=" ".join(x.strip().strip('"').split());p=" ".join(v.split()[:2]).casefold()
+                if p not in target:continue
+                by.setdefault(c,{}).setdefault(p,set()).add(v)
+        if by:
+            candidates[repr(sep)]={str(c):{p:sorted(v) for p,v in a.items()} for c,a in by.items()}
     return {"status":"FILE_BYTES_RETRIEVED","url":final,"sha256":digest(data),"bytes":len(data),"encoding":encoding,"n_lines":len(lines),
-            "header_candidates":headers,"exact_tab_field_target_support":{p:{"n_targets":len(d),"n_exact_matches":sum(v>0 for v in d.values()),"n_matches_by_target":d} for p,d in targets.items()},
-            "value_schema_qualified":False}
+            "schema_headers":headers,"leading_line_shapes":formats,"target_name_candidates_by_delimiter_column":candidates,"value_schema_qualified":False}
+
 def guard(fn):
     try:return fn()
     except urllib.error.HTTPError as e:return {"status":"ACCESS_HOLD","http_status":e.code}

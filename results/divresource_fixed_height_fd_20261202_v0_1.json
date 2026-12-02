@@ -1,0 +1,959 @@
+{
+  "status": "DIVRESOURCE_FIXED_HEIGHT_FD_COMPLETE",
+  "source_audit": {
+    "original_S5_sha256": "413fd1b856ce64385ea4935d8de1352e5fb5855d9c009e6a28de6c07dc516a53",
+    "original_S6_sha256": "6305db4081822e2b9105913be9b53526201f245fa40c32295d420198b1ae664b",
+    "source_S5_physical_plots": 96,
+    "source_S6_mixture_records": 64,
+    "original_species_sum_matches_BM_at_printed_precision": 96,
+    "source_distinct_Mix_within_pool_keys": 22,
+    "source_matched_author_NE": 64,
+    "source_NE_equals_TICE_plus_TDCE_plus_DE": 64,
+    "original_full_physical_shade_blocks": 8,
+    "shaded_blocks": 4,
+    "source_species_pools_disjoint": true,
+    "source_mono_species_treatment_replicates": 1
+  },
+  "parent_replay": {
+    "n_parent_summaries": 18,
+    "max_abs_error": 0
+  },
+  "source_reference": "Siebenkas et al. 2017 Table 1, Jager 2011 height ranges, fixed species proxy",
+  "results": {
+    "upper": {
+      "primary_4_species": {
+        "by_shade": {
+          "0": {
+            "pooled": {
+              "n": 2,
+              "control": {
+                "B": 526.525,
+                "H_species": 0.6473641422205698,
+                "H_group": 0.40173744796419397,
+                "CWM_height": 0.7090650239171972,
+                "Q_height": 0.12702350397480788,
+                "Q_within_guild": 0.030812565075470866,
+                "Q_between_guild": 0.09621093889933705,
+                "Q_equal_roster": 0.3189159079862059
+              },
+              "fertilized": {
+                "B": 872.7249999999999,
+                "H_species": 0.955414530226806,
+                "H_group": 0.6897742227928942,
+                "CWM_height": 0.7326868580843824,
+                "Q_height": 0.2051694222549407,
+                "Q_within_guild": 0.033861111686893514,
+                "Q_between_guild": 0.17130831056804718,
+                "Q_equal_roster": 0.3189159079862059
+              },
+              "delta": {
+                "B": 346.19999999999993,
+                "H_species": 0.3080503880062362,
+                "H_group": 0.2880367748287004,
+                "CWM_height": 0.023621834167185274,
+                "Q_height": 0.07814591828013281,
+                "Q_within_guild": 0.003048546611422653,
+                "Q_between_guild": 0.07509737166871014,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 0,
+              "n_H_Q_same_nonzero_sign": 2,
+              "n_B_up_Q_down": 0
+            },
+            "A": {
+              "n": 1,
+              "control": {
+                "B": 546.6999999999999,
+                "H_species": 0.7124332717826194,
+                "H_group": 0.35495352711896955,
+                "CWM_height": 0.5897663354601376,
+                "Q_height": 0.11231058851472316,
+                "Q_within_guild": 0.04656917243111703,
+                "Q_between_guild": 0.06574141608360613,
+                "Q_equal_roster": 0.24048845076481168
+              },
+              "fertilized": {
+                "B": 734.5999999999999,
+                "H_species": 0.9943207025415198,
+                "H_group": 0.6869307841011698,
+                "CWM_height": 0.690964682131159,
+                "Q_height": 0.17773067930677683,
+                "Q_within_guild": 0.03453665555777875,
+                "Q_between_guild": 0.14319402374899806,
+                "Q_equal_roster": 0.24048845076481168
+              },
+              "delta": {
+                "B": 187.89999999999998,
+                "H_species": 0.28188743075890044,
+                "H_group": 0.33197725698220026,
+                "CWM_height": 0.10119834667102146,
+                "Q_height": 0.06542009079205367,
+                "Q_within_guild": -0.012032516873338277,
+                "Q_between_guild": 0.07745260766539193,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 0,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 0
+            },
+            "B": {
+              "n": 1,
+              "control": {
+                "B": 506.34999999999997,
+                "H_species": 0.5822950126585202,
+                "H_group": 0.44852136880941834,
+                "CWM_height": 0.8283637123742567,
+                "Q_height": 0.14173641943489262,
+                "Q_within_guild": 0.015055957719824698,
+                "Q_between_guild": 0.12668046171506794,
+                "Q_equal_roster": 0.3973433652076001
+              },
+              "fertilized": {
+                "B": 1010.8499999999999,
+                "H_species": 0.9165083579120922,
+                "H_group": 0.6926176614846188,
+                "CWM_height": 0.7744090340376057,
+                "Q_height": 0.23260816520310457,
+                "Q_within_guild": 0.03318556781600828,
+                "Q_between_guild": 0.19942259738709628,
+                "Q_equal_roster": 0.3973433652076001
+              },
+              "delta": {
+                "B": 504.49999999999994,
+                "H_species": 0.33421334525357194,
+                "H_group": 0.24409629267520044,
+                "CWM_height": -0.05395467833665091,
+                "Q_height": 0.09087174576821194,
+                "Q_within_guild": 0.018129610096183583,
+                "Q_between_guild": 0.07274213567202834,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 0,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 0
+            }
+          },
+          "1": {
+            "pooled": {
+              "n": 2,
+              "control": {
+                "B": 415.87499999999994,
+                "H_species": 0.9251319287251508,
+                "H_group": 0.6082894483250846,
+                "CWM_height": 0.7527362668962586,
+                "Q_height": 0.23171862629846585,
+                "Q_within_guild": 0.05464830411257429,
+                "Q_between_guild": 0.17707032218589158,
+                "Q_equal_roster": 0.3189159079862059
+              },
+              "fertilized": {
+                "B": 611.0749999999999,
+                "H_species": 0.31394776753477205,
+                "H_group": 0.09414856449239087,
+                "CWM_height": 0.8554339665740156,
+                "Q_height": 0.09650414623766307,
+                "Q_within_guild": 0.07675083835609121,
+                "Q_between_guild": 0.01975330788157184,
+                "Q_equal_roster": 0.3189159079862059
+              },
+              "delta": {
+                "B": 195.20000000000002,
+                "H_species": -0.6111841611903788,
+                "H_group": -0.5141408838326937,
+                "CWM_height": 0.10269769967775699,
+                "Q_height": -0.13521448006080278,
+                "Q_within_guild": 0.022102534243516925,
+                "Q_between_guild": -0.1573170143043197,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 2,
+              "n_H_Q_same_nonzero_sign": 2,
+              "n_B_up_Q_down": 2
+            },
+            "A": {
+              "n": 1,
+              "control": {
+                "B": 351.69999999999993,
+                "H_species": 1.0036971134272283,
+                "H_group": 0.5766153861140562,
+                "CWM_height": 0.680158227093316,
+                "Q_height": 0.23152462724427542,
+                "Q_within_guild": 0.0789042310043863,
+                "Q_between_guild": 0.15262039623988907,
+                "Q_equal_roster": 0.24048845076481168
+              },
+              "fertilized": {
+                "B": 449.7,
+                "H_species": 0.5586134666924457,
+                "H_group": 0.12585157429343952,
+                "CWM_height": 0.7177468047389186,
+                "Q_height": 0.17951480194667302,
+                "Q_within_guild": 0.15343307198836134,
+                "Q_between_guild": 0.026081729958311664,
+                "Q_equal_roster": 0.24048845076481168
+              },
+              "delta": {
+                "B": 98.00000000000006,
+                "H_species": -0.4450836467347826,
+                "H_group": -0.45076381182061664,
+                "CWM_height": 0.03758857764560264,
+                "Q_height": -0.0520098252976024,
+                "Q_within_guild": 0.07452884098397504,
+                "Q_between_guild": -0.1265386662815774,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 1,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 1
+            },
+            "B": {
+              "n": 1,
+              "control": {
+                "B": 480.04999999999995,
+                "H_species": 0.8465667440230733,
+                "H_group": 0.639963510536113,
+                "CWM_height": 0.8253143066992012,
+                "Q_height": 0.2319126253526563,
+                "Q_within_guild": 0.03039237722076228,
+                "Q_between_guild": 0.20152024813189406,
+                "Q_equal_roster": 0.3973433652076001
+              },
+              "fertilized": {
+                "B": 772.4499999999999,
+                "H_species": 0.0692820683770984,
+                "H_group": 0.062445554691342234,
+                "CWM_height": 0.9931211284091126,
+                "Q_height": 0.013493490528653111,
+                "Q_within_guild": 0.00006860472382109239,
+                "Q_between_guild": 0.013424885804832018,
+                "Q_equal_roster": 0.3973433652076001
+              },
+              "delta": {
+                "B": 292.4,
+                "H_species": -0.7772846756459749,
+                "H_group": -0.5775179558447707,
+                "CWM_height": 0.16780682170991135,
+                "Q_height": -0.21841913482400319,
+                "Q_within_guild": -0.03032377249694119,
+                "Q_between_guild": -0.18809536232706203,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 1,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 1
+            }
+          }
+        },
+        "shade_minus_unshaded_delta_Q": {
+          "A": -0.11742991608965607,
+          "B": -0.3092908805922151,
+          "pooled": -0.2133603983409356
+        },
+        "both_pool_direction_pass": true
+      },
+      "secondary_2_species": {
+        "0": {
+          "cross": {
+            "n": 8,
+            "control": {
+              "B": 392.3124999999999,
+              "H_species": 0.5006756495191856,
+              "H_group": 0.5006756495191856,
+              "CWM_height": 0.613050370517604,
+              "Q_height": 0.1071646452733979,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.1071646452733979,
+              "Q_equal_roster": 0.19299491382909645
+            },
+            "fertilized": {
+              "B": 902.4625,
+              "H_species": 0.3698895125125229,
+              "H_group": 0.3698895125125229,
+              "CWM_height": 0.6726602541476151,
+              "Q_height": 0.05925028654045912,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.05925028654045912,
+              "Q_equal_roster": 0.19299491382909645
+            },
+            "delta": {
+              "B": 510.15000000000003,
+              "H_species": -0.13078613700666267,
+              "H_group": -0.13078613700666267,
+              "CWM_height": 0.05960988363001091,
+              "Q_height": -0.04791435873293878,
+              "Q_within_guild": 0,
+              "Q_between_guild": -0.04791435873293878,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 6,
+            "n_H_Q_same_nonzero_sign": 7,
+            "n_B_up_Q_down": 5
+          },
+          "same": {
+            "n": 4,
+            "control": {
+              "B": 460.85,
+              "H_species": 0.3680978152260865,
+              "H_group": 2.775557561562891e-17,
+              "CWM_height": 0.7105064088451329,
+              "Q_height": 0.10068232311153774,
+              "Q_within_guild": 0.10068232311153774,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.2518419883142189
+            },
+            "fertilized": {
+              "B": 981.475,
+              "H_species": 0.24432319085438922,
+              "H_group": 2.775557561562891e-17,
+              "CWM_height": 0.734566978913048,
+              "Q_height": 0.05920408005008568,
+              "Q_within_guild": 0.05920408005008568,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.2518419883142189
+            },
+            "delta": {
+              "B": 520.625,
+              "H_species": -0.12377462437169726,
+              "H_group": 0,
+              "CWM_height": 0.024060570067914983,
+              "Q_height": -0.04147824306145208,
+              "Q_within_guild": -0.04147824306145208,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 2,
+            "n_H_Q_same_nonzero_sign": 4,
+            "n_B_up_Q_down": 2
+          },
+          "all": {
+            "n": 12,
+            "control": {
+              "B": 415.15833333333325,
+              "H_species": 0.4564830380881526,
+              "H_group": 0.3337837663461238,
+              "CWM_height": 0.6455357166267804,
+              "Q_height": 0.1050038712194445,
+              "Q_within_guild": 0.03356077437051258,
+              "Q_between_guild": 0.07144309684893194,
+              "Q_equal_roster": 0.21261060532413723
+            },
+            "fertilized": {
+              "B": 928.8000000000001,
+              "H_species": 0.3280340719598117,
+              "H_group": 0.24659300834168194,
+              "CWM_height": 0.6932958290694261,
+              "Q_height": 0.05923488437700131,
+              "Q_within_guild": 0.01973469335002856,
+              "Q_between_guild": 0.03950019102697275,
+              "Q_equal_roster": 0.21261060532413723
+            },
+            "delta": {
+              "B": 513.6416666666668,
+              "H_species": -0.12844896612834086,
+              "H_group": -0.08719075800444177,
+              "CWM_height": 0.0477601124426456,
+              "Q_height": -0.04576898684244324,
+              "Q_within_guild": -0.013826081020484026,
+              "Q_between_guild": -0.03194290582195919,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 8,
+            "n_H_Q_same_nonzero_sign": 11,
+            "n_B_up_Q_down": 7
+          }
+        },
+        "1": {
+          "cross": {
+            "n": 8,
+            "control": {
+              "B": 527.7624999999999,
+              "H_species": 0.37585559289874954,
+              "H_group": 0.37585559289874954,
+              "CWM_height": 0.6402453575530274,
+              "Q_height": 0.07862944667071298,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.07862944667071298,
+              "Q_equal_roster": 0.19299491382909645
+            },
+            "fertilized": {
+              "B": 533.3874999999999,
+              "H_species": 0.23318722303678271,
+              "H_group": 0.23318722303678271,
+              "CWM_height": 0.6628027174674103,
+              "Q_height": 0.04327478309751854,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.04327478309751854,
+              "Q_equal_roster": 0.19299491382909645
+            },
+            "delta": {
+              "B": 5.624999999999986,
+              "H_species": -0.1426683698619668,
+              "H_group": -0.1426683698619668,
+              "CWM_height": 0.022557359914382777,
+              "Q_height": -0.03535466357319444,
+              "Q_within_guild": 0,
+              "Q_between_guild": -0.03535466357319444,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 5,
+            "n_H_Q_same_nonzero_sign": 7,
+            "n_B_up_Q_down": 3
+          },
+          "same": {
+            "n": 4,
+            "control": {
+              "B": 482.1,
+              "H_species": 0.2945648256426562,
+              "H_group": 2.775557561562891e-17,
+              "CWM_height": 0.7155950322321339,
+              "Q_height": 0.07456609626545073,
+              "Q_within_guild": 0.07456609626545073,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.2518419883142189
+            },
+            "fertilized": {
+              "B": 431.375,
+              "H_species": 0.2503551648695744,
+              "H_group": 0,
+              "CWM_height": 0.6825686894015781,
+              "Q_height": 0.0640277334053386,
+              "Q_within_guild": 0.0640277334053386,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.2518419883142189
+            },
+            "delta": {
+              "B": -50.725000000000016,
+              "H_species": -0.044209660773081805,
+              "H_group": -2.775557561562891e-17,
+              "CWM_height": -0.03302634283055596,
+              "Q_height": -0.010538362860112123,
+              "Q_within_guild": -0.010538362860112123,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 3,
+            "n_H_Q_same_nonzero_sign": 4,
+            "n_B_up_Q_down": 1
+          },
+          "all": {
+            "n": 12,
+            "control": {
+              "B": 512.5416666666666,
+              "H_species": 0.34875867048005177,
+              "H_group": 0.250570395265833,
+              "CWM_height": 0.6653619157793963,
+              "Q_height": 0.07727499653562554,
+              "Q_within_guild": 0.02485536542181691,
+              "Q_between_guild": 0.05241963111380865,
+              "Q_equal_roster": 0.21261060532413723
+            },
+            "fertilized": {
+              "B": 499.3833333333334,
+              "H_species": 0.23890987031437996,
+              "H_group": 0.15545814869118849,
+              "CWM_height": 0.6693913747787995,
+              "Q_height": 0.050192433200125224,
+              "Q_within_guild": 0.021342577801779533,
+              "Q_between_guild": 0.028849855398345694,
+              "Q_equal_roster": 0.21261060532413723
+            },
+            "delta": {
+              "B": -13.158333333333346,
+              "H_species": -0.10984880016567182,
+              "H_group": -0.09511224657464452,
+              "CWM_height": 0.004029458999403199,
+              "Q_height": -0.027082563335500336,
+              "Q_within_guild": -0.003512787620037374,
+              "Q_between_guild": -0.023569775715462957,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 8,
+            "n_H_Q_same_nonzero_sign": 11,
+            "n_B_up_Q_down": 4
+          }
+        }
+      },
+      "within_guild_permutation_reference": {
+        "n_assignments": 16,
+        "pooled_interaction_min_median_max": [
+          -0.4189201540160028,
+          -0.19863432369774847,
+          -0.07429067563593193
+        ],
+        "n_at_or_below_observed": 8,
+        "n_both_pool_direction_pass": 8,
+        "observed_included": true,
+        "descriptive_not_p_value": true
+      }
+    },
+    "midpoint": {
+      "primary_4_species": {
+        "by_shade": {
+          "0": {
+            "pooled": {
+              "n": 2,
+              "control": {
+                "B": 526.525,
+                "H_species": 0.6473641422205698,
+                "H_group": 0.40173744796419397,
+                "CWM_height": 0.7082193259622964,
+                "Q_height": 0.12762068219764522,
+                "Q_within_guild": 0.029264611619675886,
+                "Q_between_guild": 0.09835607057796934,
+                "Q_equal_roster": 0.33284118685907677
+              },
+              "fertilized": {
+                "B": 872.7249999999999,
+                "H_species": 0.955414530226806,
+                "H_group": 0.6897742227928942,
+                "CWM_height": 0.7533945920660554,
+                "Q_height": 0.2207498669926479,
+                "Q_within_guild": 0.03403284394605033,
+                "Q_between_guild": 0.18671702304659757,
+                "Q_equal_roster": 0.33284118685907677
+              },
+              "delta": {
+                "B": 346.19999999999993,
+                "H_species": 0.3080503880062362,
+                "H_group": 0.2880367748287004,
+                "CWM_height": 0.04517526610375905,
+                "Q_height": 0.09312918479500266,
+                "Q_within_guild": 0.0047682323263744456,
+                "Q_between_guild": 0.08836095246862823,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 0,
+              "n_H_Q_same_nonzero_sign": 2,
+              "n_B_up_Q_down": 0
+            },
+            "A": {
+              "n": 1,
+              "control": {
+                "B": 546.6999999999999,
+                "H_species": 0.7124332717826194,
+                "H_group": 0.35495352711896955,
+                "CWM_height": 0.5723310938981587,
+                "Q_height": 0.12092697962322116,
+                "Q_within_guild": 0.042491634818775124,
+                "Q_between_guild": 0.07843534480444603,
+                "Q_equal_roster": 0.2582674939472318
+              },
+              "fertilized": {
+                "B": 734.5999999999999,
+                "H_species": 0.9943207025415198,
+                "H_group": 0.6869307841011698,
+                "CWM_height": 0.711485204532574,
+                "Q_height": 0.2248247195798675,
+                "Q_within_guild": 0.03271703124924114,
+                "Q_between_guild": 0.19210768833062636,
+                "Q_equal_roster": 0.2582674939472318
+              },
+              "delta": {
+                "B": 187.89999999999998,
+                "H_species": 0.28188743075890044,
+                "H_group": 0.33197725698220026,
+                "CWM_height": 0.1391541106344153,
+                "Q_height": 0.10389773995664633,
+                "Q_within_guild": -0.009774603569533982,
+                "Q_between_guild": 0.11367234352618033,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 0,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 0
+            },
+            "B": {
+              "n": 1,
+              "control": {
+                "B": 506.34999999999997,
+                "H_species": 0.5822950126585202,
+                "H_group": 0.44852136880941834,
+                "CWM_height": 0.8441075580264341,
+                "Q_height": 0.1343143847720693,
+                "Q_within_guild": 0.01603758842057665,
+                "Q_between_guild": 0.11827679635149266,
+                "Q_equal_roster": 0.4074148797709217
+              },
+              "fertilized": {
+                "B": 1010.8499999999999,
+                "H_species": 0.9165083579120922,
+                "H_group": 0.6926176614846188,
+                "CWM_height": 0.7953039795995369,
+                "Q_height": 0.2166750144054283,
+                "Q_within_guild": 0.03534865664285952,
+                "Q_between_guild": 0.18132635776256878,
+                "Q_equal_roster": 0.4074148797709217
+              },
+              "delta": {
+                "B": 504.49999999999994,
+                "H_species": 0.33421334525357194,
+                "H_group": 0.24409629267520044,
+                "CWM_height": -0.0488035784268972,
+                "Q_height": 0.082360629633359,
+                "Q_within_guild": 0.019311068222282873,
+                "Q_between_guild": 0.06304956141107612,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 0,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 0
+            }
+          },
+          "1": {
+            "pooled": {
+              "n": 2,
+              "control": {
+                "B": 415.87499999999994,
+                "H_species": 0.9251319287251508,
+                "H_group": 0.6082894483250846,
+                "CWM_height": 0.7841963341390643,
+                "Q_height": 0.24000832807765288,
+                "Q_within_guild": 0.054950505989524195,
+                "Q_between_guild": 0.1850578220881287,
+                "Q_equal_roster": 0.33284118685907677
+              },
+              "fertilized": {
+                "B": 611.0749999999999,
+                "H_species": 0.31394776753477205,
+                "H_group": 0.09414856449239087,
+                "CWM_height": 0.8937684031089009,
+                "Q_height": 0.0981553798761154,
+                "Q_within_guild": 0.07645860637512147,
+                "Q_between_guild": 0.021696773500993922,
+                "Q_equal_roster": 0.33284118685907677
+              },
+              "delta": {
+                "B": 195.20000000000002,
+                "H_species": -0.6111841611903788,
+                "H_group": -0.5141408838326937,
+                "CWM_height": 0.10957206896983668,
+                "Q_height": -0.1418529482015375,
+                "Q_within_guild": 0.02150810038559728,
+                "Q_between_guild": -0.1633610485871348,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 2,
+              "n_H_Q_same_nonzero_sign": 2,
+              "n_B_up_Q_down": 2
+            },
+            "A": {
+              "n": 1,
+              "control": {
+                "B": 351.69999999999993,
+                "H_species": 1.0036971134272283,
+                "H_group": 0.5766153861140562,
+                "CWM_height": 0.728747773629382,
+                "Q_height": 0.2634764093701124,
+                "Q_within_guild": 0.07740217493004525,
+                "Q_between_guild": 0.1860742344400672,
+                "Q_equal_roster": 0.2582674939472318
+              },
+              "fertilized": {
+                "B": 449.7,
+                "H_species": 0.5586134666924457,
+                "H_group": 0.12585157429343952,
+                "CWM_height": 0.7939389896745548,
+                "Q_height": 0.18374274131745133,
+                "Q_within_guild": 0.15284325209243377,
+                "Q_between_guild": 0.030899489225017545,
+                "Q_equal_roster": 0.2582674939472318
+              },
+              "delta": {
+                "B": 98.00000000000006,
+                "H_species": -0.4450836467347826,
+                "H_group": -0.45076381182061664,
+                "CWM_height": 0.06519121604517275,
+                "Q_height": -0.07973366805266108,
+                "Q_within_guild": 0.07544107716238851,
+                "Q_between_guild": -0.15517474521504968,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 1,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 1
+            },
+            "B": {
+              "n": 1,
+              "control": {
+                "B": 480.04999999999995,
+                "H_species": 0.8465667440230733,
+                "H_group": 0.639963510536113,
+                "CWM_height": 0.8396448946487465,
+                "Q_height": 0.21654024678519335,
+                "Q_within_guild": 0.03249883704900314,
+                "Q_between_guild": 0.1840414097361902,
+                "Q_equal_roster": 0.4074148797709217
+              },
+              "fertilized": {
+                "B": 772.4499999999999,
+                "H_species": 0.0692820683770984,
+                "H_group": 0.062445554691342234,
+                "CWM_height": 0.9935978165432471,
+                "Q_height": 0.012568018434779475,
+                "Q_within_guild": 0.00007396065780917866,
+                "Q_between_guild": 0.012494057776970297,
+                "Q_equal_roster": 0.4074148797709217
+              },
+              "delta": {
+                "B": 292.4,
+                "H_species": -0.7772846756459749,
+                "H_group": -0.5775179558447707,
+                "CWM_height": 0.1539529218945006,
+                "Q_height": -0.20397222835041387,
+                "Q_within_guild": -0.03242487639119396,
+                "Q_between_guild": -0.1715473519592199,
+                "Q_equal_roster": 0
+              },
+              "n_Q_negative": 1,
+              "n_H_Q_same_nonzero_sign": 1,
+              "n_B_up_Q_down": 1
+            }
+          }
+        },
+        "shade_minus_unshaded_delta_Q": {
+          "A": -0.1836314080093074,
+          "B": -0.28633285798377284,
+          "pooled": -0.23498213299654014
+        },
+        "both_pool_direction_pass": true
+      },
+      "secondary_2_species": {
+        "0": {
+          "cross": {
+            "n": 8,
+            "control": {
+              "B": 392.3124999999999,
+              "H_species": 0.5006756495191856,
+              "H_group": 0.5006756495191856,
+              "CWM_height": 0.6252124206524128,
+              "Q_height": 0.11758882484645379,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.11758882484645379,
+              "Q_equal_roster": 0.2037888436617619
+            },
+            "fertilized": {
+              "B": 902.4625,
+              "H_species": 0.3698895125125229,
+              "H_group": 0.3698895125125229,
+              "CWM_height": 0.6950379190712428,
+              "Q_height": 0.06592219036431618,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.06592219036431618,
+              "Q_equal_roster": 0.2037888436617619
+            },
+            "delta": {
+              "B": 510.15000000000003,
+              "H_species": -0.13078613700666267,
+              "H_group": -0.13078613700666267,
+              "CWM_height": 0.06982549841882996,
+              "Q_height": -0.05166663448213758,
+              "Q_within_guild": 0,
+              "Q_between_guild": -0.05166663448213758,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 6,
+            "n_H_Q_same_nonzero_sign": 8,
+            "n_B_up_Q_down": 5
+          },
+          "same": {
+            "n": 4,
+            "control": {
+              "B": 460.85,
+              "H_species": 0.3680978152260865,
+              "H_group": 2.775557561562891e-17,
+              "CWM_height": 0.7331496175233723,
+              "Q_height": 0.10055121165470582,
+              "Q_within_guild": 0.10055121165470582,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.25810468639462963
+            },
+            "fertilized": {
+              "B": 981.475,
+              "H_species": 0.24432319085438922,
+              "H_group": 2.775557561562891e-17,
+              "CWM_height": 0.7573206563220083,
+              "Q_height": 0.058949731031578426,
+              "Q_within_guild": 0.058949731031578426,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.25810468639462963
+            },
+            "delta": {
+              "B": 520.625,
+              "H_species": -0.12377462437169726,
+              "H_group": 0,
+              "CWM_height": 0.02417103879863594,
+              "Q_height": -0.04160148062312741,
+              "Q_within_guild": -0.04160148062312741,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 2,
+            "n_H_Q_same_nonzero_sign": 4,
+            "n_B_up_Q_down": 2
+          },
+          "all": {
+            "n": 12,
+            "control": {
+              "B": 415.15833333333325,
+              "H_species": 0.4564830380881526,
+              "H_group": 0.3337837663461238,
+              "CWM_height": 0.661191486276066,
+              "Q_height": 0.11190962044920445,
+              "Q_within_guild": 0.033517070551568606,
+              "Q_between_guild": 0.07839254989763586,
+              "Q_equal_roster": 0.22189412457271784
+            },
+            "fertilized": {
+              "B": 928.8000000000001,
+              "H_species": 0.3280340719598117,
+              "H_group": 0.24659300834168194,
+              "CWM_height": 0.7157988314881646,
+              "Q_height": 0.0635980372534036,
+              "Q_within_guild": 0.019649910343859475,
+              "Q_between_guild": 0.04394812690954412,
+              "Q_equal_roster": 0.22189412457271784
+            },
+            "delta": {
+              "B": 513.6416666666668,
+              "H_species": -0.12844896612834086,
+              "H_group": -0.08719075800444177,
+              "CWM_height": 0.054607345212098625,
+              "Q_height": -0.04831158319580087,
+              "Q_within_guild": -0.013867160207709136,
+              "Q_between_guild": -0.03444442298809172,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 8,
+            "n_H_Q_same_nonzero_sign": 12,
+            "n_B_up_Q_down": 7
+          }
+        },
+        "1": {
+          "cross": {
+            "n": 8,
+            "control": {
+              "B": 527.7624999999999,
+              "H_species": 0.37585559289874954,
+              "H_group": 0.37585559289874954,
+              "CWM_height": 0.6711939908002673,
+              "Q_height": 0.0817990682186488,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.0817990682186488,
+              "Q_equal_roster": 0.2037888436617619
+            },
+            "fertilized": {
+              "B": 533.3874999999999,
+              "H_species": 0.23318722303678271,
+              "H_group": 0.23318722303678271,
+              "CWM_height": 0.6944032083262738,
+              "Q_height": 0.04565675929708879,
+              "Q_within_guild": 0,
+              "Q_between_guild": 0.04565675929708879,
+              "Q_equal_roster": 0.2037888436617619
+            },
+            "delta": {
+              "B": 5.624999999999986,
+              "H_species": -0.1426683698619668,
+              "H_group": -0.1426683698619668,
+              "CWM_height": 0.02320921752600645,
+              "Q_height": -0.03614230892156001,
+              "Q_within_guild": 0,
+              "Q_between_guild": -0.03614230892156001,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 6,
+            "n_H_Q_same_nonzero_sign": 8,
+            "n_B_up_Q_down": 4
+          },
+          "same": {
+            "n": 4,
+            "control": {
+              "B": 482.1,
+              "H_species": 0.2945648256426562,
+              "H_group": 2.775557561562891e-17,
+              "CWM_height": 0.7409840395278197,
+              "Q_height": 0.07112028676823046,
+              "Q_within_guild": 0.07112028676823046,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.25810468639462963
+            },
+            "fertilized": {
+              "B": 431.375,
+              "H_species": 0.2503551648695744,
+              "H_group": 0,
+              "CWM_height": 0.7097633302960212,
+              "Q_height": 0.06435967996497227,
+              "Q_within_guild": 0.06435967996497227,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0.25810468639462963
+            },
+            "delta": {
+              "B": -50.725000000000016,
+              "H_species": -0.044209660773081805,
+              "H_group": -2.775557561562891e-17,
+              "CWM_height": -0.03122070923179847,
+              "Q_height": -0.006760606803258198,
+              "Q_within_guild": -0.006760606803258198,
+              "Q_between_guild": 0,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 3,
+            "n_H_Q_same_nonzero_sign": 4,
+            "n_B_up_Q_down": 1
+          },
+          "all": {
+            "n": 12,
+            "control": {
+              "B": 512.5416666666666,
+              "H_species": 0.34875867048005177,
+              "H_group": 0.250570395265833,
+              "CWM_height": 0.6944573403761182,
+              "Q_height": 0.07823947440184269,
+              "Q_within_guild": 0.02370676225607682,
+              "Q_between_guild": 0.05453271214576586,
+              "Q_equal_roster": 0.22189412457271784
+            },
+            "fertilized": {
+              "B": 499.3833333333334,
+              "H_species": 0.23890987031437996,
+              "H_group": 0.15545814869118849,
+              "CWM_height": 0.6995232489828562,
+              "Q_height": 0.05189106618638329,
+              "Q_within_guild": 0.02145322665499076,
+              "Q_between_guild": 0.030437839531392525,
+              "Q_equal_roster": 0.22189412457271784
+            },
+            "delta": {
+              "B": -13.158333333333346,
+              "H_species": -0.10984880016567182,
+              "H_group": -0.09511224657464452,
+              "CWM_height": 0.005065908606738144,
+              "Q_height": -0.026348408215459394,
+              "Q_within_guild": -0.002253535601086066,
+              "Q_between_guild": -0.024094872614373337,
+              "Q_equal_roster": 0
+            },
+            "n_Q_negative": 9,
+            "n_H_Q_same_nonzero_sign": 12,
+            "n_B_up_Q_down": 5
+          }
+        }
+      },
+      "within_guild_permutation_reference": {
+        "n_assignments": 16,
+        "pooled_interaction_min_median_max": [
+          -0.4471834963922088,
+          -0.2339093307438123,
+          -0.10715262679297188
+        ],
+        "n_at_or_below_observed": 8,
+        "n_both_pool_direction_pass": 8,
+        "observed_included": true,
+        "descriptive_not_p_value": true
+      }
+    }
+  },
+  "realized_FD_not_assigned": true,
+  "no_causal_FD_inference": true,
+  "no_raw_source_rows_exported": true
+}

@@ -1,0 +1,26 @@
+name: DivResource fixed continuous reference height FD
+on:
+  push:
+    branches: [analysis/divresource-fixed-height-fd-20261202]
+    paths:
+      - scripts/analysis/divresource_fixed_height_fd.py
+      - .github/workflows/divresource-fixed-height-fd.yml
+permissions:
+  contents: read
+jobs:
+  fd:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.1.3
+      - run: python scripts/analysis/divresource_fixed_height_fd.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: divresource-fixed-height-fd-aggregate
+          path: results/divresource_fixed_height_fd_20261202_v0_1.json
+          if-no-files-found: error

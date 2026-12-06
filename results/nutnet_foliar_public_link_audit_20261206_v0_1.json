@@ -1,0 +1,23 @@
+{
+  "status": "PUBLIC_LINK_AUDIT_COMPLETE",
+  "routes": [
+    {
+      "route": "dryad_public_318504",
+      "status": "ACCESS_HOLD",
+      "http_status": 403
+    },
+    {
+      "route": "dryad_public_318505",
+      "status": "ACCESS_HOLD",
+      "http_status": 403
+    },
+    {
+      "route": "zenodo_public_file",
+      "status": "ACCESS_OR_SCHEMA_HOLD",
+      "class": "TimeoutError",
+      "reason": "The read operation timed out"
+    }
+  ],
+  "prior_sites": 72,
+  "effect_status": "NOT_ANALYZED"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "SOURCE_AUDIT_COMPLETE",
+  "dryad": {
+    "status": "CORRECTED_MANIFEST_RETRIEVED",
+    "doi": "doi:10.5061/dryad.qp25093",
+    "version": {
+      "versionNumber": 3,
+      "id": null,
+      "publicationDate": "2020-05-14",
+      "versionStatus": "submitted"
+    },
+    "files": [
+      {
+        "path": "foliar_cover_updated_2.xls",
+        "size": 1221120,
+        "digest": "0915f034e84279e3b411e83b6eabd631a458020790fd724728c38bd62b546852",
+        "digestType": "sha-256",
+        "mimeType": "application/vnd.ms-excel",
+        "status": "ACCESS_HOLD",
+        "http_status": 401
+      },
+      {
+        "path": "NutNet1(1).zip",
+        "size": 554438,
+        "digest": "0e1e01b6101b09a0af6d6e653224305d7245c5c8476bdc8f8d432346da839500",
+        "digestType": "sha-256",
+        "mimeType": "application/zip",
+        "status": "ACCESS_HOLD",
+        "http_status": 401
+      }
+    ]
+  },
+  "mirror": {
+    "status": "SOURCE_OR_SCHEMA_HOLD",
+    "class": "TimeoutError",
+    "reason": "The read operation timed out"
+  },
+  "prior_sites": 72,
+  "no_trait_or_cover_outcomes_opened": true,
+  "effect_status": "NOT_ANALYZED"
+}

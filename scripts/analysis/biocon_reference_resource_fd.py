@@ -34,7 +34,7 @@ def source():
             x.append(z if ok else float("nan"))
         x=np.array(x)
         n=int(np.isfinite(x).sum())
-        support[axis]={"n_qualified_species":n,"full_nonconstant":n==16 and np.ptp(x)>0,
+        support[axis]={"n_qualified_species":n,"full_nonconstant":bool(n==16 and np.ptp(x)>0),
              "all_positive":n==16 and bool(np.all(x>0))}
         if support[axis]["full_nonconstant"]:vals[axis]=x
     return vals,support

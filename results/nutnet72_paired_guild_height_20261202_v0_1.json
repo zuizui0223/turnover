@@ -1,0 +1,819 @@
+{
+  "status": "NUTNET_PAIRED_GUILD_HEIGHT_COMPLETE",
+  "original_source_support": {
+    "source_version": "10.6084/m9.figshare.26412295.v4",
+    "original_file_pins": {
+      "cover": [
+        52508654,
+        374626,
+        "2ab0e3bac17f0766265a4fdf23992fce",
+        "33135011701f0f8652bc070e8e2808e08017e8fb989ac520867061837abf2a1a"
+      ],
+      "meta": [
+        52508528,
+        5568,
+        "4a82219fc2799b285c7fe4e56a229bdb",
+        "b69703ad3ebfe0924b40c0449ad1d96ce47eccfd6af68e15f8dba051d7799f20"
+      ]
+    },
+    "total_source_rows": 5668,
+    "year4": {
+      "year4_rows": 4934,
+      "positive_cover_rows": 4934,
+      "missing_group_positive_rows": 103
+    },
+    "positive_rows_by_native_group": {
+      "WOODY": 233,
+      "FORB": 2425,
+      "GRAMINOID": 267,
+      "GRASS": 1572,
+      "UNKNOWN": 103,
+      "LEGUME": 332,
+      "CACTUS": 2
+    },
+    "sites": 72,
+    "exact_coordinate_groups": 70,
+    "source_continent_count": 6,
+    "blocks": 216,
+    "plots": 444,
+    "blocks_by_plots_per_arm": {
+      "1": 210,
+      "2": 6
+    },
+    "block_pairing_verified": true,
+    "pre_treatment_baseline_available": false,
+    "plot_biomass_available": false,
+    "plot_light_available": false,
+    "source_native_label_not_always_species": true
+  },
+  "GIFT": {
+    "API": "https://gift.uni-goettingen.de/api/extended/index3.1.php",
+    "trait_id": "1.6.2",
+    "unit": "m",
+    "aggregation": "GIFT maximum across contributing sources",
+    "biasref": 0,
+    "biasderiv": 0,
+    "retrieved_at_utc": "2026-12-02T07:47:13.252852+00:00",
+    "species_pages": [
+      {
+        "startat": 0,
+        "n": 10000,
+        "sha256": "633d7ff1622238da88770413b21d5919fe7452768a0b798cc7bb1c6f33eb0bfb"
+      },
+      {
+        "startat": 10000,
+        "n": 10000,
+        "sha256": "6993cd2c39bb7dc7a476dc241354fd5d7b8dddc25de6436a92afb5d09cfab579"
+      },
+      {
+        "startat": 20000,
+        "n": 10000,
+        "sha256": "7a201cb6a31b63698f77d08b63f3a78a6f5c04c7247c46fd0b223540958d22d3"
+      },
+      {
+        "startat": 30000,
+        "n": 10000,
+        "sha256": "39dde65a96f65b5548f5cecd3aa0b62a3f7537c9e7b46b954605cbf95c1c03dd"
+      },
+      {
+        "startat": 40000,
+        "n": 10000,
+        "sha256": "4b19b4f95873d85aa17af38d10edeb11513f4bc1d05c7f2a7b4bedd218367c3c"
+      },
+      {
+        "startat": 50000,
+        "n": 10000,
+        "sha256": "8b195196a4491c0da0c40f9aaec4adcea0a9d64d769e722fd35d88215d7daab9"
+      },
+      {
+        "startat": 60000,
+        "n": 10000,
+        "sha256": "777d26d3a0005fa3d13cb2b194a508c73103c10036d14ccfa63d15d41ce70d01"
+      },
+      {
+        "startat": 70000,
+        "n": 10000,
+        "sha256": "67add9db8d7aa56aaeaa998c419aa2f40092d177a859f899572379493db3b35e"
+      },
+      {
+        "startat": 80000,
+        "n": 10000,
+        "sha256": "7014c8fe46026538d1eed18da034e9abe9c2848654cdc88359043c7d9b6377da"
+      },
+      {
+        "startat": 90000,
+        "n": 10000,
+        "sha256": "0d15ea5b2f6f1e317498d2b825ec72f7bef948c86ef2de7bf22aec7f2e35cad9"
+      },
+      {
+        "startat": 100000,
+        "n": 10000,
+        "sha256": "3e8e70f76a0d1d2706edeaade318934fffa660db6c27dc24868c770da590b661"
+      },
+      {
+        "startat": 110000,
+        "n": 10000,
+        "sha256": "a23ee3643b38686a14d8d2c1ddfb019742f4bba39f831303b1f03606341e995b"
+      },
+      {
+        "startat": 120000,
+        "n": 10000,
+        "sha256": "9ba6483a938b21c20d380e014a769d332662eb245e48838d7fd73743a38f5629"
+      },
+      {
+        "startat": 130000,
+        "n": 10000,
+        "sha256": "63466121a34fad4147fab6bf0f49677720f33d9cd18741e3db2d2e1c942b244b"
+      },
+      {
+        "startat": 140000,
+        "n": 10000,
+        "sha256": "adf03c88043fa3ca8af66a440e99ff04e88b217781b5c91d2a0b3817235b2082"
+      },
+      {
+        "startat": 150000,
+        "n": 10000,
+        "sha256": "850762dd498332c52cde2ea075600b5b27fc2d18baf81d801da43a2778dcd522"
+      },
+      {
+        "startat": 160000,
+        "n": 10000,
+        "sha256": "9e179e8b7078e932c5fa141bfe655f4788d0b144e9924fcd0b6d8858b0ba3c60"
+      },
+      {
+        "startat": 170000,
+        "n": 10000,
+        "sha256": "50edefdc1561ae106de6f9bad52d47d95e6ac1d4a93d5c94ac1da5c9a693a2df"
+      },
+      {
+        "startat": 180000,
+        "n": 10000,
+        "sha256": "d068212699fe6000252de82cb6d3bda0eb893f3a5016ca8873846810f8fc0fd2"
+      },
+      {
+        "startat": 190000,
+        "n": 10000,
+        "sha256": "70eae71620d39fb02749301a84e7b46053b67dda2a613c8b5b0853679433905b"
+      },
+      {
+        "startat": 200000,
+        "n": 10000,
+        "sha256": "23188c0d086cf722be9b345fda39b545e5109fb1d2bb1c4ace7e22341b2da7df"
+      },
+      {
+        "startat": 210000,
+        "n": 10000,
+        "sha256": "af82a80393a967c955c69f12ddf7ba9a78214082fc4e8531ce28dfefb508de65"
+      },
+      {
+        "startat": 220000,
+        "n": 10000,
+        "sha256": "2c9f8aacedee993eba2d7952e7ed0e5ad3ea8493ac6cebb15786b145f715215e"
+      },
+      {
+        "startat": 230000,
+        "n": 10000,
+        "sha256": "1e5bf202f97af02691d2bab8050af0f555b360c7d4579a41afa2b0ed2204523e"
+      },
+      {
+        "startat": 240000,
+        "n": 10000,
+        "sha256": "87dd819577e2eb1f403cf5612ea91562ba3c5b68fb8349e9ed6b7a5beee79de8"
+      },
+      {
+        "startat": 250000,
+        "n": 10000,
+        "sha256": "4577e6cf9c2d4bb1776e7ac6c1fa4e2316ed1a85a63a4d247e828bdbb9566e1f"
+      },
+      {
+        "startat": 260000,
+        "n": 10000,
+        "sha256": "72d4d64382a2001ee4abdf3235ed2117941393951cd4b59660218eb7c91345eb"
+      },
+      {
+        "startat": 270000,
+        "n": 10000,
+        "sha256": "fa32944324d9c19869461e440c254fec05609159881166d3a507746ba944d9f3"
+      },
+      {
+        "startat": 280000,
+        "n": 10000,
+        "sha256": "26dab9194deab43715b447ef484387d7ccfcf780f6f3ba24f2e3e249b20fd70f"
+      },
+      {
+        "startat": 290000,
+        "n": 10000,
+        "sha256": "86298cf2297cc07cdb0a24244b19f304440ad9e4de6ff023a763a0bd0422fcff"
+      },
+      {
+        "startat": 300000,
+        "n": 10000,
+        "sha256": "0d6a7208f1dcba291fa586562a6f8286385450c4fb84b8538c9ea2ff8bc19d5b"
+      },
+      {
+        "startat": 310000,
+        "n": 10000,
+        "sha256": "dc9345c14d65874dc455d44badb0cf4b1fdd2f80e1573082a7eb72835adcf323"
+      },
+      {
+        "startat": 320000,
+        "n": 10000,
+        "sha256": "21b21e3760c38a4cfa7b6a6cb0c631b81188c17fb3096ad6f93dd7e440b5fee7"
+      },
+      {
+        "startat": 330000,
+        "n": 10000,
+        "sha256": "1e3db478bfb13274ad08aeea4c7dca06e430b7bc4237bad736e1c518a5cf95f9"
+      },
+      {
+        "startat": 340000,
+        "n": 10000,
+        "sha256": "837a5042e2a8a7474cc6e8bce120f93b2946ee7d08bf05141f15c49004f469af"
+      },
+      {
+        "startat": 350000,
+        "n": 10000,
+        "sha256": "2d4dc6a76ba2d94f3413e7f8730d939285000d53471eee309434498bd820e051"
+      },
+      {
+        "startat": 360000,
+        "n": 10000,
+        "sha256": "00a64f1522242e0ca19c89a5442144f246a07be40dcaa2636129cd05bea7408d"
+      },
+      {
+        "startat": 370000,
+        "n": 2046,
+        "sha256": "fdf9c296f1f0f40dad5dec427fabad984e5a06e2a9d3e0860860ce9aff918057"
+      }
+    ],
+    "trait_pages": [
+      {
+        "startat": 0,
+        "n": 10000,
+        "sha256": "1d0106e4e8f33daf29bee1822cf2df3270125479900186ccda358557357cf4d2"
+      },
+      {
+        "startat": 10000,
+        "n": 10000,
+        "sha256": "264a0684c77fb05e76f6eba5b5764a2a30eb6f62b7eb36506d64975cbac20a13"
+      },
+      {
+        "startat": 20000,
+        "n": 10000,
+        "sha256": "08d6b4e97e3cc5198dba29d8721f0fecb99aa1a9c07d7755aba62e0534605352"
+      },
+      {
+        "startat": 30000,
+        "n": 10000,
+        "sha256": "2c8a0917f3eb6c1b9501a764767bd81ad1c4c0585edefcf280cf61295266dc5d"
+      },
+      {
+        "startat": 40000,
+        "n": 10000,
+        "sha256": "e05a1b9062b4469501585316461cbf6b13042a34b57183b8ccfcd382c040dbf6"
+      },
+      {
+        "startat": 50000,
+        "n": 10000,
+        "sha256": "2af6ac2fcd1d4c59a3df1c0d6b1480a8def4f7a279ad074cd6d8dc96916d67af"
+      },
+      {
+        "startat": 60000,
+        "n": 10000,
+        "sha256": "a8179ef5a7d5e5d72ec5271e44c2eb3b632c72dda79b7cc168d22d8c2689bc46"
+      },
+      {
+        "startat": 70000,
+        "n": 231,
+        "sha256": "c9406e359c7e9304b2adb89ea6ee211fb158b309fea5e8d1dac873b113e64ebe"
+      }
+    ],
+    "accepted_species_rows": 372046,
+    "height_rows": 70231,
+    "target_original_binomials": 841,
+    "unique_exact_accepted_names": 744,
+    "unambiguous_positive_heights": 492,
+    "ambiguous_accepted_names": 0,
+    "target_work_ids_conflicting_height": 0,
+    "target_invalid_numeric_rows": 0,
+    "live_versioned_not_immutable": true
+  },
+  "parent_mean_replay_max_errors": {
+    "combined": 1.3877787807814457e-17,
+    "GRAMINOID": 0,
+    "FORB": 0
+  },
+  "n_height_species": 492,
+  "n_intersect_blocks": 45,
+  "primary_shared_scale": {
+    "n_blocks": 45,
+    "capture_min_median_max": {
+      "graminoid_donor": [
+        0.7269544924154026,
+        1,
+        1.0000000000000002
+      ],
+      "graminoid_control": [
+        0.19298245614035087,
+        0.9770114942528736,
+        1.0000000000000002
+      ],
+      "graminoid_npk": [
+        0.027777777777777776,
+        1,
+        1
+      ],
+      "forb_donor": [
+        0.7004608294930876,
+        0.97,
+        1
+      ],
+      "forb_control": [
+        0.23076923076923078,
+        0.8957746478873239,
+        1
+      ],
+      "forb_npk": [
+        0.07142857142857142,
+        0.9233716475095786,
+        1
+      ]
+    },
+    "all_Q": {
+      "n_cases": 45,
+      "n_sites": 19,
+      "n_coordinates": 18,
+      "site_counts_by_continent": {
+        "Europe": 11,
+        "North America": 5,
+        "South America": 1,
+        "Africa": 2
+      },
+      "status": "DESCRIPTIVE_SMALL_SUPPORT",
+      "endpoints": {
+        "graminoid_delta_Q": {
+          "mean": -0.012764421227826214,
+          "median": -0.0020517857183194577,
+          "positive_sites": 9,
+          "negative_sites": 10
+        },
+        "forb_delta_Q": {
+          "mean": -0.07799059354005415,
+          "median": -0.059205242138237996,
+          "positive_sites": 2,
+          "negative_sites": 17
+        },
+        "forb_minus_graminoid_delta_Q": {
+          "mean": -0.06522617231222794,
+          "median": -0.053652200921639616,
+          "positive_sites": 1,
+          "negative_sites": 18
+        },
+        "graminoid_delta_G": {
+          "mean": -0.09846692249500821,
+          "median": -0.10000517468182235,
+          "positive_sites": 4,
+          "negative_sites": 15
+        },
+        "forb_delta_G": {
+          "mean": -0.17426456176937005,
+          "median": -0.12492563950029734,
+          "positive_sites": 2,
+          "negative_sites": 17
+        },
+        "forb_minus_graminoid_delta_G": {
+          "mean": -0.07579763927436185,
+          "median": -0.048189266860326985,
+          "positive_sites": 5,
+          "negative_sites": 14
+        }
+      }
+    },
+    "conditional": {
+      "n_cases": 37,
+      "n_sites": 16,
+      "n_coordinates": 15,
+      "site_counts_by_continent": {
+        "Europe": 11,
+        "North America": 4,
+        "Africa": 1
+      },
+      "status": "DESCRIPTIVE_SMALL_SUPPORT",
+      "endpoints": {
+        "graminoid_delta_Q": {
+          "mean": -0.010721137985947008,
+          "median": 0.00569892157795858,
+          "positive_sites": 9,
+          "negative_sites": 7
+        },
+        "graminoid_delta_D": {
+          "mean": 0.002294781332170519,
+          "median": 0.012816704303268422,
+          "positive_sites": 11,
+          "negative_sites": 5
+        },
+        "graminoid_encounter": {
+          "mean": -0.0152246002047433,
+          "median": -0.021634236635236382,
+          "positive_sites": 4,
+          "negative_sites": 12
+        },
+        "graminoid_distance": {
+          "mean": 0.004503462218796291,
+          "median": 0.0070144490031923135,
+          "positive_sites": 11,
+          "negative_sites": 5
+        },
+        "forb_delta_Q": {
+          "mean": -0.0638907233310016,
+          "median": -0.03279298363940841,
+          "positive_sites": 2,
+          "negative_sites": 14
+        },
+        "forb_delta_D": {
+          "mean": -0.011838148180307234,
+          "median": -0.01096856258404077,
+          "positive_sites": 6,
+          "negative_sites": 9
+        },
+        "forb_encounter": {
+          "mean": -0.059882057710226616,
+          "median": -0.04566096174360644,
+          "positive_sites": 2,
+          "negative_sites": 14
+        },
+        "forb_distance": {
+          "mean": -0.004008665620774965,
+          "median": -0.00817696495236111,
+          "positive_sites": 6,
+          "negative_sites": 9
+        },
+        "forb_minus_graminoid_delta_Q": {
+          "mean": -0.05316958534505459,
+          "median": -0.03778921594033122,
+          "positive_sites": 2,
+          "negative_sites": 14
+        },
+        "forb_minus_graminoid_delta_D": {
+          "mean": -0.014132929512477754,
+          "median": -0.026485467221045556,
+          "positive_sites": 5,
+          "negative_sites": 11
+        },
+        "forb_minus_graminoid_encounter": {
+          "mean": -0.04465745750548332,
+          "median": -0.028211548931489513,
+          "positive_sites": 5,
+          "negative_sites": 11
+        },
+        "forb_minus_graminoid_distance": {
+          "mean": -0.008512127839571258,
+          "median": -0.006639758417810696,
+          "positive_sites": 7,
+          "negative_sites": 9
+        }
+      }
+    }
+  },
+  "secondary_separate_scale": {
+    "n_blocks": 45,
+    "capture_min_median_max": {
+      "graminoid_donor": [
+        0.7269544924154026,
+        1,
+        1.0000000000000002
+      ],
+      "graminoid_control": [
+        0.19298245614035087,
+        0.9770114942528736,
+        1.0000000000000002
+      ],
+      "graminoid_npk": [
+        0.027777777777777776,
+        1,
+        1
+      ],
+      "forb_donor": [
+        0.7004608294930876,
+        0.97,
+        1
+      ],
+      "forb_control": [
+        0.23076923076923078,
+        0.8957746478873239,
+        1
+      ],
+      "forb_npk": [
+        0.07142857142857142,
+        0.9233716475095786,
+        1
+      ]
+    },
+    "all_Q": {
+      "n_cases": 45,
+      "n_sites": 19,
+      "n_coordinates": 18,
+      "site_counts_by_continent": {
+        "Europe": 11,
+        "North America": 5,
+        "South America": 1,
+        "Africa": 2
+      },
+      "status": "DESCRIPTIVE_SMALL_SUPPORT",
+      "endpoints": {
+        "graminoid_delta_Q": {
+          "mean": -0.033782505869829706,
+          "median": -0.039533071708702315,
+          "positive_sites": 9,
+          "negative_sites": 10
+        },
+        "forb_delta_Q": {
+          "mean": -0.08088519297632002,
+          "median": -0.06555851907454063,
+          "positive_sites": 2,
+          "negative_sites": 17
+        },
+        "forb_minus_graminoid_delta_Q": {
+          "mean": -0.047102687106490314,
+          "median": -0.0584944511438553,
+          "positive_sites": 5,
+          "negative_sites": 14
+        },
+        "graminoid_delta_G": {
+          "mean": -0.09846692249500821,
+          "median": -0.10000517468182235,
+          "positive_sites": 4,
+          "negative_sites": 15
+        },
+        "forb_delta_G": {
+          "mean": -0.17426456176937005,
+          "median": -0.12492563950029734,
+          "positive_sites": 2,
+          "negative_sites": 17
+        },
+        "forb_minus_graminoid_delta_G": {
+          "mean": -0.07579763927436185,
+          "median": -0.048189266860326985,
+          "positive_sites": 5,
+          "negative_sites": 14
+        }
+      }
+    },
+    "conditional": {
+      "n_cases": 37,
+      "n_sites": 16,
+      "n_coordinates": 15,
+      "site_counts_by_continent": {
+        "Europe": 11,
+        "North America": 4,
+        "Africa": 1
+      },
+      "status": "DESCRIPTIVE_SMALL_SUPPORT",
+      "endpoints": {
+        "graminoid_delta_Q": {
+          "mean": -0.024722899988405333,
+          "median": 0.020893086710825355,
+          "positive_sites": 9,
+          "negative_sites": 7
+        },
+        "graminoid_delta_D": {
+          "mean": -0.011131322062096584,
+          "median": 0.041241314113206834,
+          "positive_sites": 11,
+          "negative_sites": 5
+        },
+        "graminoid_encounter": {
+          "mean": -0.027487836428527056,
+          "median": -0.043289445247569634,
+          "positive_sites": 4,
+          "negative_sites": 12
+        },
+        "graminoid_distance": {
+          "mean": 0.002764936440121726,
+          "median": 0.029091946971282145,
+          "positive_sites": 11,
+          "negative_sites": 5
+        },
+        "forb_delta_Q": {
+          "mean": -0.06456929360321126,
+          "median": -0.039975246696358026,
+          "positive_sites": 2,
+          "negative_sites": 14
+        },
+        "forb_delta_D": {
+          "mean": -0.010230306526602026,
+          "median": -0.01119805707532292,
+          "positive_sites": 6,
+          "negative_sites": 9
+        },
+        "forb_encounter": {
+          "mean": -0.06114970058386514,
+          "median": -0.04963941961277982,
+          "positive_sites": 2,
+          "negative_sites": 14
+        },
+        "forb_distance": {
+          "mean": -0.0034195930193461153,
+          "median": -0.009525423130648488,
+          "positive_sites": 6,
+          "negative_sites": 9
+        },
+        "forb_minus_graminoid_delta_Q": {
+          "mean": -0.039846393614805936,
+          "median": -0.060209038741788776,
+          "positive_sites": 6,
+          "negative_sites": 10
+        },
+        "forb_minus_graminoid_delta_D": {
+          "mean": 0.0009010155354945582,
+          "median": -0.055618282499572326,
+          "positive_sites": 7,
+          "negative_sites": 9
+        },
+        "forb_minus_graminoid_encounter": {
+          "mean": -0.03366186415533808,
+          "median": 0.010664121321481323,
+          "positive_sites": 9,
+          "negative_sites": 7
+        },
+        "forb_minus_graminoid_distance": {
+          "mean": -0.00618452945946784,
+          "median": -0.02490677600215669,
+          "positive_sites": 7,
+          "negative_sites": 9
+        }
+      }
+    }
+  },
+  "posttreatment_coverage_sensitivity": {
+    "n_blocks": 24,
+    "capture_min_median_max": {
+      "graminoid_donor": [
+        0.9868995633187773,
+        1,
+        1.0000000000000002
+      ],
+      "graminoid_control": [
+        0.7021276595744681,
+        0.9968051118210863,
+        1.0000000000000002
+      ],
+      "graminoid_npk": [
+        0.9479708636836629,
+        1,
+        1
+      ],
+      "forb_donor": [
+        0.7117117117117117,
+        0.9979919678714859,
+        1
+      ],
+      "forb_control": [
+        0.75,
+        0.9434949424485526,
+        1
+      ],
+      "forb_npk": [
+        0.75,
+        0.9586408476434052,
+        1
+      ]
+    },
+    "all_Q": {
+      "n_cases": 24,
+      "n_sites": 11,
+      "n_coordinates": 11,
+      "site_counts_by_continent": {
+        "Europe": 7,
+        "North America": 3,
+        "Africa": 1
+      },
+      "status": "DESCRIPTIVE_SMALL_SUPPORT",
+      "endpoints": {
+        "graminoid_delta_Q": {
+          "mean": 0.013453017648637959,
+          "median": 0.011171027158640524,
+          "positive_sites": 7,
+          "negative_sites": 4
+        },
+        "forb_delta_Q": {
+          "mean": -0.054282457531845456,
+          "median": -0.03368183737748992,
+          "positive_sites": 2,
+          "negative_sites": 9
+        },
+        "forb_minus_graminoid_delta_Q": {
+          "mean": -0.06773547518048341,
+          "median": -0.053652200921639616,
+          "positive_sites": 1,
+          "negative_sites": 10
+        },
+        "graminoid_delta_G": {
+          "mean": -0.022948412543504073,
+          "median": -0.026703442095138603,
+          "positive_sites": 3,
+          "negative_sites": 8
+        },
+        "forb_delta_G": {
+          "mean": -0.15576470544454366,
+          "median": -0.18014176977345064,
+          "positive_sites": 2,
+          "negative_sites": 9
+        },
+        "forb_minus_graminoid_delta_G": {
+          "mean": -0.13281629290103958,
+          "median": -0.13982486748866738,
+          "positive_sites": 2,
+          "negative_sites": 9
+        }
+      }
+    },
+    "conditional": {
+      "n_cases": 21,
+      "n_sites": 11,
+      "n_coordinates": 11,
+      "site_counts_by_continent": {
+        "Europe": 7,
+        "North America": 3,
+        "Africa": 1
+      },
+      "status": "DESCRIPTIVE_SMALL_SUPPORT",
+      "endpoints": {
+        "graminoid_delta_Q": {
+          "mean": -0.00794255738053357,
+          "median": 0.0031241019800293483,
+          "positive_sites": 6,
+          "negative_sites": 5
+        },
+        "graminoid_delta_D": {
+          "mean": -0.0009933446487656052,
+          "median": 0.011988773855747594,
+          "positive_sites": 7,
+          "negative_sites": 4
+        },
+        "graminoid_encounter": {
+          "mean": -0.00760725136820338,
+          "median": -0.012034998603196671,
+          "positive_sites": 3,
+          "negative_sites": 8
+        },
+        "graminoid_distance": {
+          "mean": -0.00033530601233019226,
+          "median": 0.008701591991189849,
+          "positive_sites": 7,
+          "negative_sites": 4
+        },
+        "forb_delta_Q": {
+          "mean": -0.03476433491820516,
+          "median": -0.020484799834762073,
+          "positive_sites": 3,
+          "negative_sites": 8
+        },
+        "forb_delta_D": {
+          "mean": -0.013667848669975523,
+          "median": -0.01981955407098432,
+          "positive_sites": 5,
+          "negative_sites": 6
+        },
+        "forb_encounter": {
+          "mean": -0.03420561373396134,
+          "median": -0.035698961365736415,
+          "positive_sites": 3,
+          "negative_sites": 8
+        },
+        "forb_distance": {
+          "mean": -0.0005587211842438216,
+          "median": -0.007228664659424537,
+          "positive_sites": 5,
+          "negative_sites": 6
+        },
+        "forb_minus_graminoid_delta_Q": {
+          "mean": -0.026821777537671596,
+          "median": -0.029931534140520584,
+          "positive_sites": 3,
+          "negative_sites": 8
+        },
+        "forb_minus_graminoid_delta_D": {
+          "mean": -0.012674504021209919,
+          "median": -0.027480734515914068,
+          "positive_sites": 3,
+          "negative_sites": 8
+        },
+        "forb_minus_graminoid_encounter": {
+          "mean": -0.026598362365757963,
+          "median": -0.030121471354575914,
+          "positive_sites": 4,
+          "negative_sites": 7
+        },
+        "forb_minus_graminoid_distance": {
+          "mean": -0.0002234151719136287,
+          "median": 0.013520347458852895,
+          "positive_sites": 6,
+          "negative_sites": 5
+        }
+      }
+    }
+  },
+  "no_raw_records_exported": true,
+  "not_causal_guild_or_biomass_effect": true
+}

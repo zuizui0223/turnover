@@ -1,0 +1,25 @@
+name: NutNet foliar corrected factorial source gate
+on:
+  push:
+    branches: [source/nutnet-foliar-factorial-20261206]
+    paths:
+      - scripts/source/audit_nutnet_foliar_factorial.py
+      - .github/workflows/nutnet-foliar-factorial-source.yml
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install xlrd==2.0.1
+      - run: python scripts/source/audit_nutnet_foliar_factorial.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nutnet-foliar-factorial-source-aggregate
+          path: results/nutnet_foliar_source_gate_20261206_v0_1.json
+          if-no-files-found: error

@@ -1,0 +1,26 @@
+name: NutNet10 fixed ambient leaf NPK Rao and biomass
+on:
+  push:
+    branches: [source/nutnet10-foliar-biomass-20261209]
+    paths:
+      - scripts/analysis/nutnet10_foliar_biomass_paired.py
+      - .github/workflows/nutnet10-foliar-biomass-paired.yml
+permissions:
+  contents: read
+jobs:
+  paired:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.1.3
+      - run: OPENBLAS_NUM_THREADS=1 python scripts/analysis/nutnet10_foliar_biomass_paired.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nutnet10-foliar-biomass-paired-aggregate
+          path: results/nutnet10_foliar_biomass_paired_20261209_v0_1.json
+          if-no-files-found: error

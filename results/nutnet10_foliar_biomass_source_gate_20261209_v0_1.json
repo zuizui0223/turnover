@@ -1,0 +1,217 @@
+{
+  "status": "MANIFEST_VERIFIED",
+  "article_id": 26489773,
+  "version": 1,
+  "doi": "10.6084/m9.figshare.26489773.v1",
+  "title": "Data for Change in functional trait diversity mediates the effects of nutrient addition on grassland stability",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "manifest": [
+    {
+      "id": 48155677,
+      "name": "growing seasons at 10 NutNet sites.csv",
+      "size": 377,
+      "computed_md5": "b0b23c6334ca452cdd3cf04b9ed26356",
+      "supplied_md5": "b0b23c6334ca452cdd3cf04b9ed26356",
+      "downloadUrl": null
+    },
+    {
+      "id": 48155680,
+      "name": "five leaf traits from 10 NutNet sites.csv",
+      "size": 67454,
+      "computed_md5": "d3e6160384edcc533bfa142ab1de05c2",
+      "supplied_md5": "d3e6160384edcc533bfa142ab1de05c2",
+      "downloadUrl": null
+    },
+    {
+      "id": 48155683,
+      "name": "cover and biomass data from 10 NutNet sites.csv",
+      "size": 499400,
+      "computed_md5": "f8fd777d4b39064a4eabce91ac358bb5",
+      "supplied_md5": "f8fd777d4b39064a4eabce91ac358bb5",
+      "downloadUrl": null
+    }
+  ],
+  "files": {
+    "trait": {
+      "status": "BYTES_VERIFIED",
+      "name": "five leaf traits from 10 NutNet sites.csv",
+      "id": 48155680,
+      "bytes": 67454,
+      "md5": "d3e6160384edcc533bfa142ab1de05c2",
+      "sha256": "dced682b868c7a394df1a4a1d91225a919f587fdaff2b517fc5a3dc7452754b8",
+      "audit": {
+        "headers": [
+          "",
+          "site_code",
+          "treatment",
+          "standard_taxon",
+          "TraitName1",
+          "avg.value"
+        ],
+        "n_rows": 892,
+        "expected_columns_missing": [],
+        "site_code": {
+          "n_unique": 10,
+          "counts": {
+            "bnch.us": 81,
+            "bogong.au": 93,
+            "burrawan.au": 65,
+            "cbgb.us": 133,
+            "cowi.ca": 48,
+            "hopl.us": 126,
+            "look.us": 80,
+            "mcla.us": 108,
+            "sgs.us": 59,
+            "sier.us": 99
+          }
+        },
+        "treatment": {
+          "n_unique": 2,
+          "counts": {
+            "Ambient": 342,
+            "Nutrient addition": 550
+          }
+        },
+        "TraitName1": {
+          "n_unique": 5,
+          "counts": {
+            "Leaf C": 183,
+            "Leaf K": 170,
+            "Leaf N": 183,
+            "Leaf P": 170,
+            "SLA": 186
+          }
+        },
+        "n_source_taxa": 102,
+        "candidate_keys": [
+          "site_code",
+          "treatment",
+          "standard_taxon",
+          "TraitName1"
+        ],
+        "duplicate_key_rows": 0
+      }
+    },
+    "community": {
+      "status": "BYTES_VERIFIED",
+      "name": "cover and biomass data from 10 NutNet sites.csv",
+      "id": 48155683,
+      "bytes": 499400,
+      "md5": "f8fd777d4b39064a4eabce91ac358bb5",
+      "sha256": "3caa1c8be702dc987803a07bf737bfcb881e8fc4dc59867470d8ba5eecaf54e6",
+      "audit": {
+        "headers": [
+          "",
+          "site_code",
+          "block",
+          "plot",
+          "trt",
+          "year_trt",
+          "year",
+          "live_mass",
+          "richness",
+          "standard_taxon",
+          "max_cover"
+        ],
+        "n_rows": 7028,
+        "expected_columns_missing": [],
+        "site_code": {
+          "n_unique": 10,
+          "counts": {
+            "bnch.us": 640,
+            "bogong.au": 1484,
+            "burrawan.au": 548,
+            "cbgb.us": 535,
+            "cowi.ca": 300,
+            "hopl.us": 1106,
+            "look.us": 542,
+            "mcla.us": 539,
+            "sgs.us": 640,
+            "sier.us": 694
+          }
+        },
+        "trt": {
+          "n_unique": 2,
+          "counts": {
+            "NPK": 3217,
+            "Control": 3811
+          }
+        },
+        "year_trt": {
+          "n_unique": 15,
+          "counts": {
+            "1": 518,
+            "2": 495,
+            "3": 582,
+            "4": 537,
+            "5": 499,
+            "6": 557,
+            "7": 559,
+            "8": 546,
+            "9": 550,
+            "10": 522,
+            "11": 488,
+            "12": 547,
+            "13": 254,
+            "14": 258,
+            "15": 116
+          }
+        },
+        "year": {
+          "n_unique": 16,
+          "counts": {
+            "2008": 303,
+            "2009": 347,
+            "2010": 570,
+            "2011": 543,
+            "2012": 512,
+            "2013": 568,
+            "2014": 550,
+            "2015": 516,
+            "2016": 580,
+            "2017": 548,
+            "2018": 504,
+            "2019": 579,
+            "2020": 285,
+            "2021": 304,
+            "2022": 220,
+            "2023": 99
+          }
+        },
+        "block": {
+          "n_unique": 3,
+          "counts": {
+            "1": 2419,
+            "2": 2254,
+            "3": 2355
+          }
+        },
+        "n_source_taxa": 338,
+        "candidate_keys": [
+          "site_code",
+          "block",
+          "plot",
+          "trt",
+          "year_trt",
+          "standard_taxon"
+        ],
+        "duplicate_key_rows": 0,
+        "biomass_candidate_headers": [
+          "live_mass"
+        ],
+        "biomass_fields_consistency": {
+          "live_mass": {
+            "plot_year_keys": 773,
+            "keys_multiple_literals": 0
+          }
+        }
+      }
+    }
+  },
+  "effect_status": "NOT_ANALYZED",
+  "schema_admission": "REVIEW_REQUIRED"
+}

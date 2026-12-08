@@ -1,0 +1,24 @@
+name: NutNet10 fixed field foliar and biomass source gate
+on:
+  push:
+    branches: [source/nutnet10-foliar-biomass-20261209]
+    paths:
+      - scripts/source/audit_nutnet10_foliar_biomass.py
+      - .github/workflows/nutnet10-foliar-biomass-source.yml
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/source/audit_nutnet10_foliar_biomass.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nutnet10-foliar-biomass-source-aggregate
+          path: results/nutnet10_foliar_biomass_source_gate_20261209_v0_1.json
+          if-no-files-found: error

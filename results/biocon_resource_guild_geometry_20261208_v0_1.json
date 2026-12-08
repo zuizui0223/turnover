@@ -1,0 +1,4243 @@
+{
+  "status": "BIOCON_RESOURCE_GUILD_GEOMETRY_COMPLETE",
+  "source_support": {
+    "source_csv_md5": "8185b8effca37c8740ad065c53eb75d2",
+    "original_rows": 17808,
+    "original_16_species_plots": 48,
+    "original_August_plot_years": 1152,
+    "source_counts_by_status": {
+      "qualified": 1150,
+      "species_sum_mismatch": 1,
+      "missing_total_or_species_mass": 1
+    },
+    "source_counts_by_treatment": [
+      {
+        "co2": "Camb",
+        "N": "Namb",
+        "qualified": 287,
+        "missing_total_or_species_mass": 1
+      },
+      {
+        "co2": "Camb",
+        "N": "Nenrich",
+        "qualified": 287,
+        "species_sum_mismatch": 1
+      },
+      {
+        "co2": "Cenrich",
+        "N": "Namb",
+        "qualified": 288
+      },
+      {
+        "co2": "Cenrich",
+        "N": "Nenrich",
+        "qualified": 288
+      }
+    ],
+    "original_functional_groups": 4,
+    "species_per_group": 4,
+    "original_sown_composition_fixed": true,
+    "source_continuous_trait_timing_HOLD_unchanged": true,
+    "no_raw_observations_exported": true
+  },
+  "parent_replay_error": 1.4210854715202004e-14,
+  "source_blob": "295d760e6cde3102a8e5b4ef325f6ea7d0a8372f",
+  "source_axis_support": {
+    "I_star": {
+      "n_qualified_species": 16,
+      "full_nonconstant": true,
+      "all_positive": true
+    },
+    "R_star": {
+      "n_qualified_species": 16,
+      "full_nonconstant": true,
+      "all_positive": true
+    }
+  },
+  "n_ring_years": 144,
+  "n_permutations_per_panel": 331776,
+  "results": {
+    "linear": {
+      "full": {
+        "observed": {
+          "I": {
+            "mean": -0.0014245839197763023,
+            "descriptive_ring_95_interval": [
+              -0.007155463040165554,
+              0.003957194508996323
+            ],
+            "positive_rings": 2,
+            "negative_rings": 4
+          },
+          "R": {
+            "mean": -0.07500175334315014,
+            "descriptive_ring_95_interval": [
+              -0.09148856463755622,
+              -0.05632869283333524
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.07357716942337383,
+            "descriptive_ring_95_interval": [
+              -0.08971507818060051,
+              -0.05434835888248432
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "guild_conditioned_reference_expectation": {
+          "I": {
+            "mean": -0.00987075344448247,
+            "descriptive_ring_95_interval": [
+              -0.014752691493903507,
+              -0.00525292775107954
+            ],
+            "positive_rings": 1,
+            "negative_rings": 5
+          },
+          "R": {
+            "mean": -0.058675381892399396,
+            "descriptive_ring_95_interval": [
+              -0.0705834527336577,
+              -0.04776608985205301
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.048804628447916935,
+            "descriptive_ring_95_interval": [
+              -0.0571036617854011,
+              -0.03982525238778292
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "species_placement_residual": {
+          "I": {
+            "mean": 0.008446169524706162,
+            "descriptive_ring_95_interval": [
+              0.006226503624963474,
+              0.010362449377746464
+            ],
+            "positive_rings": 5,
+            "negative_rings": 1
+          },
+          "R": {
+            "mean": -0.016326371450750738,
+            "descriptive_ring_95_interval": [
+              -0.02446510535343024,
+              -0.008030520799261009
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.024772540975456902,
+            "descriptive_ring_95_interval": [
+              -0.03404261463390769,
+              -0.014219006964994105
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "pair_contributions": [
+          {
+            "pair": "C3__C3",
+            "observed": {
+              "I": {
+                "mean": 0.015571302260646151,
+                "descriptive_ring_95_interval": [
+                  0.012903393348607097,
+                  0.01848656892894845
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.00170567777683627,
+                "descriptive_ring_95_interval": [
+                  0.0013959205290015471,
+                  0.002050253783361157
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.013865624483809883,
+                "descriptive_ring_95_interval": [
+                  -0.01643631514558734,
+                  -0.01150747281960555
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.012685575852334062,
+                "descriptive_ring_95_interval": [
+                  0.010703446198934756,
+                  0.014960268722489858
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0010285677906802812,
+                "descriptive_ring_95_interval": [
+                  0.0008678533901539797,
+                  0.0012130037080692311
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.011657008061653778,
+                "descriptive_ring_95_interval": [
+                  -0.013747265014420626,
+                  -0.009835592808780774
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0028857264083120907,
+                "descriptive_ring_95_interval": [
+                  0.0020936913047660925,
+                  0.0036777615118580896
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0006771099861559889,
+                "descriptive_ring_95_interval": [
+                  0.0005253773004412134,
+                  0.0008536265024261156
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.002208616422156104,
+                "descriptive_ring_95_interval": [
+                  -0.0028489188399873277,
+                  -0.0015683140043248806
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C3__C4",
+            "observed": {
+              "I": {
+                "mean": 0.011733482934951267,
+                "descriptive_ring_95_interval": [
+                  0.004563018251506739,
+                  0.019908604093253787
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0007764340821977701,
+                "descriptive_ring_95_interval": [
+                  0.0004216406072976435,
+                  0.0011048494087161744
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.010957048852753499,
+                "descriptive_ring_95_interval": [
+                  -0.01907402460006715,
+                  -0.00404472582382299
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.007945040817701407,
+                "descriptive_ring_95_interval": [
+                  0.00395422437820327,
+                  0.01197881061907512
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0017365543036693867,
+                "descriptive_ring_95_interval": [
+                  0.00086427817291314,
+                  0.0026182187871268445
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.0062084865140320175,
+                "descriptive_ring_95_interval": [
+                  -0.009360591831948272,
+                  -0.0030899462052901283
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.003788442117249862,
+                "descriptive_ring_95_interval": [
+                  0.00043122030006479653,
+                  0.007907240034097682
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R": {
+                "mean": -0.0009601202214716166,
+                "descriptive_ring_95_interval": [
+                  -0.0016970649443671854,
+                  -0.00035606321604246907
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.004748562338721478,
+                "descriptive_ring_95_interval": [
+                  -0.009711339182107457,
+                  -0.0008691380566548928
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            }
+          },
+          {
+            "pair": "C3__legume",
+            "observed": {
+              "I": {
+                "mean": -0.005207814293490837,
+                "descriptive_ring_95_interval": [
+                  -0.012408435433402608,
+                  0.0019928068464209322
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R": {
+                "mean": -0.0023285927103202163,
+                "descriptive_ring_95_interval": [
+                  -0.015766735732731886,
+                  0.011109550312091454
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": 0.002879221583170623,
+                "descriptive_ring_95_interval": [
+                  -0.003927564133843911,
+                  0.009686007300185154
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.0028965809147450364,
+                "descriptive_ring_95_interval": [
+                  -0.005245022360743286,
+                  -0.00017842982123037978
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R": {
+                "mean": -0.006880154406996487,
+                "descriptive_ring_95_interval": [
+                  -0.012458330967508795,
+                  -0.00042381854918278753
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": -0.003983573492251448,
+                "descriptive_ring_95_interval": [
+                  -0.007213308606765504,
+                  -0.000245388727952407
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.002311233378745802,
+                "descriptive_ring_95_interval": [
+                  -0.0074327991200843335,
+                  0.0028103323625927293
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R": {
+                "mean": 0.0045515616966762705,
+                "descriptive_ring_95_interval": [
+                  -0.0033084047652230915,
+                  0.012411528158575633
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": 0.00686279507542207,
+                "descriptive_ring_95_interval": [
+                  0.00266196670778772,
+                  0.010439845677922548
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              }
+            }
+          },
+          {
+            "pair": "C3__forb",
+            "observed": {
+              "I": {
+                "mean": 0.004505719545454309,
+                "descriptive_ring_95_interval": [
+                  0.001370503660732858,
+                  0.00810402104232823
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.002685835429562883,
+                "descriptive_ring_95_interval": [
+                  0.00116917862005781,
+                  0.004202492239067956
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.0018198841158914264,
+                "descriptive_ring_95_interval": [
+                  -0.0039013710171580053,
+                  -0.00020132504067504778
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.009269127853364053,
+                "descriptive_ring_95_interval": [
+                  0.005032561373392351,
+                  0.013505694333335757
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.003389054235053446,
+                "descriptive_ring_95_interval": [
+                  0.0018400461947961715,
+                  0.00493806227531072
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.005880073618310606,
+                "descriptive_ring_95_interval": [
+                  -0.008567632058025035,
+                  -0.0031925151785961777
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.004763408307909745,
+                "descriptive_ring_95_interval": [
+                  -0.00694409945892477,
+                  -0.002582717156894721
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.000703218805490563,
+                "descriptive_ring_95_interval": [
+                  -0.0016399660091320062,
+                  0.0002117824458906298
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.00406018950241918,
+                "descriptive_ring_95_interval": [
+                  0.002509915990748761,
+                  0.005771506977322644
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            }
+          },
+          {
+            "pair": "C4__C4",
+            "observed": {
+              "I": {
+                "mean": -0.0016087708408344845,
+                "descriptive_ring_95_interval": [
+                  -0.0023255153474135474,
+                  -0.0009255033877071672
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.00034732118808802247,
+                "descriptive_ring_95_interval": [
+                  -0.0005846418941690446,
+                  -0.00011429295715322258
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.001261449652746462,
+                "descriptive_ring_95_interval": [
+                  0.000783782139647256,
+                  0.001749438336749031
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.0019261620019966133,
+                "descriptive_ring_95_interval": [
+                  -0.0028798853744983334,
+                  -0.0013626057117606155
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0005488239453234452,
+                "descriptive_ring_95_interval": [
+                  -0.0008205696362367769,
+                  -0.00038824908905561376
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.0013773380566731684,
+                "descriptive_ring_95_interval": [
+                  0.0009743566227050023,
+                  0.002059315738261557
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0003173911611621288,
+                "descriptive_ring_95_interval": [
+                  -0.0001228690855434989,
+                  0.0008682699010702133
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R": {
+                "mean": 0.0002015027572354226,
+                "descriptive_ring_95_interval": [
+                  0.00004573522378098081,
+                  0.00038172929873085806
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.00011588840392670647,
+                "descriptive_ring_95_interval": [
+                  -0.0005269508969524017,
+                  0.0002521787481280457
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            }
+          },
+          {
+            "pair": "C4__legume",
+            "observed": {
+              "I": {
+                "mean": -0.01854861567686227,
+                "descriptive_ring_95_interval": [
+                  -0.02189144825354654,
+                  -0.01665990054594974
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.05245494093526153,
+                "descriptive_ring_95_interval": [
+                  -0.06104187133835582,
+                  -0.044619868489335274
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.03390632525839927,
+                "descriptive_ring_95_interval": [
+                  -0.040700210936307935,
+                  -0.027694833897951673
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.020757167282718585,
+                "descriptive_ring_95_interval": [
+                  -0.024769097913550645,
+                  -0.017518760793401682
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.04193515651857957,
+                "descriptive_ring_95_interval": [
+                  -0.0500403539501046,
+                  -0.035392689468494616
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.021177989235861006,
+                "descriptive_ring_95_interval": [
+                  -0.02527125603655398,
+                  -0.017873928675092937
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.002208551605856314,
+                "descriptive_ring_95_interval": [
+                  0.0005990584724801351,
+                  0.003920285287887017
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": -0.010519784416681957,
+                "descriptive_ring_95_interval": [
+                  -0.01317942479356583,
+                  -0.00799231591279325
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.012728336022538264,
+                "descriptive_ring_95_interval": [
+                  -0.01677250742353138,
+                  -0.009065666956366533
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C4__forb",
+            "observed": {
+              "I": {
+                "mean": 0.007859059250159136,
+                "descriptive_ring_95_interval": [
+                  0.003399119612924685,
+                  0.01219377808711674
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R": {
+                "mean": 0.002129348128997614,
+                "descriptive_ring_95_interval": [
+                  0.0007762049473956701,
+                  0.0033773768699315314
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": -0.00572971112116152,
+                "descriptive_ring_95_interval": [
+                  -0.008816401217185207,
+                  -0.002622914665529014
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.001310486226987259,
+                "descriptive_ring_95_interval": [
+                  -0.0010475559228141208,
+                  0.003844105759244508
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.00040943814070635697,
+                "descriptive_ring_95_interval": [
+                  -0.00032729023814999267,
+                  0.001201022553561696
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.0009010480862809018,
+                "descriptive_ring_95_interval": [
+                  -0.0026430832056828103,
+                  0.0007202656846641271
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.006548573023171876,
+                "descriptive_ring_95_interval": [
+                  0.0037233666992784165,
+                  0.009373779347065337
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.0017199099882912567,
+                "descriptive_ring_95_interval": [
+                  0.0010010108066249752,
+                  0.002438809169957538
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.00482866303488062,
+                "descriptive_ring_95_interval": [
+                  -0.006934970177107798,
+                  -0.002722355892653441
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            }
+          },
+          {
+            "pair": "legume__legume",
+            "observed": {
+              "I": {
+                "mean": -0.011784083178172422,
+                "descriptive_ring_95_interval": [
+                  -0.01682103443866053,
+                  -0.007717020699277475
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0137019274283089,
+                "descriptive_ring_95_interval": [
+                  -0.01857035085588219,
+                  -0.009368288449901375
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.001917844250136477,
+                "descriptive_ring_95_interval": [
+                  -0.002771689915414717,
+                  -0.001160589128887976
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.008761614037343893,
+                "descriptive_ring_95_interval": [
+                  -0.011850150201974016,
+                  -0.006006709564178928
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.008422270678017834,
+                "descriptive_ring_95_interval": [
+                  -0.011391185705145383,
+                  -0.005774065556657415
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.00033934335932605636,
+                "descriptive_ring_95_interval": [
+                  0.00023264400752151336,
+                  0.0004589644968286308
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.003022469140828529,
+                "descriptive_ring_95_interval": [
+                  -0.004873810205741248,
+                  -0.0014161724224440878
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.005279656750291063,
+                "descriptive_ring_95_interval": [
+                  -0.007241524155630332,
+                  -0.0035942228932439617
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0022571876094625337,
+                "descriptive_ring_95_interval": [
+                  -0.003047526306565315,
+                  -0.001466848912359752
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "legume__forb",
+            "observed": {
+              "I": {
+                "mean": -0.0039853880685322965,
+                "descriptive_ring_95_interval": [
+                  -0.006239611816424725,
+                  -0.0024315484503702823
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.013488474289641263,
+                "descriptive_ring_95_interval": [
+                  -0.019499864536063068,
+                  -0.007724374395506056
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.009503086221108967,
+                "descriptive_ring_95_interval": [
+                  -0.014167100840765669,
+                  -0.00507722100874008
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.006754199189217438,
+                "descriptive_ring_95_interval": [
+                  -0.010349869996643972,
+                  -0.003853982853428415
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.007458901861619791,
+                "descriptive_ring_95_interval": [
+                  -0.0114297287395273,
+                  -0.004256090037436195
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0007047026724023531,
+                "descriptive_ring_95_interval": [
+                  -0.0010798587428833286,
+                  -0.00040210718400777935
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0027688111206851406,
+                "descriptive_ring_95_interval": [
+                  0.0009346154525527333,
+                  0.004795621892397555
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": -0.00602957242802147,
+                "descriptive_ring_95_interval": [
+                  -0.008588004046356922,
+                  -0.003473997261302178
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.008798383548706613,
+                "descriptive_ring_95_interval": [
+                  -0.013259212108641111,
+                  -0.004676027026472191
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "forb__forb",
+            "observed": {
+              "I": {
+                "mean": 0.00004052414690514209,
+                "descriptive_ring_95_interval": [
+                  -0.0000025607477744939563,
+                  0.00008903745025863716
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.00002220779087525991,
+                "descriptive_ring_95_interval": [
+                  0.000004759253487162473,
+                  0.000041925254281630104
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": -0.00001831635602988219,
+                "descriptive_ring_95_interval": [
+                  -0.000050236762551957076,
+                  0.000015170730457199791
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.000014739231152316198,
+                "descriptive_ring_95_interval": [
+                  -0.0000011283014872369052,
+                  0.00004333608671294565
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000006311048028264903,
+                "descriptive_ring_95_interval": [
+                  -4.831164395705831e-7,
+                  0.000018555657467891322
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.000008428183124051294,
+                "descriptive_ring_95_interval": [
+                  -0.000024780429245054323,
+                  6.45185047666324e-7
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.000025784915752825898,
+                "descriptive_ring_95_interval": [
+                  -0.00000407272995474074,
+                  0.000047252774123402595
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000015896742846995012,
+                "descriptive_ring_95_interval": [
+                  0.000004979367112439447,
+                  0.00002917664875061844
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.000009888172905830888,
+                "descriptive_ring_95_interval": [
+                  -0.00003435835221390802,
+                  0.00001586396242903449
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            }
+          }
+        ],
+        "exact_reference": {
+          "I": {
+            "observed": -0.0014245839197763019,
+            "exact_reference_mean": -0.009870753444482462,
+            "range": [
+              -0.04133815768122878,
+              0.02877463949991639
+            ],
+            "central_95_reference_interval": [
+              -0.029372552570704962,
+              0.012178593051479444
+            ],
+            "median": -0.010267121671753088,
+            "n_at_or_below_observed": 265164,
+            "fraction_at_or_below_observed": 0.7992259837962963,
+            "n_negative": 276814,
+            "n": 331776
+          },
+          "R": {
+            "observed": -0.07500175334315014,
+            "exact_reference_mean": -0.05867538189239938,
+            "range": [
+              -0.0875362856874432,
+              -0.02768962542334495
+            ],
+            "central_95_reference_interval": [
+              -0.08364233640743213,
+              -0.03469399105871454
+            ],
+            "median": -0.0581259096816272,
+            "n_at_or_below_observed": 69305,
+            "fraction_at_or_below_observed": 0.20889093846450618,
+            "n_negative": 331776,
+            "n": 331776
+          },
+          "R_minus_I": {
+            "observed": -0.07357716942337383,
+            "exact_reference_mean": -0.048804628447916935,
+            "range": [
+              -0.11121817894257031,
+              0.0007760806857653738
+            ],
+            "central_95_reference_interval": [
+              -0.0871132116082426,
+              -0.01948428278053481
+            ],
+            "median": -0.04696194488901771,
+            "n_at_or_below_observed": 31566,
+            "fraction_at_or_below_observed": 0.09514250578703703,
+            "n_negative": 331771,
+            "n": 331776
+          }
+        }
+      },
+      "complete_46_plot": {
+        "observed": {
+          "I": {
+            "mean": -0.0019420954627506525,
+            "descriptive_ring_95_interval": [
+              -0.007672974583139904,
+              0.0024864126660485283
+            ],
+            "positive_rings": 2,
+            "negative_rings": 4
+          },
+          "R": {
+            "mean": -0.0764413928898703,
+            "descriptive_ring_95_interval": [
+              -0.0923742468959612,
+              -0.058322289668370594
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.07449929742711965,
+            "descriptive_ring_95_interval": [
+              -0.08964759775581096,
+              -0.05731718416809038
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "guild_conditioned_reference_expectation": {
+          "I": {
+            "mean": -0.01060023211617861,
+            "descriptive_ring_95_interval": [
+              -0.015482170165599647,
+              -0.006305263541758697
+            ],
+            "positive_rings": 1,
+            "negative_rings": 5
+          },
+          "R": {
+            "mean": -0.059344296319216915,
+            "descriptive_ring_95_interval": [
+              -0.0705834527336577,
+              -0.04845326293288078
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.04874406420303831,
+            "descriptive_ring_95_interval": [
+              -0.057141485124825815,
+              -0.03966630055860095
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "species_placement_residual": {
+          "I": {
+            "mean": 0.008658136653427953,
+            "descriptive_ring_95_interval": [
+              0.0076344844287334155,
+              0.009681788878122492
+            ],
+            "positive_rings": 6,
+            "negative_rings": 0
+          },
+          "R": {
+            "mean": -0.01709709657065338,
+            "descriptive_ring_95_interval": [
+              -0.02493515832462568,
+              -0.00925903481668109
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.025755233224081336,
+            "descriptive_ring_95_interval": [
+              -0.03383200710547916,
+              -0.017482995003510214
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "pair_contributions": [
+          {
+            "pair": "C3__C3",
+            "observed": {
+              "I": {
+                "mean": 0.014843624137897464,
+                "descriptive_ring_95_interval": [
+                  0.012451963435675464,
+                  0.01791862645353611
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0016243551313079342,
+                "descriptive_ring_95_interval": [
+                  0.0013291284066324846,
+                  0.001987660197150615
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.013219269006589528,
+                "descriptive_ring_95_interval": [
+                  -0.0159309662563855,
+                  -0.01112283502904298
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.012125102033981502,
+                "descriptive_ring_95_interval": [
+                  0.01017037301134238,
+                  0.014428810487055778
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0009831236323868317,
+                "descriptive_ring_95_interval": [
+                  0.0008246309210114455,
+                  0.0011699121819593859
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.01114197840159467,
+                "descriptive_ring_95_interval": [
+                  -0.01325889830509639,
+                  -0.009345742090330933
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0027185221039159597,
+                "descriptive_ring_95_interval": [
+                  0.0021026800840043118,
+                  0.00341813857020985
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0006412314989211028,
+                "descriptive_ring_95_interval": [
+                  0.0005003334917784538,
+                  0.0008136986575243083
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.002077290604994859,
+                "descriptive_ring_95_interval": [
+                  -0.002670764445723793,
+                  -0.0015716405683150877
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C3__C4",
+            "observed": {
+              "I": {
+                "mean": 0.013017626539564548,
+                "descriptive_ring_95_interval": [
+                  0.007861442897887967,
+                  0.019980038599926357
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0008184834947573301,
+                "descriptive_ring_95_interval": [
+                  0.0005369773229980618,
+                  0.0010999896665165984
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.012199143044807218,
+                "descriptive_ring_95_interval": [
+                  -0.01916003833333845,
+                  -0.007157278621494036
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.00861780597723439,
+                "descriptive_ring_95_interval": [
+                  0.0054972195874126275,
+                  0.012058018039729586
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0018836011546487907,
+                "descriptive_ring_95_interval": [
+                  0.001201531943230328,
+                  0.002635531220174842
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.0067342048225855974,
+                "descriptive_ring_95_interval": [
+                  -0.009422486819554739,
+                  -0.004295687644182297
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.004399820562330158,
+                "descriptive_ring_95_interval": [
+                  0.001659159132879986,
+                  0.007899467120115786
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": -0.001065117659891461,
+                "descriptive_ring_95_interval": [
+                  -0.0017289566040139114,
+                  -0.0005818010168224268
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0054649382222216195,
+                "descriptive_ring_95_interval": [
+                  -0.009735457927772287,
+                  -0.002295596727973387
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C3__legume",
+            "observed": {
+              "I": {
+                "mean": -0.0053566766695141805,
+                "descriptive_ring_95_interval": [
+                  -0.012107175853207537,
+                  0.0013938225141791746
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R": {
+                "mean": -0.0030622931007938444,
+                "descriptive_ring_95_interval": [
+                  -0.014802030604537409,
+                  0.00867744440294972
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": 0.0022943835687203357,
+                "descriptive_ring_95_interval": [
+                  -0.0035653781660395763,
+                  0.008021760462965155
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.0030193646964896646,
+                "descriptive_ring_95_interval": [
+                  -0.005064990541692088,
+                  -0.0006266596463782344
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R": {
+                "mean": -0.007171798729023775,
+                "descriptive_ring_95_interval": [
+                  -0.012030707245022962,
+                  -0.001488484269770719
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": -0.004152434032534107,
+                "descriptive_ring_95_interval": [
+                  -0.006965716703330868,
+                  -0.0008618246233924853
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.0023373119730245168,
+                "descriptive_ring_95_interval": [
+                  -0.0072215554494148605,
+                  0.002761303896486272
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R": {
+                "mean": 0.00410950562822993,
+                "descriptive_ring_95_interval": [
+                  -0.002771323359514447,
+                  0.010990334615974309
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": 0.006446817601254446,
+                "descriptive_ring_95_interval": [
+                  0.0028338578043422677,
+                  0.009746283833924655
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            }
+          },
+          {
+            "pair": "C3__forb",
+            "observed": {
+              "I": {
+                "mean": 0.00424687258596244,
+                "descriptive_ring_95_interval": [
+                  0.0009130662797751095,
+                  0.007845174082836363
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.0025894176405435944,
+                "descriptive_ring_95_interval": [
+                  0.0010181896699023069,
+                  0.0041606456111848815
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.0016574549454188457,
+                "descriptive_ring_95_interval": [
+                  -0.0037205319365425094,
+                  0.00010512339012719768
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.008898221786331989,
+                "descriptive_ring_95_interval": [
+                  0.00458396220856316,
+                  0.013212481364100815
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0032534405293016336,
+                "descriptive_ring_95_interval": [
+                  0.0016760257040383452,
+                  0.004830855354564922
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.0056447812570303525,
+                "descriptive_ring_95_interval": [
+                  -0.00838162600953589,
+                  -0.0029079365045248133
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.004651349200369549,
+                "descriptive_ring_95_interval": [
+                  -0.007064996782593525,
+                  -0.0022377016181455724
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0006640228887580392,
+                "descriptive_ring_95_interval": [
+                  -0.0016024428142590826,
+                  0.00023686699292361265
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.003987326311611506,
+                "descriptive_ring_95_interval": [
+                  0.002269456661594861,
+                  0.005705195961628153
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            }
+          },
+          {
+            "pair": "C4__C4",
+            "observed": {
+              "I": {
+                "mean": -0.00164359036479973,
+                "descriptive_ring_95_interval": [
+                  -0.0023733663489076736,
+                  -0.0009138143806917865
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0003667645257647483,
+                "descriptive_ring_95_interval": [
+                  -0.0006226040808249055,
+                  -0.00011092497070459118
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.0012768258390349818,
+                "descriptive_ring_95_interval": [
+                  0.0008026737944678741,
+                  0.0017600089710028998
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.0019590894586222177,
+                "descriptive_ring_95_interval": [
+                  -0.0029023986719668533,
+                  -0.001363567034706754
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0005582060100905823,
+                "descriptive_ring_95_interval": [
+                  -0.0008269843805449428,
+                  -0.00038852300010332554
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.0014008834485316356,
+                "descriptive_ring_95_interval": [
+                  0.0009750440346034291,
+                  0.002075414291421911
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.00031549909382248744,
+                "descriptive_ring_95_interval": [
+                  -0.00013147867671274804,
+                  0.0008673000802773268
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R": {
+                "mean": 0.00019144148432583395,
+                "descriptive_ring_95_interval": [
+                  0.000011314367919062938,
+                  0.00038172929873085806
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": -0.0001240576094966538,
+                "descriptive_ring_95_interval": [
+                  -0.0005269508969524017,
+                  0.00023925344776706684
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            }
+          },
+          {
+            "pair": "C4__legume",
+            "observed": {
+              "I": {
+                "mean": -0.018758704316847886,
+                "descriptive_ring_95_interval": [
+                  -0.02189144825354654,
+                  -0.01666271909731714
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.05272852407665244,
+                "descriptive_ring_95_interval": [
+                  -0.06157855056823513,
+                  -0.044130189263082584
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.03396981975980457,
+                "descriptive_ring_95_interval": [
+                  -0.040893324671563425,
+                  -0.02762870916550679
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.020881649438737996,
+                "descriptive_ring_95_interval": [
+                  -0.024769097913550645,
+                  -0.01736840551035164
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0421866445287374,
+                "descriptive_ring_95_interval": [
+                  -0.0500403539501046,
+                  -0.03508893066353724
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.02130499508999943,
+                "descriptive_ring_95_interval": [
+                  -0.02527125603655398,
+                  -0.01772052515318561
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0021229451218901085,
+                "descriptive_ring_95_interval": [
+                  0.0005362227733275722,
+                  0.003844779377538108
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": -0.010541879547915042,
+                "descriptive_ring_95_interval": [
+                  -0.013202568336297998,
+                  -0.007974971502812345
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.012664824669805145,
+                "descriptive_ring_95_interval": [
+                  -0.016755838667131033,
+                  -0.009032329443565839
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C4__forb",
+            "observed": {
+              "I": {
+                "mean": 0.007489304735378875,
+                "descriptive_ring_95_interval": [
+                  0.0027484689804168345,
+                  0.012230140490340914
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R": {
+                "mean": 0.002002459014714197,
+                "descriptive_ring_95_interval": [
+                  0.0006207793831832871,
+                  0.0033841386462451074
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": -0.005486845720664677,
+                "descriptive_ring_95_interval": [
+                  -0.008846001844095806,
+                  -0.002127689597233547
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.0011379395549516655,
+                "descriptive_ring_95_interval": [
+                  -0.0014636768780779948,
+                  0.0037395559879813264
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.00035552899833731644,
+                "descriptive_ring_95_interval": [
+                  -0.0004572998381927792,
+                  0.0011683578348674123
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.0007824105566143487,
+                "descriptive_ring_95_interval": [
+                  -0.002571198153113913,
+                  0.0010063770398852148
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.00635136518042721,
+                "descriptive_ring_95_interval": [
+                  0.0033281024161612525,
+                  0.009374627944693167
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.0016469300163768805,
+                "descriptive_ring_95_interval": [
+                  0.0008593847441349998,
+                  0.002434475288618762
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.004704435164050329,
+                "descriptive_ring_95_interval": [
+                  -0.0069401526560744055,
+                  -0.002468717672026253
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            }
+          },
+          {
+            "pair": "legume__legume",
+            "observed": {
+              "I": {
+                "mean": -0.011658688407056727,
+                "descriptive_ring_95_interval": [
+                  -0.016254028430831808,
+                  -0.007879345835103331
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.01359952508279455,
+                "descriptive_ring_95_interval": [
+                  -0.018473330315899966,
+                  -0.009596964579569328
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0019408366757378232,
+                "descriptive_ring_95_interval": [
+                  -0.00278582282428048,
+                  -0.0012167570514103698
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.00869526690187439,
+                "descriptive_ring_95_interval": [
+                  -0.011922384374850537,
+                  -0.0061511779099319725
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.008358493212900841,
+                "descriptive_ring_95_interval": [
+                  -0.011460622198647125,
+                  -0.0059129385436609005
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.00033677368897354825,
+                "descriptive_ring_95_interval": [
+                  0.000238239366271073,
+                  0.00046176217620341064
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.002963421505182336,
+                "descriptive_ring_95_interval": [
+                  -0.004814762570095055,
+                  -0.0014251008174804936
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.005241031869893709,
+                "descriptive_ring_95_interval": [
+                  -0.007012708117252842,
+                  -0.0036840260359084272
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0022776103647113716,
+                "descriptive_ring_95_interval": [
+                  -0.003077008061101944,
+                  -0.0015232448439044175
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "legume__forb",
+            "observed": {
+              "I": {
+                "mean": -0.0041611023001432755,
+                "descriptive_ring_95_interval": [
+                  -0.006750164752391044,
+                  -0.002136583454944582
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.013740685567429368,
+                "descriptive_ring_95_interval": [
+                  -0.019774814327361338,
+                  -0.008182858610813647
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.009579583267286093,
+                "descriptive_ring_95_interval": [
+                  -0.014167100840765669,
+                  -0.005107580844070963
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.006837151322156669,
+                "descriptive_ring_95_interval": [
+                  -0.010432822129583203,
+                  -0.0039449915880429
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.007550508845878344,
+                "descriptive_ring_95_interval": [
+                  -0.011521335723785855,
+                  -0.004356594212842117
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0007133575237216735,
+                "descriptive_ring_95_interval": [
+                  -0.001088513594202649,
+                  -0.00041160262479921606
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0026760490220133944,
+                "descriptive_ring_95_interval": [
+                  0.0007265943675487381,
+                  0.004795621892397554
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": -0.006190176721551023,
+                "descriptive_ring_95_interval": [
+                  -0.008873801859289699,
+                  -0.0036334162628785575
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.008866225743564419,
+                "descriptive_ring_95_interval": [
+                  -0.013259212108641111,
+                  -0.00474459496413562
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "forb__forb",
+            "observed": {
+              "I": {
+                "mean": 0.000039238596807817595,
+                "descriptive_ring_95_interval": [
+                  -0.000003923208694733968,
+                  0.00008782881098422819
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.00002168418224160807,
+                "descriptive_ring_95_interval": [
+                  0.0000037501176123368026,
+                  0.00004140164564797826
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": -0.000017554414566209542,
+                "descriptive_ring_95_interval": [
+                  -0.00004927911786933825,
+                  0.00001593267192087244
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.000013220349202781422,
+                "descriptive_ring_95_interval": [
+                  -0.00000359262352387543,
+                  0.000042044518723393374
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000005660692739463272,
+                "descriptive_ring_95_interval": [
+                  -0.0000015382905235928222,
+                  0.00001800263353268063
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.000007559656463318149,
+                "descriptive_ring_95_interval": [
+                  -0.00002404188519071274,
+                  0.000002054333000282607
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.000026018247605036186,
+                "descriptive_ring_95_interval": [
+                  -0.0000035443107007732614,
+                  0.000047750315602596623
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.0000160234895021448,
+                "descriptive_ring_95_interval": [
+                  0.000005025405321636016,
+                  0.00002917664875061844
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.000009994758102891387,
+                "descriptive_ring_95_interval": [
+                  -0.00003480985548390548,
+                  0.00001575737723197399
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            }
+          }
+        ],
+        "exact_reference": {
+          "I": {
+            "observed": -0.0019420954627506531,
+            "exact_reference_mean": -0.010600232116178604,
+            "range": [
+              -0.04150096105110091,
+              0.02759178632244774
+            ],
+            "central_95_reference_interval": [
+              -0.029503402199425183,
+              0.01096957667828165
+            ],
+            "median": -0.011003087803116013,
+            "n_at_or_below_observed": 268920,
+            "fraction_at_or_below_observed": 0.810546875,
+            "n_negative": 284024,
+            "n": 331776
+          },
+          "R": {
+            "observed": -0.07644139288987031,
+            "exact_reference_mean": -0.059344296319216935,
+            "range": [
+              -0.08858782263360024,
+              -0.02825546156968702
+            ],
+            "central_95_reference_interval": [
+              -0.08481370992435996,
+              -0.03523581663205234
+            ],
+            "median": -0.05853745065054205,
+            "n_at_or_below_observed": 68730,
+            "fraction_at_or_below_observed": 0.20715784143518517,
+            "n_negative": 331776,
+            "n": 331776
+          },
+          "R_minus_I": {
+            "observed": -0.07449929742711964,
+            "exact_reference_mean": -0.04874406420303831,
+            "range": [
+              -0.11098710868217458,
+              -0.0010044330652604918
+            ],
+            "central_95_reference_interval": [
+              -0.08716312847538703,
+              -0.019922877917928954
+            ],
+            "median": -0.04667800862579678,
+            "n_at_or_below_observed": 29780,
+            "fraction_at_or_below_observed": 0.08975935570987655,
+            "n_negative": 331776,
+            "n": 331776
+          }
+        }
+      }
+    },
+    "log": {
+      "full": {
+        "observed": {
+          "I": {
+            "mean": -0.00573894570008114,
+            "descriptive_ring_95_interval": [
+              -0.012560230495091805,
+              0.0010823390949295237
+            ],
+            "positive_rings": 2,
+            "negative_rings": 4
+          },
+          "R": {
+            "mean": -0.05399050262392402,
+            "descriptive_ring_95_interval": [
+              -0.06575213388534575,
+              -0.04028775923346244
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.048251556923842885,
+            "descriptive_ring_95_interval": [
+              -0.061194804199653945,
+              -0.03295731546345959
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "guild_conditioned_reference_expectation": {
+          "I": {
+            "mean": -0.013065236800317246,
+            "descriptive_ring_95_interval": [
+              -0.01790164568674519,
+              -0.008228827913889304
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R": {
+            "mean": -0.05146051031783825,
+            "descriptive_ring_95_interval": [
+              -0.0619693802340183,
+              -0.04155543969542731
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.03839527351752103,
+            "descriptive_ring_95_interval": [
+              -0.046336303895952405,
+              -0.029975024610410933
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "species_placement_residual": {
+          "I": {
+            "mean": 0.007326291100236105,
+            "descriptive_ring_95_interval": [
+              0.0046582156622257,
+              0.010191697821764673
+            ],
+            "positive_rings": 5,
+            "negative_rings": 1
+          },
+          "R": {
+            "mean": -0.002529992306085761,
+            "descriptive_ring_95_interval": [
+              -0.007887764611475591,
+              0.0028384016124110476
+            ],
+            "positive_rings": 2,
+            "negative_rings": 4
+          },
+          "R_minus_I": {
+            "mean": -0.00985628340632185,
+            "descriptive_ring_95_interval": [
+              -0.018819509298742147,
+              -0.001926962443379675
+            ],
+            "positive_rings": 1,
+            "negative_rings": 5
+          }
+        },
+        "pair_contributions": [
+          {
+            "pair": "C3__C3",
+            "observed": {
+              "I": {
+                "mean": 0.014688283500097052,
+                "descriptive_ring_95_interval": [
+                  0.012174216513108169,
+                  0.017434725602493
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0032345374187122754,
+                "descriptive_ring_95_interval": [
+                  0.002646387515821905,
+                  0.0038882160506749377
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.01145374608138478,
+                "descriptive_ring_95_interval": [
+                  -0.013546509551818103,
+                  -0.009527828997286264
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.011975885087389546,
+                "descriptive_ring_95_interval": [
+                  0.010104645087429295,
+                  0.014123320942032117
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.001953226807338837,
+                "descriptive_ring_95_interval": [
+                  0.0016480338212491734,
+                  0.0023034664136578004
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.010022658280050707,
+                "descriptive_ring_95_interval": [
+                  -0.011819854528374314,
+                  -0.00845661126618012
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0027123984127075105,
+                "descriptive_ring_95_interval": [
+                  0.0019702019058021247,
+                  0.0034545949196128963
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0012813106113734381,
+                "descriptive_ring_95_interval": [
+                  0.000993575168631269,
+                  0.0016161692796763999
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.001431087801334073,
+                "descriptive_ring_95_interval": [
+                  -0.0018957377117466612,
+                  -0.0009664378909214855
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C3__C4",
+            "observed": {
+              "I": {
+                "mean": 0.015054067626034872,
+                "descriptive_ring_95_interval": [
+                  0.006552479110329808,
+                  0.024625576901388575
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0013856263788025666,
+                "descriptive_ring_95_interval": [
+                  0.0006399332456170953,
+                  0.0021313195119880383
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.013668441247232306,
+                "descriptive_ring_95_interval": [
+                  -0.023303684449186204,
+                  -0.005541311398144595
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.00861919010961415,
+                "descriptive_ring_95_interval": [
+                  0.004289746576993063,
+                  0.012995231664869404
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.004492358988922839,
+                "descriptive_ring_95_interval": [
+                  0.002235834382381254,
+                  0.006773170685455992
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.004126831120691312,
+                "descriptive_ring_95_interval": [
+                  -0.006222060979413415,
+                  -0.00205391219461181
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.006434877516420722,
+                "descriptive_ring_95_interval": [
+                  0.001969995969385106,
+                  0.01203851993161925
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": -0.0031067326101202725,
+                "descriptive_ring_95_interval": [
+                  -0.0052273157250310245,
+                  -0.0013294656735416274
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.009541610126540992,
+                "descriptive_ring_95_interval": [
+                  -0.017287362915591808,
+                  -0.0034383327541646583
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C3__legume",
+            "observed": {
+              "I": {
+                "mean": -0.004692193424908256,
+                "descriptive_ring_95_interval": [
+                  -0.01240346504621202,
+                  0.0030190781963955055
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R": {
+                "mean": -0.0033104721160484647,
+                "descriptive_ring_95_interval": [
+                  -0.012078806800240623,
+                  0.005590184985834115
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R_minus_I": {
+                "mean": 0.0013817213088597926,
+                "descriptive_ring_95_interval": [
+                  -0.002486721768140648,
+                  0.0041768809287743135
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.002932237793393169,
+                "descriptive_ring_95_interval": [
+                  -0.005309588527312891,
+                  -0.0001806262903331181
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R": {
+                "mean": -0.00630959056170929,
+                "descriptive_ring_95_interval": [
+                  -0.011425174907020687,
+                  -0.0003886717302567664
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": -0.003377352768316118,
+                "descriptive_ring_95_interval": [
+                  -0.006115586379707792,
+                  -0.0002080454399236477
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.001759955631515088,
+                "descriptive_ring_95_interval": [
+                  -0.007366578705553545,
+                  0.0038518978988024252
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.002999118445660825,
+                "descriptive_ring_95_interval": [
+                  -0.0006536318932199384,
+                  0.006651868784541586
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": 0.004759074077175911,
+                "descriptive_ring_95_interval": [
+                  0.0017255572212633717,
+                  0.00779259093308845
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              }
+            }
+          },
+          {
+            "pair": "C3__forb",
+            "observed": {
+              "I": {
+                "mean": 0.003927435933840172,
+                "descriptive_ring_95_interval": [
+                  0.0010596449361016524,
+                  0.007274059095033213
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.004164754406830695,
+                "descriptive_ring_95_interval": [
+                  0.002047079408077474,
+                  0.006379872076482332
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": 0.0002373184729905231,
+                "descriptive_ring_95_interval": [
+                  -0.001071504977979922,
+                  0.0012365706158615074
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.008328772229015532,
+                "descriptive_ring_95_interval": [
+                  0.0045220066084549915,
+                  0.012135537849576074
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0051188329420437245,
+                "descriptive_ring_95_interval": [
+                  0.0027792087182860648,
+                  0.007458457165801385
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.0032099392869718094,
+                "descriptive_ring_95_interval": [
+                  -0.004677080683774691,
+                  -0.0017427978901689272
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.004401336295175361,
+                "descriptive_ring_95_interval": [
+                  -0.006429492024246128,
+                  -0.0023731805661045932
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0009540785352130298,
+                "descriptive_ring_95_interval": [
+                  -0.001981628863243162,
+                  -0.000057965059506654695
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.003447257759962332,
+                "descriptive_ring_95_interval": [
+                  0.0021643524182002527,
+                  0.004866649578353331
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            }
+          },
+          {
+            "pair": "C4__C4",
+            "observed": {
+              "I": {
+                "mean": -0.002107245006149256,
+                "descriptive_ring_95_interval": [
+                  -0.0030520689965721493,
+                  -0.0012871951861341913
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0007915524098999692,
+                "descriptive_ring_95_interval": [
+                  -0.001406676736663758,
+                  -0.00017642808313618068
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.0013156925962492865,
+                "descriptive_ring_95_interval": [
+                  0.000924383665331232,
+                  0.001724351267065538
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.002258439177536213,
+                "descriptive_ring_95_interval": [
+                  -0.0033766868777593195,
+                  -0.0015976652637653902
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0014706123655999273,
+                "descriptive_ring_95_interval": [
+                  -0.0021987740589096477,
+                  -0.0010403407434447847
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.0007878268119362854,
+                "descriptive_ring_95_interval": [
+                  0.0005573245203206053,
+                  0.0011779128188496718
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.00015119417138695693,
+                "descriptive_ring_95_interval": [
+                  -0.00026308079623965153,
+                  0.0007310453227984809
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.0006790599556999581,
+                "descriptive_ring_95_interval": [
+                  0.00020405173464843157,
+                  0.0012383711577673496
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": 0.000527865784313001,
+                "descriptive_ring_95_interval": [
+                  0.000299837903618867,
+                  0.0007777846927093119
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              }
+            }
+          },
+          {
+            "pair": "C4__legume",
+            "observed": {
+              "I": {
+                "mean": -0.023500331286307963,
+                "descriptive_ring_95_interval": [
+                  -0.027907396229797057,
+                  -0.020902904833088938
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0415325490183543,
+                "descriptive_ring_95_interval": [
+                  -0.048531864074482706,
+                  -0.03509665784605574
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.01803221773204634,
+                "descriptive_ring_95_interval": [
+                  -0.022515004324138953,
+                  -0.013575633773586379
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.022797221789011456,
+                "descriptive_ring_95_interval": [
+                  -0.0272034527138522,
+                  -0.019240538452870697
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.04480118467235514,
+                "descriptive_ring_95_interval": [
+                  -0.05346032600105789,
+                  -0.037811577410634505
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.022003962883343695,
+                "descriptive_ring_95_interval": [
+                  -0.026256873287205718,
+                  -0.018571038957763818
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.0007031094972965096,
+                "descriptive_ring_95_interval": [
+                  -0.002177432267906779,
+                  0.0009436056683615047
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R": {
+                "mean": 0.0032686356540008337,
+                "descriptive_ring_95_interval": [
+                  0.0015137648689640512,
+                  0.005005490907920565
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": 0.0039717451512973545,
+                "descriptive_ring_95_interval": [
+                  0.0013007813588309907,
+                  0.006642708943763719
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            }
+          },
+          {
+            "pair": "C4__forb",
+            "observed": {
+              "I": {
+                "mean": 0.007798738924093535,
+                "descriptive_ring_95_interval": [
+                  0.0032415396503236663,
+                  0.012165346093459662
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R": {
+                "mean": 0.0017387251855896394,
+                "descriptive_ring_95_interval": [
+                  0.00022946176050210837,
+                  0.0031088929426271294
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.006060013738503894,
+                "descriptive_ring_95_interval": [
+                  -0.00906864776336168,
+                  -0.0030120778898215573
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.0012665332427006753,
+                "descriptive_ring_95_interval": [
+                  -0.0010124214757161,
+                  0.003715176575135132
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.0007250518811824375,
+                "descriptive_ring_95_interval": [
+                  -0.0005795805990470487,
+                  0.002126825948115493
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.0005414813615182379,
+                "descriptive_ring_95_interval": [
+                  -0.0015883506270196399,
+                  0.0004328408766690522
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.006532205681392861,
+                "descriptive_ring_95_interval": [
+                  0.0037090522519157994,
+                  0.009355359110869918
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.001013673304407202,
+                "descriptive_ring_95_interval": [
+                  0.0006233632450439793,
+                  0.0014114118101093561
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.005518532376985658,
+                "descriptive_ring_95_interval": [
+                  -0.007951375747099493,
+                  -0.0030856890068718204
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            }
+          },
+          {
+            "pair": "legume__legume",
+            "observed": {
+              "I": {
+                "mean": -0.012657448889719496,
+                "descriptive_ring_95_interval": [
+                  -0.01800257402734989,
+                  -0.008309928312585979
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.006543145163362761,
+                "descriptive_ring_95_interval": [
+                  -0.008803117717527911,
+                  -0.004501054218520967
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.006114303726356733,
+                "descriptive_ring_95_interval": [
+                  0.00356202727446213,
+                  0.009082625985941313
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.00905942903179557,
+                "descriptive_ring_95_interval": [
+                  -0.01225294726671693,
+                  -0.006210882924007855
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.00428769464773344,
+                "descriptive_ring_95_interval": [
+                  -0.005799139904962586,
+                  -0.0029395196294936237
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.004771734384062131,
+                "descriptive_ring_95_interval": [
+                  0.003271363294514231,
+                  0.006453807361754344
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.0035980198579239234,
+                "descriptive_ring_95_interval": [
+                  -0.0056718477783675655,
+                  -0.0018534173395530062
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0022554505156293218,
+                "descriptive_ring_95_interval": [
+                  -0.003035724164795226,
+                  -0.0015615345890273428
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.0013425693422946016,
+                "descriptive_ring_95_interval": [
+                  0.000037254681246143033,
+                  0.0026478840033430603
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            }
+          },
+          {
+            "pair": "legume__forb",
+            "observed": {
+              "I": {
+                "mean": -0.00428752877623035,
+                "descriptive_ring_95_interval": [
+                  -0.006596191940588553,
+                  -0.0027646725914735274
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.012367488728956579,
+                "descriptive_ring_95_interval": [
+                  -0.01779054121414773,
+                  -0.007233930127397942
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.008079959952726229,
+                "descriptive_ring_95_interval": [
+                  -0.012268518869923424,
+                  -0.004156536299817473
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.006221716179867426,
+                "descriptive_ring_95_interval": [
+                  -0.009533913912465634,
+                  -0.003550145147390214
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.006890146562456932,
+                "descriptive_ring_95_interval": [
+                  -0.010558190420723297,
+                  -0.003931555165223731
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0006684303825895072,
+                "descriptive_ring_95_interval": [
+                  -0.0010242765082576653,
+                  -0.0003814100178335181
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0019341874036370764,
+                "descriptive_ring_95_interval": [
+                  0.0003765676178288566,
+                  0.0037046055130770406
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": -0.005477342166499644,
+                "descriptive_ring_95_interval": [
+                  -0.0077027552594974465,
+                  -0.003272455080892633
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.007411529570136722,
+                "descriptive_ring_95_interval": [
+                  -0.011407360772574487,
+                  -0.0037628259362593756
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "forb__forb",
+            "observed": {
+              "I": {
+                "mean": 0.00003727569916854735,
+                "descriptive_ring_95_interval": [
+                  -0.000005339533905321273,
+                  0.00008332274601483288
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.00003106142276288797,
+                "descriptive_ring_95_interval": [
+                  0.000006820192918120262,
+                  0.00005962204327270677
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": -0.000006214276405659394,
+                "descriptive_ring_95_interval": [
+                  -0.000036368605556301224,
+                  0.00002394005274498243
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.000013426502566688686,
+                "descriptive_ring_95_interval": [
+                  -0.000001027810925673984,
+                  0.00003947642000242142
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000009247872528633864,
+                "descriptive_ring_95_interval": [
+                  -7.079330136019484e-7,
+                  0.00002719046886975285
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.000004178630038054823,
+                "descriptive_ring_95_interval": [
+                  -0.000012285951132668575,
+                  3.1987791207203774e-7
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.000023849196601858672,
+                "descriptive_ring_95_interval": [
+                  -0.000006716853550700525,
+                  0.00004775407857993369
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000021813550234254094,
+                "descriptive_ring_95_interval": [
+                  0.000007142735662092463,
+                  0.00003822480969925658
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.0000020356463676045712,
+                "descriptive_ring_95_interval": [
+                  -0.00002907043779231742,
+                  0.000026962894407113046
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            }
+          }
+        ],
+        "exact_reference": {
+          "I": {
+            "observed": -0.005738945700081139,
+            "exact_reference_mean": -0.01306523680031724,
+            "range": [
+              -0.0443050743192302,
+              0.024112632651631858
+            ],
+            "central_95_reference_interval": [
+              -0.03259337328772687,
+              0.008030971861630331
+            ],
+            "median": -0.013349775653585999,
+            "n_at_or_below_observed": 254845,
+            "fraction_at_or_below_observed": 0.7681236738040124,
+            "n_negative": 296468,
+            "n": 331776
+          },
+          "R": {
+            "observed": -0.05399050262392401,
+            "exact_reference_mean": -0.05146051031783827,
+            "range": [
+              -0.07544543640516882,
+              -0.02425967390985675
+            ],
+            "central_95_reference_interval": [
+              -0.06927239856163965,
+              -0.033986108857995564
+            ],
+            "median": -0.05146298515023519,
+            "n_at_or_below_observed": 131200,
+            "fraction_at_or_below_observed": 0.39544753086419754,
+            "n_negative": 331776,
+            "n": 331776
+          },
+          "R_minus_I": {
+            "observed": -0.04825155692384288,
+            "exact_reference_mean": -0.038395273517521006,
+            "range": [
+              -0.09187471665353818,
+              0.006328391815585643
+            ],
+            "central_95_reference_interval": [
+              -0.0664009545628193,
+              -0.013831270444612277
+            ],
+            "median": -0.037976439816947864,
+            "n_at_or_below_observed": 71378,
+            "fraction_at_or_below_observed": 0.2151391300154321,
+            "n_negative": 331637,
+            "n": 331776
+          }
+        }
+      },
+      "complete_46_plot": {
+        "observed": {
+          "I": {
+            "mean": -0.006090713895785002,
+            "descriptive_ring_95_interval": [
+              -0.01187510705823579,
+              -0.00030632073333421075
+            ],
+            "positive_rings": 2,
+            "negative_rings": 4
+          },
+          "R": {
+            "mean": -0.0552697993096297,
+            "descriptive_ring_95_interval": [
+              -0.06660904674817311,
+              -0.04155491070209742
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.04917908541384469,
+            "descriptive_ring_95_interval": [
+              -0.060834846660188915,
+              -0.03627983724266261
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "guild_conditioned_reference_expectation": {
+          "I": {
+            "mean": -0.013673354941561307,
+            "descriptive_ring_95_interval": [
+              -0.018193473510642735,
+              -0.009219829626078832
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R": {
+            "mean": -0.05208108309107029,
+            "descriptive_ring_95_interval": [
+              -0.0619693802340183,
+              -0.042050321979955306
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          },
+          "R_minus_I": {
+            "mean": -0.038407728149509,
+            "descriptive_ring_95_interval": [
+              -0.04643516031390712,
+              -0.029715819252510704
+            ],
+            "positive_rings": 0,
+            "negative_rings": 6
+          }
+        },
+        "species_placement_residual": {
+          "I": {
+            "mean": 0.007582641045776305,
+            "descriptive_ring_95_interval": [
+              0.006010938812587565,
+              0.009344836608236458
+            ],
+            "positive_rings": 6,
+            "negative_rings": 0
+          },
+          "R": {
+            "mean": -0.0031887162185594126,
+            "descriptive_ring_95_interval": [
+              -0.008289205521702044,
+              0.0013643714384153779
+            ],
+            "positive_rings": 2,
+            "negative_rings": 4
+          },
+          "R_minus_I": {
+            "mean": -0.0107713572643357,
+            "descriptive_ring_95_interval": [
+              -0.01798300373568046,
+              -0.00538171669827448
+            ],
+            "positive_rings": 1,
+            "negative_rings": 5
+          }
+        },
+        "pair_contributions": [
+          {
+            "pair": "C3__C3",
+            "observed": {
+              "I": {
+                "mean": 0.014002417102242128,
+                "descriptive_ring_95_interval": [
+                  0.011751502972962239,
+                  0.016900576815312693
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0030801125460943953,
+                "descriptive_ring_95_interval": [
+                  0.002520559639125044,
+                  0.0037696784156482843
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.010922304556147735,
+                "descriptive_ring_95_interval": [
+                  -0.013130898399664411,
+                  -0.009230943333837196
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.011446766809968525,
+                "descriptive_ring_95_interval": [
+                  0.009601394520636922,
+                  0.013621594979380267
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0018669293857979498,
+                "descriptive_ring_95_interval": [
+                  0.0015659553368035962,
+                  0.0022216365870488764
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.009579837424170576,
+                "descriptive_ring_95_interval": [
+                  -0.011399958392331388,
+                  -0.008035439183833325
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0025556502922736038,
+                "descriptive_ring_95_interval": [
+                  0.0019786513863758555,
+                  0.0032119185376400447
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0012131831602964457,
+                "descriptive_ring_95_interval": [
+                  0.0009468301722033067,
+                  0.0015408985051255635
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.0013424671319771586,
+                "descriptive_ring_95_interval": [
+                  -0.0017309400073330233,
+                  -0.0009642852526091014
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C3__C4",
+            "observed": {
+              "I": {
+                "mean": 0.016532639081553717,
+                "descriptive_ring_95_interval": [
+                  0.010236989947085984,
+                  0.024643578283724907
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.0014726181153377732,
+                "descriptive_ring_95_interval": [
+                  0.0008214426830015018,
+                  0.002123793547674044
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.015060020966215943,
+                "descriptive_ring_95_interval": [
+                  -0.023344263724464517,
+                  -0.008873311583899358
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.009349040458050411,
+                "descriptive_ring_95_interval": [
+                  0.005963667372562617,
+                  0.013081159960567013
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.00487276013237933,
+                "descriptive_ring_95_interval": [
+                  0.003108289106907384,
+                  0.006817956883076739
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.004476280325671082,
+                "descriptive_ring_95_interval": [
+                  -0.006263203077490275,
+                  -0.0028553782656552344
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.007183598623503308,
+                "descriptive_ring_95_interval": [
+                  0.003767552226827444,
+                  0.011970593018257975
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": -0.0034001420170415575,
+                "descriptive_ring_95_interval": [
+                  -0.005294679815593754,
+                  -0.001960457170076305
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.010583740640544863,
+                "descriptive_ring_95_interval": [
+                  -0.017286800092793264,
+                  -0.0057387730263745145
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "C3__legume",
+            "observed": {
+              "I": {
+                "mean": -0.004886221294809668,
+                "descriptive_ring_95_interval": [
+                  -0.012084164162092494,
+                  0.0023117215724731584
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R": {
+                "mean": -0.0037788004889517924,
+                "descriptive_ring_95_interval": [
+                  -0.011439647296750625,
+                  0.003882046318847041
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R_minus_I": {
+                "mean": 0.0011074208058578746,
+                "descriptive_ring_95_interval": [
+                  -0.002485885165264229,
+                  0.003653297126738518
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.003056533042117138,
+                "descriptive_ring_95_interval": [
+                  -0.0051273405185837066,
+                  -0.0006343738196129069
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R": {
+                "mean": -0.006577049132082101,
+                "descriptive_ring_95_interval": [
+                  -0.011033013562412512,
+                  -0.0013650458615067646
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": -0.003520516089964961,
+                "descriptive_ring_95_interval": [
+                  -0.0059056730438288,
+                  -0.0007306720418938559
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.0018296882526925287,
+                "descriptive_ring_95_interval": [
+                  -0.007138401825798611,
+                  0.0037821652776249843
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              },
+              "R": {
+                "mean": 0.002798248643130308,
+                "descriptive_ring_95_interval": [
+                  -0.0004066337343381168,
+                  0.006003131020598732
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": 0.004627936895822835,
+                "descriptive_ring_95_interval": [
+                  0.0014897422395962743,
+                  0.0077661315520493965
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              }
+            }
+          },
+          {
+            "pair": "C3__forb",
+            "observed": {
+              "I": {
+                "mean": 0.0036790233814782605,
+                "descriptive_ring_95_interval": [
+                  0.0006251733938212138,
+                  0.007204145460621384
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.003999334176880822,
+                "descriptive_ring_95_interval": [
+                  0.0018138557712835226,
+                  0.006214451846532459
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": 0.00032031079540256144,
+                "descriptive_ring_95_interval": [
+                  -0.0009236028092125745,
+                  0.0014719008234893648
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.007995494686668452,
+                "descriptive_ring_95_interval": [
+                  0.004118917954905681,
+                  0.011872071418431222
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R": {
+                "mean": 0.004914001783776924,
+                "descriptive_ring_95_interval": [
+                  0.002531471906470748,
+                  0.007296531661083102
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.0030814929028915275,
+                "descriptive_ring_95_interval": [
+                  -0.004575539757348122,
+                  -0.001587446048434934
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.004316471305190191,
+                "descriptive_ring_95_interval": [
+                  -0.006545739902962427,
+                  -0.002087202707417955
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0009146676068961021,
+                "descriptive_ring_95_interval": [
+                  -0.0019483918413500199,
+                  -0.00001238022476594174
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.0034018036982940898,
+                "descriptive_ring_95_interval": [
+                  0.001982094169443031,
+                  0.004866649578353331
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            }
+          },
+          {
+            "pair": "C4__C4",
+            "observed": {
+              "I": {
+                "mean": -0.002148997504012475,
+                "descriptive_ring_95_interval": [
+                  -0.003122734349599963,
+                  -0.0012734557336624578
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.000842046738509491,
+                "descriptive_ring_95_interval": [
+                  -0.0015168962228752467,
+                  -0.00016719725414373558
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R_minus_I": {
+                "mean": 0.001306950765502984,
+                "descriptive_ring_95_interval": [
+                  0.0009159172507972037,
+                  0.0017241327212968835
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.0022970468636928313,
+                "descriptive_ring_95_interval": [
+                  -0.003403083885366015,
+                  -0.0015987924220218469
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0014957522680749914,
+                "descriptive_ring_95_interval": [
+                  -0.0022159628174944998,
+                  -0.0010410747073639468
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.0008012945956178399,
+                "descriptive_ring_95_interval": [
+                  0.0005577177146579,
+                  0.0011871210678715152
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0001480493596803562,
+                "descriptive_ring_95_interval": [
+                  -0.0002725523714810146,
+                  0.0007310453227984809
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.0006537055295655004,
+                "descriptive_ring_95_interval": [
+                  0.0001359462152261604,
+                  0.0012383711577673496
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": 0.0005056561698851441,
+                "descriptive_ring_95_interval": [
+                  0.000258821348156894,
+                  0.000774382019315571
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              }
+            }
+          },
+          {
+            "pair": "C4__legume",
+            "observed": {
+              "I": {
+                "mean": -0.023744886379821233,
+                "descriptive_ring_95_interval": [
+                  -0.027907396229797057,
+                  -0.020939675884741854
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.041808361425581954,
+                "descriptive_ring_95_interval": [
+                  -0.04901801872925399,
+                  -0.03459870412190992
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.01806347504576072,
+                "descriptive_ring_95_interval": [
+                  -0.022593635343616553,
+                  -0.013533314747904885
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.02293393829184137,
+                "descriptive_ring_95_interval": [
+                  -0.0272034527138522,
+                  -0.019075405962095084
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.04506986044994458,
+                "descriptive_ring_95_interval": [
+                  -0.05346032600105789,
+                  -0.037487058428316664
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.022135922158103217,
+                "descriptive_ring_95_interval": [
+                  -0.026256873287205718,
+                  -0.018411652466221583
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.0008109480879798643,
+                "descriptive_ring_95_interval": [
+                  -0.0020946681368790004,
+                  0.0007527877948470886
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              },
+              "R": {
+                "mean": 0.0032614990243626236,
+                "descriptive_ring_95_interval": [
+                  0.0015461070866252934,
+                  0.004976890962099953
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": 0.004072447112342499,
+                "descriptive_ring_95_interval": [
+                  0.0015721672922557797,
+                  0.006572726932429219
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            }
+          },
+          {
+            "pair": "C4__forb",
+            "observed": {
+              "I": {
+                "mean": 0.007431208087727345,
+                "descriptive_ring_95_interval": [
+                  0.0026573353242809786,
+                  0.012205080851173715
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R": {
+                "mean": 0.0016061632221311937,
+                "descriptive_ring_95_interval": [
+                  0.00007038311871112582,
+                  0.0031375370742339074
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.005825044865596152,
+                "descriptive_ring_95_interval": [
+                  -0.009094060455272343,
+                  -0.0025560292759199614
+                ],
+                "positive_rings": 2,
+                "negative_rings": 4
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.0010997736907496002,
+                "descriptive_ring_95_interval": [
+                  -0.001414585963959273,
+                  0.0036141333454584737
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.0006295870937052071,
+                "descriptive_ring_95_interval": [
+                  -0.0008098075752642036,
+                  0.0020689817626746176
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.0004701865970443931,
+                "descriptive_ring_95_interval": [
+                  -0.001545151582783856,
+                  0.00060477838869507
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.006331434396977746,
+                "descriptive_ring_95_interval": [
+                  0.0033020976175420318,
+                  0.00936077117641346
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": 0.000976576128425987,
+                "descriptive_ring_95_interval": [
+                  0.0005544955279095074,
+                  0.0013986567289424666
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              },
+              "R_minus_I": {
+                "mean": -0.005354858268551759,
+                "descriptive_ring_95_interval": [
+                  -0.007962114447470994,
+                  -0.002747602089632525
+                ],
+                "positive_rings": 1,
+                "negative_rings": 5
+              }
+            }
+          },
+          {
+            "pair": "legume__legume",
+            "observed": {
+              "I": {
+                "mean": -0.012525189635263377,
+                "descriptive_ring_95_interval": [
+                  -0.01741401959441121,
+                  -0.00848656737979032
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.006496857542100048,
+                "descriptive_ring_95_interval": [
+                  -0.00881036101694915,
+                  -0.004612537995755235
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.006028332093163332,
+                "descriptive_ring_95_interval": [
+                  0.003627182564432201,
+                  0.008965121010892639
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.00899082669863104,
+                "descriptive_ring_95_interval": [
+                  -0.012327636742886061,
+                  -0.0063602618763461145
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.004255226171442138,
+                "descriptive_ring_95_interval": [
+                  -0.005834489336597674,
+                  -0.0030102184927638005
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.004735600527188903,
+                "descriptive_ring_95_interval": [
+                  0.003350043383582314,
+                  0.006493147406288386
+                ],
+                "positive_rings": 6,
+                "negative_rings": 0
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": -0.003534362936632337,
+                "descriptive_ring_95_interval": [
+                  -0.0056081908570759795,
+                  -0.0018670473969860462
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.002241631370657909,
+                "descriptive_ring_95_interval": [
+                  -0.0029758716803514754,
+                  -0.001602319502991435
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": 0.0012927315659744282,
+                "descriptive_ring_95_interval": [
+                  0.000030492281697137044,
+                  0.0025801730561140377
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            }
+          },
+          {
+            "pair": "legume__forb",
+            "observed": {
+              "I": {
+                "mean": -0.004466765972692189,
+                "descriptive_ring_95_interval": [
+                  -0.006995645939879542,
+                  -0.0024597540408309755
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.012532260068053906,
+                "descriptive_ring_95_interval": [
+                  -0.01795531255324506,
+                  -0.007529100626766483
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.00806549409536172,
+                "descriptive_ring_95_interval": [
+                  -0.012268518869923424,
+                  -0.004190296431230428
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": -0.006298128588386035,
+                "descriptive_ring_95_interval": [
+                  -0.009610326320984242,
+                  -0.003633978996644193
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R": {
+                "mean": -0.0069747683418282256,
+                "descriptive_ring_95_interval": [
+                  -0.01064281220009459,
+                  -0.00402439570817938
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.0006766397534421917,
+                "descriptive_ring_95_interval": [
+                  -0.00103248587911035,
+                  -0.00039041671153518785
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0018313626156938462,
+                "descriptive_ring_95_interval": [
+                  0.00013359084527741794,
+                  0.0037046055130770406
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R": {
+                "mean": -0.0055574917262256815,
+                "descriptive_ring_95_interval": [
+                  -0.007850028634128819,
+                  -0.0033186580464251705
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              },
+              "R_minus_I": {
+                "mean": -0.007388854341919528,
+                "descriptive_ring_95_interval": [
+                  -0.011407360772574487,
+                  -0.0037677981054561353
+                ],
+                "positive_rings": 0,
+                "negative_rings": 6
+              }
+            }
+          },
+          {
+            "pair": "forb__forb",
+            "observed": {
+              "I": {
+                "mean": 0.00003605923781249059,
+                "descriptive_ring_95_interval": [
+                  -0.000006512121779192065,
+                  0.00008206241117659016
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000030298893123311165,
+                "descriptive_ring_95_interval": [
+                  0.000005383315504610133,
+                  0.000058859513633129965
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              },
+              "R_minus_I": {
+                "mean": -0.000005760344689179436,
+                "descriptive_ring_95_interval": [
+                  -0.000036002727676819204,
+                  0.000024482038298460324
+                ],
+                "positive_rings": 4,
+                "negative_rings": 2
+              }
+            },
+            "expected": {
+              "I": {
+                "mean": 0.000012042897670125196,
+                "descriptive_ring_95_interval": [
+                  -0.0000032726516373874357,
+                  0.000038299883672434394
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000008294876642336687,
+                "descriptive_ring_95_interval": [
+                  -0.000002254128729567442,
+                  0.00002638009714778102
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R_minus_I": {
+                "mean": -0.00000374802102778851,
+                "descriptive_ring_95_interval": [
+                  -0.00001191978652465338,
+                  0.0000010185229078199989
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            },
+            "residual": {
+              "I": {
+                "mean": 0.0000240163401423654,
+                "descriptive_ring_95_interval": [
+                  -0.000006166969794271387,
+                  0.000048196163998654986
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              },
+              "R": {
+                "mean": 0.000022004016480974474,
+                "descriptive_ring_95_interval": [
+                  0.000007252053964547828,
+                  0.00003822480969925658
+                ],
+                "positive_rings": 5,
+                "negative_rings": 1
+              },
+              "R_minus_I": {
+                "mean": -0.0000020123236613909256,
+                "descriptive_ring_95_interval": [
+                  -0.000029842440348509718,
+                  0.000026962894407113046
+                ],
+                "positive_rings": 3,
+                "negative_rings": 3
+              }
+            }
+          }
+        ],
+        "exact_reference": {
+          "I": {
+            "observed": -0.006090713895785001,
+            "exact_reference_mean": -0.01367335494156131,
+            "range": [
+              -0.04511144763648087,
+              0.022773268583164176
+            ],
+            "central_95_reference_interval": [
+              -0.03266766704251292,
+              0.006970667844688299
+            ],
+            "median": -0.013956352088833677,
+            "n_at_or_below_observed": 259081,
+            "fraction_at_or_below_observed": 0.7808913242669753,
+            "n_negative": 301268,
+            "n": 331776
+          },
+          "R": {
+            "observed": -0.05526979930962969,
+            "exact_reference_mean": -0.052081083091070304,
+            "range": [
+              -0.07585437471658954,
+              -0.02503369548950533
+            ],
+            "central_95_reference_interval": [
+              -0.06988921765735331,
+              -0.03477761142082989
+            ],
+            "median": -0.05202699740886252,
+            "n_at_or_below_observed": 122721,
+            "fraction_at_or_below_observed": 0.36989113136574076,
+            "n_negative": 331776,
+            "n": 331776
+          },
+          "R_minus_I": {
+            "observed": -0.0491790854138447,
+            "exact_reference_mean": -0.03840772814950898,
+            "range": [
+              -0.09145562886757133,
+              0.0042185104230968926
+            ],
+            "central_95_reference_interval": [
+              -0.06621620767957766,
+              -0.01481337068249989
+            ],
+            "median": -0.037863644474077654,
+            "n_at_or_below_observed": 62568,
+            "fraction_at_or_below_observed": 0.18858506944444445,
+            "n_negative": 331723,
+            "n": 331776
+          }
+        }
+      }
+    }
+  },
+  "raw_records_exported": false,
+  "reference_not_randomized_inference": true
+}

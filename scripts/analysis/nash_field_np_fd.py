@@ -74,7 +74,7 @@ def source(ff,tr):
     lo=np.min(list(traits.values()),axis=0);hi=np.max(list(traits.values()),axis=0)
     NEED(np.all(hi-lo>1e-12),"constant reference axis")
     ht={s:(v-lo)/(hi-lo) for s,v in traits.items()}
-    cells=C.defaultdict(dict);unknown=C.Counter();nonvas=C.Counter();invalid=set();dup=C.Counter()
+    cells=C.defaultdict(dict);unknown=C.Counter();nonvas=C.Counter();invalid=set();dup=C.Counter();ambiguous_cells=set();duplicate_cells=set();unknown_cells=set()
     for r in mass:
         p=key(r,PARENT);a=clean(r["nutrient"]);t=clean(r["taxa"]);y=int(r["year"])
         k=p+(a,);NEED(k in by and by[k]==key(r,FLAGS),"mass to physical subplot mismatch")
@@ -82,10 +82,14 @@ def source(ff,tr):
         if a not in ARMS:continue
         kk=(p,y,a)
         z=numeric(r["value"])
-        if t in cells[kk]:dup[t]+=1
+        if t in cells[kk]:
+            dup[t]+=1;duplicate_cells.add(kk)
         else:cells[kk][t]=z
-        if t not in taxonomy:unknown[t]+=1
-        elif t not in vascular:nonvas[t]+=1
+        if t not in taxonomy:
+            unknown[t]+=1;unknown_cells.add(kk)
+        elif t not in vascular:
+            nonvas[t]+=1
+            if t not in ("Dom","Bryophytes"):ambiguous_cells.add(kk)
         elif z is None or z<0:invalid.add(kk)
     audit={"n_parents":len(parents),"n_upper_plots":len({p[1] for p in parents}),"flags":f,"n_taxon_codes":len(taxonomy),
       "n_vascular_codes":len(vascular),"n_reference_binomials":len(traits),"n_vascular_codes_matched":len(hm),
@@ -94,10 +98,13 @@ def source(ff,tr):
     print("SOURCE_SUPPORT",json.dumps(audit),flush=True)
     # Unmapped codes and duplicate mass cells require an explicit source-backed
     # resolution. No automatic deletion of unknown/summary labels.
-    if unknown or dup:return None,None,None,audit
+    NEED(dict(unknown)=={"Bromus_sterilis":18} and dict(dup)=={"Dom":1,"Agrostis_capillaris":1,"Holcus_lanatus":1,"Rumex_acetosa":1},"source anomaly signature changed")
+    NEED(set(nonvas)=={"Dom","Sp_bb","Sp_dl","Sp_wl","Bryophytes"},"unreviewed nonvascular labels")
+    quarantined=invalid|unknown_cells|duplicate_cells|ambiguous_cells
+    audit.update({"n_quarantined_unknown_cells":len(unknown_cells),"n_quarantined_duplicate_cells":len(duplicate_cells),"n_quarantined_unidentified_cells":len(ambiguous_cells),"n_quarantined_union":len(quarantined),"excluded_explicit_nonvascular_codes":["Dom","Bryophytes"],"no_unknown_taxon_crosswalk_or_duplicate_averaging":True})
     qualified={}
     for k,r in cells.items():
-        if k in invalid:continue
+        if k in quarantined:continue
         v={t:z for t,z in r.items() if t in vascular and z is not None and z>0}
         B=sum(v.values())
         if B<=0:continue

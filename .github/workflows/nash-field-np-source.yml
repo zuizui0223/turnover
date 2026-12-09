@@ -1,0 +1,24 @@
+name: Nash Field single nutrient and paired foliar NP source gate
+on:
+  push:
+    branches: [source/nash-field-np-fd-20261209]
+    paths:
+      - scripts/source/audit_nash_field_np.py
+      - .github/workflows/nash-field-np-source.yml
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/source/audit_nash_field_np.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nash-field-np-source-aggregate
+          path: results/nash_field_np_source_gate_20261209_v0_1.json
+          if-no-files-found: error

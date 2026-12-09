@@ -1,0 +1,117 @@
+{
+  "status": "SOURCE_KEY_HOLD",
+  "audit": {
+    "n_parents": 96,
+    "n_upper_plots": 8,
+    "flags": {
+      "plus.n": [
+        "n.yes",
+        "p.no",
+        "k.no",
+        "mg.no"
+      ],
+      "min.k": [
+        "n.yes",
+        "p.yes",
+        "k.no",
+        "mg.yes"
+      ],
+      "plus.p": [
+        "n.no",
+        "p.yes",
+        "k.no",
+        "mg.no"
+      ],
+      "plus.pk": [
+        "n.no",
+        "p.yes",
+        "k.yes",
+        "mg.no"
+      ],
+      "plus.mg": [
+        "n.no",
+        "p.no",
+        "k.no",
+        "mg.yes"
+      ],
+      "no.nutr": [
+        "n.no",
+        "p.no",
+        "k.no",
+        "mg.no"
+      ],
+      "min.n": [
+        "n.no",
+        "p.yes",
+        "k.yes",
+        "mg.yes"
+      ],
+      "plus.k": [
+        "n.no",
+        "p.no",
+        "k.yes",
+        "mg.no"
+      ],
+      "min.p": [
+        "n.yes",
+        "p.no",
+        "k.yes",
+        "mg.yes"
+      ],
+      "min.pk": [
+        "n.yes",
+        "p.no",
+        "k.no",
+        "mg.yes"
+      ],
+      "min.mg": [
+        "n.yes",
+        "p.yes",
+        "k.yes",
+        "mg.no"
+      ],
+      "all.nutr": [
+        "n.yes",
+        "p.yes",
+        "k.yes",
+        "mg.yes"
+      ]
+    },
+    "n_taxon_codes": 138,
+    "n_vascular_codes": 131,
+    "n_reference_binomials": 79,
+    "n_vascular_codes_matched": 80,
+    "trait_reference_dataset_counts": {
+      "He": 8,
+      "Geng": 5,
+      "Han": 12,
+      "Abisko": 26,
+      "GN": 14,
+      "GLOP": 16,
+      "PJA": 14,
+      "TND": 82,
+      "TVP": 251,
+      "UKW": 28,
+      "Sardans_2021": 869
+    },
+    "unknown_mass_codes": {
+      "Bromus_sterilis": 18
+    },
+    "nonvascular_mass_codes": {
+      "Dom": 950,
+      "Sp_bb": 1,
+      "Sp_dl": 1,
+      "Sp_wl": 1,
+      "Bryophytes": 470
+    },
+    "duplicate_mass_codes": {
+      "Dom": 1,
+      "Agrostis_capillaris": 1,
+      "Holcus_lanatus": 1,
+      "Rumex_acetosa": 1
+    },
+    "n_invalid_vascular_cells": 0,
+    "n_recorded_target_cells": 1582
+  },
+  "effect_status": "NOT_ANALYZED"
+}

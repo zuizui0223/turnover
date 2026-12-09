@@ -1,0 +1,372 @@
+{
+  "status": "SOURCE_AUDIT_COMPLETE",
+  "field": {
+    "NashKS_biomass.csv": {
+      "status": "BYTES_VERIFIED",
+      "n_bytes": 5088646,
+      "md5": "0d642f9e157634006bb0c556ae19a426",
+      "sha256": "61df189cc6197e89c5577ecd0615c0227ddd04821ce4fd2220e3d12c39310e77",
+      "headers": [
+        "record",
+        "year",
+        "plot.type",
+        "plot",
+        "insecticide",
+        "molluscicide",
+        "fencing",
+        "lime",
+        "herbicide",
+        "nutrient",
+        "n",
+        "p",
+        "k",
+        "mg",
+        "taxa",
+        "data.type",
+        "value",
+        "collectorID"
+      ],
+      "n_rows": 38778,
+      "encoding": "utf-8-sig",
+      "design_domains": {
+        "year": {
+          "n_unique": 12,
+          "counts": {
+            "1992": 832,
+            "1993": 2779,
+            "1994": 10148,
+            "1995": 1041,
+            "1996": 2420,
+            "1997": 7993,
+            "1998": 417,
+            "1999": 1228,
+            "2000": 8301,
+            "2004": 475,
+            "2006": 2650,
+            "2013": 494
+          }
+        },
+        "plot.type": {
+          "n_unique": 4,
+          "counts": {
+            "ins.mol": 9131,
+            "spr.mol": 9260,
+            "ins.pel": 10522,
+            "spr.pel": 9865
+          }
+        },
+        "plot": {
+          "n_unique": 8,
+          "counts": {
+            "k": 4265,
+            "l": 4866,
+            "m": 4845,
+            "n": 5754,
+            "p": 4768,
+            "q": 4415,
+            "r": 4842,
+            "s": 5023
+          }
+        },
+        "insecticide": {
+          "n_unique": 2,
+          "counts": {
+            "insects": 19653,
+            "spray": 19125
+          }
+        },
+        "molluscicide": {
+          "n_unique": 2,
+          "counts": {
+            "molluscs": 18391,
+            "pellets": 20387
+          }
+        },
+        "fencing": {
+          "n_unique": 2,
+          "counts": {
+            "fenced": 19508,
+            "rabbits": 19270
+          }
+        },
+        "herbicide": {
+          "n_unique": 3,
+          "counts": {
+            "min.herb": 7976,
+            "control": 19515,
+            "min.grass": 11287
+          }
+        },
+        "nutrient": {
+          "n_unique": 12,
+          "counts": {
+            "no.nutr": 6131,
+            "all.nutr": 3843,
+            "plus.pk": 2724,
+            "min.pk": 2463,
+            "plus.p": 3556,
+            "min.p": 2371,
+            "plus.mg": 2990,
+            "min.mg": 1952,
+            "plus.n": 3630,
+            "min.n": 3778,
+            "min.k": 2091,
+            "plus.k": 3249
+          }
+        },
+        "data.type": {
+          "n_unique": 1,
+          "counts": {
+            "biomass": 38778
+          }
+        }
+      }
+    },
+    "NashKS_plots.csv": {
+      "status": "BYTES_VERIFIED",
+      "n_bytes": 153344,
+      "md5": "9cf744fa778634c2dbdc8187889213e3",
+      "sha256": "077b29dd22981c636de69cba3ba7dc90aa98d16d383ac160fbe40ff28c890495",
+      "headers": [
+        "record",
+        "plot.type",
+        "plot",
+        "insecticide",
+        "molluscicide",
+        "fencing",
+        "lime",
+        "herbicide",
+        "nutrient",
+        "n",
+        "p",
+        "k",
+        "mg",
+        "grid",
+        "row",
+        "column",
+        "ColourCode",
+        "latitude",
+        "longitude",
+        "collectorID"
+      ],
+      "n_rows": 1152,
+      "encoding": "utf-8-sig",
+      "design_domains": {
+        "plot.type": {
+          "n_unique": 4,
+          "counts": {
+            "ins.mol": 288,
+            "spr.mol": 288,
+            "ins.pel": 288,
+            "spr.pel": 288
+          }
+        },
+        "plot": {
+          "n_unique": 8,
+          "counts": {
+            "k": 144,
+            "l": 144,
+            "m": 144,
+            "n": 144,
+            "p": 144,
+            "q": 144,
+            "r": 144,
+            "s": 144
+          }
+        },
+        "insecticide": {
+          "n_unique": 2,
+          "counts": {
+            "insects": 576,
+            "spray": 576
+          }
+        },
+        "molluscicide": {
+          "n_unique": 2,
+          "counts": {
+            "molluscs": 576,
+            "pellets": 576
+          }
+        },
+        "fencing": {
+          "n_unique": 2,
+          "counts": {
+            "fenced": 576,
+            "rabbits": 576
+          }
+        },
+        "herbicide": {
+          "n_unique": 3,
+          "counts": {
+            "min.herb": 384,
+            "control": 384,
+            "min.grass": 384
+          }
+        },
+        "nutrient": {
+          "n_unique": 12,
+          "counts": {
+            "plus.n": 96,
+            "min.k": 96,
+            "plus.p": 96,
+            "plus.pk": 96,
+            "plus.mg": 96,
+            "no.nutr": 96,
+            "min.n": 96,
+            "plus.k": 96,
+            "min.p": 96,
+            "min.pk": 96,
+            "min.mg": 96,
+            "all.nutr": 96
+          }
+        }
+      }
+    },
+    "NashKS_taxa.csv": {
+      "status": "BYTES_VERIFIED",
+      "n_bytes": 16775,
+      "md5": "4a1e89e8533ce344bfac0f9ecb901b7e",
+      "sha256": "c383dc897bb320dd23b07e2303d2fa5a01c61fd67cfe0aa968bb8ec5811fc289",
+      "headers": [
+        "site",
+        "taxa",
+        "common_name",
+        "kingdom",
+        "division",
+        "family",
+        "genus",
+        "species",
+        "variety",
+        "lifeform",
+        "lifespan",
+        "provenance",
+        "Notes"
+      ],
+      "n_rows": 138,
+      "encoding": "cp1252",
+      "design_domains": {
+        "division": {
+          "n_unique": 4,
+          "counts": {
+            "Anthophyta": 130,
+            "NA": 6,
+            "Bryophyta": 1,
+            "Pteridophyta": 1
+          }
+        },
+        "family": {
+          "n_unique": 35,
+          "counts": null
+        },
+        "lifeform": {
+          "n_unique": 4,
+          "counts": {
+            "Tree": 14,
+            "Herb": 110,
+            "NA": 13,
+            "Shrub": 1
+          }
+        }
+      }
+    },
+    "NashKS_treatments.csv": {
+      "status": "BYTES_VERIFIED",
+      "n_bytes": 2647,
+      "md5": "4215e9f60d4314c83c5f4d84dce22af4",
+      "sha256": "2ee13ecf2b3936c8060bb046a7342c54a719c1e1d0c27ac1f77031eda14adb12",
+      "headers": [
+        "treatment_factor",
+        "treatment_type",
+        "code",
+        "description"
+      ],
+      "n_rows": 23,
+      "encoding": "utf-8-sig",
+      "design_domains": {}
+    },
+    "README_NashKS.txt": {
+      "status": "BYTES_VERIFIED",
+      "n_bytes": 12812,
+      "md5": "8885cdcbba1b82abe8cfb6fd1f2f4bf6",
+      "sha256": "7d174d391413fb584430b0f9f964bbc5392b40649addab60ac98ee1610913218",
+      "encoding": "utf-8-sig",
+      "metadata_excerpt": [
+        "Changes done by Catalina Estrada to the original data file \"nash to 2013 biomass and cover.xls\" ",
+        "1. Separated table into two files one for type of data: cover (NashKS_cover.csv) and one for type of data: NashKS_biomass.csv",
+        "For NashKS_cover.csv",
+        "3. Rows deleted in NashKS_cover.csv because all data \"NA\" or no data",
+        "4. Columns deleted in NashKS_cover.csv",
+        "total.biomass",
+        "5. Added column to NashKS_cover.csv = Collector ",
+        "6. changed in NashKS_cover.csv Salix.sp for salix.sp to keep formatting of names (April 2016)",
+        "Changes done by Catalina Estrada to the original data file \"Copy of Nash biomass2004.xls\" By Mick Crawley -February 2016 before adding this year data to ",
+        "NashKS_biomass.csv ",
+        "2. Added columns with all zero values for species no present in 2004 biomass survey but that are part of the whole dataset.",
+        "3. Removed column \"LM\" that belong to an unidentified plant species with a zero max biomass value",
+        "Fertilizer changed to nutrient and A value changed to all.nutr, O to no.nutr, +N to plus.n and +P to plus.p",
+        "6. Calculated and added data for columns species, h.prime, h, j, tot and dominance, following metadata information (excluding biomass for dom and bryophytes) ",
+        "8. Used biomass data included in sheet \"Full Data\" that contain transformed data after proportional addition of the unsorted plant material",
+        "9. Copy and pasted in the complete data file NashKS_biomass.xlsx",
+        "Calculations for Biomass data 2013 from file “Nash biomass 2013.xlsx” by Mick Crawley included in file “Nash biomass 2013_CE.xlsx”",
+        "4. changed “dominance” column because they were wrong in original file. they were calculated with the total biomass that included “dom” and “bryophytes”, which is not what was done in all other years",
+        "Changes in file “copy of nash.biomass.2006” from Mick Crawley before incorporating this data to the whole data table in “NashKS_biomass.csv”",
+        "check calculations in “copy of nash.biomass.2006_CE”",
+        "1. Calculated each plant biomass adding the unsorted biomass for data on limed plots.",
+        "5. calculated columns h.prime, h, j, Shannon and dominance. See sheet “calculations of diversity” in file “copy of ash.biomass.2006_CE”",
+        "Changes done by Catalina Estrada to the original data file \"nash to 2013 biomass and cover.xls\" By Mick Crawley -February 2016 to make NashKS_biomass.",
+        "2. Added data for 2004 which was formatted and transformed as explained above from file \"Copy of Nash biomass2004.xls\" By Mick Crawley",
+        "- filled column “tot” with data from column “total.biomass”",
+        "- filled columns h.prime, h and j with data calculated from file “Nash biomass 2013” by Mick Crawley-February 2016. calculations explained above",
+        "5. added data from 2006 from sheet “ALL DATA CATALINA” file “Copy of ash.biomass.2006_CE”",
+        "6. Deleted columns “bare” and “total.biomass”",
+        "8. Added column to NashKS_cover.csv = Collector ",
+        "changed species name in file “NashKS_biomass” after correction using the National Biodiversity Network (https://data.nbn.org.uk/): Heliototrichon pubescens for Helictotrichon pubescens",
+        "In file NashKS_cover changed plant name “Primus.sp” for “prunus.sp”. Primus does not exist and Mick Crawley think it might be a spelling mistake.  Primus was reported only in 2000, only in one 2x2m plot in plot m.",
+        "New table with collector information created: NashKS_collectors.csv",
+        "Unknown dry biomass of two plots in L: there was a mistake during collection and two bags were labelled as PK for Plot L, limed and herbicide. We could not find out which is for PK and which for NPK.",
+        "The dry aboveground biomass of two 2x2 m plots in L unfenced was taken for UGRASS project on August 2018 and a new file created: NashKS_biomass_UGRASS ",
+        "Data for dry and wet total aboveground biomass was organised in a file and the 2018 dry biomass added to it. These data are for 0.25 m2 quadrats on the centre of 2x2 m plots. Table created is called NashKS_biomass_total (as biomass is not separated by species)",
+        "The 2018 species presence data was left in the table: NashKS_presence.",
+        "Four new species are added to Nash species list and NashKS_cover.csv:",
+        "NashKS_biomass: units and values of biomass left unchanged. I believe they are given by dry mass in a 0.125 m2 plot",
+        "NashKS_biomass_total: contains data from 2019 and 2018 including UGRASS sampling. So biomass total data were transformed to gr per m2 (as quadrants were 0.25 and 4m2 respectively)"
+      ]
+    }
+  },
+  "trait": {
+    "status": "BYTES_VERIFIED",
+    "n_bytes": 5622486,
+    "git_blob": "91e6b8e1e7c1991276cd8d5617808a973af3a980",
+    "sha256": "33e3ba8b24b4b6b871ab7aa296e024916729954042a6f4be60107b8ac2cf685d",
+    "headers": [
+      "lon_estimate",
+      "lat_estimate",
+      "Record_ID",
+      "leafN",
+      "leafP",
+      "LeafNP",
+      "FunGroups",
+      "Dc_Db_Ec_Eb_Hf_Hg",
+      "tree_shrub_Herb",
+      "Lat_Di_check_final",
+      "Lon_Di_check_final",
+      "Alt_Di_check_final",
+      "soil_N",
+      "soil_P",
+      "Family_New",
+      "Family",
+      "Genus",
+      "Species",
+      "dataset_na",
+      "Sampling_Year_start",
+      "Sampling_Year_end",
+      "Sampling_Month"
+    ],
+    "n_rows": 36414,
+    "encoding": "cp1252",
+    "n_positive_paired_rows": 36414
+  },
+  "all_bytes_verified": true,
+  "effect_status": "NOT_ANALYZED",
+  "raw_rows_exported": false
+}
